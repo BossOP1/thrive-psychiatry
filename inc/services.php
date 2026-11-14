@@ -455,7 +455,7 @@ $services = [
         'faqs' => [
             ['Can my evaluation be done by telehealth?', 'Most can. ADHD and substance use evaluations need to be done in person.'],
             ['Do you see children?', 'Yes. We evaluate children, adolescents and adults.'],
-            ['What insurance do you accept?', 'We accept Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare and United Healthcare/Optum. Not sure about your plan? Text us and we\'ll check.'],
+            ['What insurance do you accept?', 'We accept Aetna, Blue Cross Blue Shield, Cigna, Curative, Humana, Medicare, Moda, Tricare and United Healthcare/Optum. Not sure about your plan? Text us and we\'ll check.'],
         ],
     ],
 ];

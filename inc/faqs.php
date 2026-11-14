@@ -7,7 +7,7 @@
 $faqs = [
     [
         'q' => 'Do you take my insurance?',
-        'a' => 'We accept Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare and United Healthcare/Optum. Not sure about your plan? Text us and we\'ll check for you.',
+        'a' => 'We accept Aetna, Blue Cross Blue Shield, Cigna, Curative, Humana, Medicare, Moda, Tricare and United Healthcare/Optum. Not sure about your plan? Text us and we\'ll check for you.',
     ],
     [
         'q' => 'Is the TMS consultation really free?',
