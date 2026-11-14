@@ -103,7 +103,7 @@ $nav_tms = $services[0];
 
             <a href="/about" class="<?= $nav_cls ?>" <?= $here === 'about' ? 'aria-current="true"' : '' ?>>About</a>
             <a href="/#locations" class="<?= $nav_cls ?>" data-spy="locations">Locations</a>
-            <a href="/#faq" class="<?= $nav_cls ?>" data-spy="faq">FAQ</a>
+            <a href="/faq" class="<?= $nav_cls ?>" data-spy="faq" <?= $here === 'faq' ? 'aria-current="true"' : '' ?>>FAQ</a>
         </nav>
 
         <div class="flex items-center gap-2 sm:gap-3">
@@ -150,7 +150,7 @@ $nav_tms = $services[0];
             <div class="mt-4 grid grid-cols-2 gap-x-4 border-t border-grape-50 pt-4 text-lg font-medium">
                 <a href="/about" class="py-2.5">About</a>
                 <a href="/#locations" class="py-2.5">Locations</a>
-                <a href="/#faq" class="py-2.5">FAQ</a>
+                <a href="/faq" class="py-2.5">FAQ</a>
                 <a href="/crisis" class="py-2.5">Crisis Resources</a>
                 <a href="<?= e($practice['portal']) ?>" target="_blank" rel="noopener" class="py-2.5">Patient Portal</a>
             </div>

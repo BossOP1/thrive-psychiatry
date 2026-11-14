@@ -20,36 +20,7 @@ require __DIR__ . '/inc/services.php';
 
 require __DIR__ . '/inc/conditions.php';
 
-$faqs = [
-    [
-        'q' => 'Do you take my insurance?',
-        'a' => 'We accept Aetna, Blue Cross Blue Shield, Cigna, Humana, Medicare, Tricare and United Healthcare/Optum. Not sure about your plan? Text us and we\'ll check for you.',
-    ],
-    [
-        'q' => 'Is the TMS consultation really free?',
-        'a' => 'Yes. Your TMS consultation is free, with no obligation. We\'ll talk through your history, explain how ExoMind works, and help you decide if it\'s a good fit.',
-    ],
-    [
-        'q' => 'Can I be seen by telehealth?',
-        'a' => 'Many visits can be done by secure video in Arizona and Washington. ADHD and substance use evaluations need to be in person, and follow-ups can usually be done by telehealth.',
-    ],
-    [
-        'q' => 'Why is the first appointment 90 minutes?',
-        'a' => 'Because you deserve to be heard. A longer first visit lets us understand your history, your goals and what\'s getting in your way, so your plan is actually built around you.',
-    ],
-    [
-        'q' => 'Can I really text you?',
-        'a' => 'Yes. Text ' . $practice['phone'] . ' for scheduling, questions and quick follow-ups. Please don\'t text in an emergency. Call or text 988 instead.',
-    ],
-    [
-        'q' => 'Do you have evening or weekend appointments?',
-        'a' => 'Yes. We\'re open until 8pm on Mondays, Tuesdays and Thursdays, and offer select Saturday appointments, so care fits around work, school and family.',
-    ],
-    [
-        'q' => 'What should I do in a mental health crisis?',
-        'a' => 'If you or someone else is in immediate danger, call 911 or go to the nearest emergency room. For a mental health crisis, call or text 988 any time. In Arizona you can also call the statewide crisis line at 1-844-534-HOPE (4673), and in Southwest Washington call 1-800-626-8137. Our office can\'t respond to emergencies, so please don\'t wait for a call back from us. See our Crisis Resources page for more.',
-    ],
-];
+require __DIR__ . '/inc/faqs.php';
 
 // Google reviews (verbatim). Shown as first name + last initial.
 $reviews = [
@@ -432,6 +403,7 @@ require __DIR__ . '/inc/head.php';
             <div class="reveal">
                 <p class="font-bold uppercase tracking-widest text-sunrise-600">FAQ</p>
                 <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Questions? We've got you.</h2>
+                <a href="/faq" class="group mt-6 inline-flex items-center gap-2 font-bold text-grape-700"><span class="border-b-2 border-sunrise-400 pb-0.5 transition group-hover:border-grape-600">See all FAQs</span> <?= icon('arrow', 'h-5 w-5 transition group-hover:translate-x-1') ?></a>
                 <p class="mt-4 text-lg text-ink/70">Don't see yours? <a href="sms:<?= $practice['phone_raw'] ?>" class="font-bold text-grape-600 underline decoration-sunrise-400 decoration-2 underline-offset-4"><span data-desktop="Text us at <?= e($practice['phone']) ?>">Text us</span></a>, we're quick.</p>
             </div>
             <div class="space-y-3 lg:col-span-2">
@@ -569,7 +541,7 @@ require __DIR__ . '/inc/head.php';
                 <ul class="mt-4 space-y-2.5">
                     <li><a href="#why-thrive" class="<?= $flink ?>">Why Thrive</a></li>
                     <li><a href="/about" class="<?= $flink ?>">About Us</a></li>
-                    <li><a href="#faq" class="<?= $flink ?>">FAQ</a></li>
+                    <li><a href="/faq" class="<?= $flink ?>">FAQ</a></li>
                     <li><a href="<?= e($practice['portal']) ?>" target="_blank" rel="noopener" class="<?= $flink ?>">Patient Portal</a></li>
                 </ul>
             </div>
