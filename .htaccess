@@ -19,7 +19,7 @@ DirectoryIndex index.php index.html
     # New Patients
     RewriteRule ^new-patients/?$ /? [R=301,L,NC]
     # Meet Us
-    RewriteRule ^meet-us/?$ /? [R=301,L,NC]
+    RewriteRule ^meet-us/?$ /about? [R=301,L,NC]
     # Patient Portal
     RewriteRule ^patient-portal/?$ /? [R=301,L,NC]
     # Insurance & Payment Options
@@ -34,32 +34,12 @@ DirectoryIndex index.php index.html
     RewriteRule ^therapy-recommendations/?$ /? [R=301,L,NC]
     # Services
     RewriteRule ^services/?$ /? [R=301,L,NC]
-    # ADHD Testing
-    RewriteRule ^adhd-testing/?$ /? [R=301,L,NC]
-    # Anger Management
-    RewriteRule ^anger-management/?$ /? [R=301,L,NC]
-    # Anxiety & Depression
-    RewriteRule ^anxiety-and-depression/?$ /? [R=301,L,NC]
-    # Behavioral Disorders
-    RewriteRule ^behavioral-health/?$ /? [R=301,L,NC]
-    # Bipolar Disorder / Mood Disorders
-    RewriteRule ^mood-disorders/?$ /? [R=301,L,NC]
-    # Cognitive Decline
-    RewriteRule ^cognitive-decline/?$ /? [R=301,L,NC]
     # EMTONE
     RewriteRule ^emtone/?$ /? [R=301,L,NC]
     # EXOMIND
-    RewriteRule ^exomind/?$ /? [R=301,L,NC]
-    # Insomnia
-    RewriteRule ^insomnia/?$ /? [R=301,L,NC]
-    # Schizophrenia
-    RewriteRule ^schizophrenia/?$ /? [R=301,L,NC]
+    RewriteRule ^exomind/?$ /transcranial-magnetic-stimulation? [R=301,L,NC]
     # Substance Use Disorder
-    RewriteRule ^what-is-a-substance-use-disorder/?$ /? [R=301,L,NC]
-    # Transcranial Magnetic Stimulation (TMS)
-    RewriteRule ^transcranial-magnetic-stimulation/?$ /? [R=301,L,NC]
-    # Brain Fog
-    RewriteRule ^brain-fog/?$ /? [R=301,L,NC]
+    RewriteRule ^what-is-a-substance-use-disorder/?$ /substance-use? [R=301,L,NC]
     # The Importance of Psychiatric Care
     RewriteRule ^the-importance-of-psychiatric-care/?$ /? [R=301,L,NC]
     # Wellness Treatment

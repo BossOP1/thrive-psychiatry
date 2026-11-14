@@ -40,6 +40,7 @@
         };
     </script>
     <style>
+        h1, h2, h3 { text-wrap: balance; }
         .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
         .reveal.is-visible { opacity: 1; transform: none; }
         @media (prefers-reduced-motion: reduce) {

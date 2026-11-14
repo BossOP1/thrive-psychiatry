@@ -13,3 +13,94 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# Old WordPress URLs (mirrors .htaccess, which Netlify ignores)
+[[redirects]]
+  from = "/new-patients"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/meet-us"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/patient-portal"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/insurance-and-payment-options"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq-s"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/therapy-recommendations"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/emtone"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/exomind"
+  to = "/transcranial-magnetic-stimulation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/what-is-a-substance-use-disorder"
+  to = "/substance-use"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/the-importance-of-psychiatric-care"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wellness-treatment"
+  to = "/"
+  status = 301
+  force = true
