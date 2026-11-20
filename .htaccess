@@ -60,6 +60,10 @@ DirectoryIndex index.php index.html
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_FILENAME}.html -f
     RewriteRule ^([^/]+)$ $1.html [L]
+    # /lp/<name>/thank-you -> lp/<name>/thank-you.html
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.html -f
+    RewriteRule ^(lp/.+)$ $1.html [L]
 </IfModule>
 
 <IfModule mod_headers.c>

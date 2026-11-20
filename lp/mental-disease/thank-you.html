@@ -1,0 +1,121 @@
+<!doctype html>
+<!--
+  Thank-you page for the mental health landing page. Served at /lp/mental-disease/thank-you
+  Set the landing page's Formester form to redirect here after a successful submission.
+
+  PRIVACY: don't add ad/analytics conversion tags here unless the vendor has signed a BAA or the tag sends
+  no identifiable data. Never pass form answers to this page in the URL.
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thank You | Thrive Psychiatry &amp; Wellness</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="icon" href="/assets/img/logo.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..800,50&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        grape: { 50: '#F6F0FD', 100: '#EBDDFB', 200: '#D5B8F6', 400: '#9F5BE6', 500: '#8231D9', 600: '#7020C4', 700: '#5A16A0', 800: '#43107A', 900: '#2A0A4D' },
+                        sunrise: { 100: '#FFEBD3', 300: '#FDBA6B', 400: '#F99E38', 500: '#F28A1C', 600: '#D97008' },
+                        sun: { 200: '#FFE89A', 300: '#FFD84D', 400: '#FFC61A' },
+                        ink: '#1E1230',
+                        cream: '#FFF9F1',
+                    },
+                    fontFamily: {
+                        display: ['Fraunces', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        soft: '0 10px 40px -12px rgba(42, 10, 77, 0.18)',
+                        lift: '0 24px 60px -18px rgba(42, 10, 77, 0.35)',
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        h1, h2, h3 { text-wrap: balance; }
+        .sunburst { background: radial-gradient(circle at 50% 100%, #FFC61A 0 22%, transparent 22.5%), repeating-conic-gradient(from -90deg at 50% 100%, #F99E38 0 6deg, transparent 6deg 18deg); }
+    </style>
+</head>
+<body class="flex min-h-screen flex-col bg-cream font-sans text-ink antialiased">
+
+<header class="border-b border-grape-100 bg-white">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+        <a href="/" aria-label="Thrive Psychiatry & Wellness home">
+            <img src="/assets/img/logo-tight.webp" alt="Thrive Psychiatry & Wellness" class="h-12 w-auto sm:h-14" width="478" height="392">
+        </a>
+        <a href="tel:4808499201" class="font-bold text-grape-700">(480) 849-9201</a>
+    </div>
+</header>
+
+<main id="main" class="flex-1">
+    <section class="relative overflow-hidden bg-grape-900 py-16 text-white lg:py-24">
+        <div class="sunburst pointer-events-none absolute -bottom-10 left-1/2 h-72 w-[56rem] -translate-x-1/2 opacity-[0.15]"></div>
+        <div class="relative mx-auto max-w-2xl px-4 text-center sm:px-6">
+            <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-sunrise-500 shadow-lift">
+                <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>
+            <h1 class="mt-6 font-display text-4xl font-semibold tracking-tight sm:text-5xl">Thank you. <span class="text-sun-300">We've got your request.</span></h1>
+            <p class="mt-5 text-lg leading-relaxed text-white/80">Reaching out takes courage, and you've taken the first step. Our team will call or text you during office hours to find a time and check your insurance.</p>
+        </div>
+    </section>
+
+    <section class="py-14 lg:py-20">
+        <div class="mx-auto grid max-w-5xl gap-5 px-4 sm:px-6 md:grid-cols-3">
+            <div class="rounded-[2rem] bg-white p-7 ring-1 ring-grape-100">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-sunrise-100 font-display text-lg font-semibold text-sunrise-600">1</span>
+                <h2 class="mt-4 font-display text-xl font-semibold text-grape-900">Watch for our call or text</h2>
+                <p class="mt-2 text-ink/70">It will come from (480) 849-9201. Save the number so you don't miss us.</p>
+            </div>
+            <div class="rounded-[2rem] bg-white p-7 ring-1 ring-grape-100">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-sunrise-100 font-display text-lg font-semibold text-sunrise-600">2</span>
+                <h2 class="mt-4 font-display text-xl font-semibold text-grape-900">Have your insurance card handy</h2>
+                <p class="mt-2 text-ink/70">We'll check your coverage when we schedule. Please don't email or text photos of it.</p>
+            </div>
+            <div class="rounded-[2rem] bg-white p-7 ring-1 ring-grape-100">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-sunrise-100 font-display text-lg font-semibold text-sunrise-600">3</span>
+                <h2 class="mt-4 font-display text-xl font-semibold text-grape-900">Complete your intake forms</h2>
+                <p class="mt-2 text-ink/70">Once you're booked, you'll get a secure patient portal link for your intake forms.</p>
+            </div>
+        </div>
+
+        <div class="mx-auto mt-10 max-w-5xl px-4 sm:px-6">
+            <div class="flex flex-col gap-4 rounded-[2rem] bg-grape-50 p-7 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+                <div>
+                    <p class="font-display text-xl font-semibold text-grape-900">Don't want to wait?</p>
+                    <p class="mt-1 text-ink/70">Call or text the office during business hours.</p>
+                </div>
+                <a href="tel:4808499201" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-grape-600 px-7 py-3.5 font-bold text-white transition hover:bg-grape-700">Call (480) 849-9201</a>
+            </div>
+
+            <div class="mt-5 rounded-[2rem] border-2 border-sunrise-300 bg-white p-7 sm:p-8">
+                <p class="font-display text-xl font-semibold text-grape-900">If you need help right now</p>
+                <p class="mt-2 text-ink/75">Our office can't respond to emergencies. If you or someone else is in danger, call <a href="tel:911" class="font-bold text-grape-700">911</a>. For a mental health crisis, call or text <a href="tel:988" class="font-bold text-grape-700">988</a> any time, day or night. <a href="/crisis" class="font-bold text-grape-600 underline">More crisis resources</a></p>
+            </div>
+
+            <p class="mt-10 text-center"><a href="/" class="font-bold text-grape-600 hover:text-grape-800">Visit our website &rarr;</a></p>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-ink px-4 py-8 text-sm text-white/50 sm:px-6">
+    <div class="mx-auto flex max-w-7xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; <span data-year>2026</span> Thrive Psychiatry &amp; Wellness LLC</p>
+        <p class="flex flex-wrap gap-x-5 gap-y-2"><a href="/crisis" class="hover:text-white">Crisis Resources</a><a href="/privacy" class="hover:text-white">Privacy Policy</a><a href="/terms" class="hover:text-white">Terms</a></p>
+    </div>
+</footer>
+
+<script>document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });</script>
+</body>
+</html>

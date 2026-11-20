@@ -1,0 +1,425 @@
+<!doctype html>
+<!--
+  Mental health landing page (paid traffic). Served at /lp/mental-disease/
+  Static HTML: copied into dist/ by build.php. Edit here directly.
+
+  PRIVACY / HIPAA NOTES (read before adding anything):
+  - This page is about health conditions, so per HHS guidance on tracking technologies, do NOT add
+    Meta Pixel, Google Analytics/Ads tags, TikTok, Hotjar, etc. here or on thank-you.html unless the vendor
+    has signed a Business Associate Agreement (BAA) or the setup sends no identifiable data.
+  - The form collects contact details only. No symptoms, diagnoses, insurance IDs or free-text health
+    details. Keep it that way. The form vendor (Formester) must sign a BAA, or switch to a HIPAA-eligible
+    form service, before launch.
+  - FORM ACTION: create a separate Formester form for this page with its success redirect set to
+    /lp/mental-disease/thank-you, then paste its endpoint into the form's action attribute below.
+  - Nothing identifying goes in URLs (POST only, no query strings on the thank-you page).
+-->
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Psychiatric Care for Anxiety, Depression &amp; More | Thrive Psychiatry &amp; Wellness</title>
+    <meta name="description" content="Personalized psychiatric care for anxiety, depression, ADHD, bipolar disorder and more. 90-minute first visits, telehealth across Arizona and Washington, most major insurance accepted.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="icon" href="/assets/img/logo.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..800,50&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        grape: { 50: '#F6F0FD', 100: '#EBDDFB', 200: '#D5B8F6', 400: '#9F5BE6', 500: '#8231D9', 600: '#7020C4', 700: '#5A16A0', 800: '#43107A', 900: '#2A0A4D' },
+                        sunrise: { 100: '#FFEBD3', 300: '#FDBA6B', 400: '#F99E38', 500: '#F28A1C', 600: '#D97008' },
+                        sun: { 200: '#FFE89A', 300: '#FFD84D', 400: '#FFC61A' },
+                        ink: '#1E1230',
+                        cream: '#FFF9F1',
+                    },
+                    fontFamily: {
+                        display: ['Fraunces', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        soft: '0 10px 40px -12px rgba(42, 10, 77, 0.18)',
+                        lift: '0 24px 60px -18px rgba(42, 10, 77, 0.35)',
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        h1, h2, h3 { text-wrap: balance; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] .faq-icon { transform: rotate(45deg); }
+        .sunburst { background: radial-gradient(circle at 50% 100%, #FFC61A 0 22%, transparent 22.5%), repeating-conic-gradient(from -90deg at 50% 100%, #F99E38 0 6deg, transparent 6deg 18deg); }
+        .field { width: 100%; border-radius: 0.875rem; border: 1px solid #EBDDFB; background: #fff; padding: 0.8rem 1rem; font-size: 1rem; color: #1E1230; outline: none; transition: border-color .15s, box-shadow .15s; }
+        .field:focus { border-color: #8231D9; box-shadow: 0 0 0 4px #F6F0FD; }
+    </style>
+</head>
+<body class="bg-cream pb-20 font-sans text-ink antialiased lg:pb-0">
+
+<a href="#request" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">Skip to the appointment form</a>
+
+<!-- Crisis strip -->
+<div class="bg-grape-900 px-4 py-2 text-center text-[13px] text-grape-100">
+    In crisis? Call or text <a href="tel:988" class="font-bold text-sun-300 underline-offset-2 hover:underline">988</a> any time, or call 911 in an emergency.
+</div>
+
+<!-- Minimal header: logo + phone only, so visitors stay on the page -->
+<header class="sticky top-0 z-40 border-b border-grape-100 bg-white/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+        <a href="/" aria-label="Thrive Psychiatry & Wellness home">
+            <img src="/assets/img/logo-tight.webp" alt="Thrive Psychiatry & Wellness" class="h-12 w-auto sm:h-14" width="478" height="392">
+        </a>
+        <div class="flex items-center gap-2 sm:gap-3">
+            <a href="#request" class="inline-flex items-center gap-2 rounded-full bg-sunrise-500 px-5 py-2.5 font-bold text-white shadow-soft transition hover:bg-sunrise-600 sm:px-6 sm:py-3">Book a Visit</a>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+
+    <!-- ============ HERO + FORM ============ -->
+    <section class="relative overflow-hidden bg-grape-900 text-white">
+        <div class="sunburst pointer-events-none absolute -bottom-10 left-1/4 h-72 w-[56rem] -translate-x-1/2 opacity-[0.12]"></div>
+        <div class="relative mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:py-20">
+
+            <div class="lg:col-span-7 lg:pt-6">
+                <p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-bold text-sun-300 ring-1 ring-white/15">
+                    <span class="relative flex h-2 w-2"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60 motion-reduce:hidden"></span><span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span></span>
+                    Accepting new patients
+                </p>
+                <h1 class="mt-5 font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">Struggling with your mental health? <span class="text-sun-300">You don't have to figure it out alone.</span></h1>
+                <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/80 sm:text-xl">Personalized psychiatric care for anxiety, depression, ADHD, bipolar disorder and more. In person in Mesa, AZ, or by telehealth anywhere in Arizona and Washington.</p>
+
+                <ul class="mt-8 grid max-w-xl gap-3 sm:grid-cols-2">
+                    <li class="flex items-start gap-3"><span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sunrise-500"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium">90-minute first visit</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sunrise-500"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium">Telehealth from home</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sunrise-500"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium">Most major insurance accepted</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sunrise-500"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium">Evenings &amp; select Saturdays</span></li>
+                </ul>
+
+                <!-- Provider strip -->
+                <div class="mt-10 flex items-center gap-4">
+                    <div class="flex -space-x-3">
+                        <img src="/assets/img/jennifer.webp" alt="Jennifer Anderson, PMHNP-BC" class="h-14 w-14 rounded-full object-cover object-top ring-4 ring-grape-900">
+                        <img src="/assets/img/weston.webp" alt="Weston Hilland, PMHNP-BC" class="h-14 w-14 rounded-full object-cover ring-4 ring-grape-900">
+                    </div>
+                    <p class="text-sm leading-snug text-white/75">Care from board-certified psychiatric nurse practitioners<br class="hidden sm:block"> <span class="font-bold text-white">Jennifer Anderson &amp; Weston Hilland</span></p>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div id="request" class="scroll-mt-24 lg:col-span-5">
+                <form id="lp-form" action="https://app.formester.com/forms/wOwLXI7iE/submissions" method="post" accept-charset="UTF-8" class="rounded-[2rem] bg-white p-6 text-ink shadow-lift sm:p-8">
+                    <p class="font-display text-2xl font-semibold text-grape-900">Request an appointment</p>
+                    <p class="mt-1 text-sm text-ink/60">Takes under a minute. We'll reach out to find a time that works.</p>
+
+                    <input type="hidden" name="source" value="Landing page: mental health">
+                    <!-- Spam trap: real visitors never see or fill this -->
+                    <div class="hidden" aria-hidden="true"><label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+                    <div class="mt-5 grid gap-3 sm:grid-cols-2">
+                        <label class="block">
+                            <span class="mb-1 block text-sm font-bold text-grape-900">First name</span>
+                            <input required name="first_name" type="text" autocomplete="given-name" class="field">
+                        </label>
+                        <label class="block">
+                            <span class="mb-1 block text-sm font-bold text-grape-900">Last name</span>
+                            <input required name="last_name" type="text" autocomplete="family-name" class="field">
+                        </label>
+                        <label class="block">
+                            <span class="mb-1 block text-sm font-bold text-grape-900">Mobile phone</span>
+                            <input required name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(480) 000-0000" class="field">
+                        </label>
+                        <label class="block">
+                            <span class="mb-1 block text-sm font-bold text-grape-900">Email</span>
+                            <input required name="email" type="email" autocomplete="email" class="field">
+                        </label>
+                        <label class="block">
+                            <span class="mb-1 block text-sm font-bold text-grape-900">Appointment is for</span>
+                            <select required name="patient" class="field cursor-pointer">
+                                <option value="" disabled selected>Choose one</option>
+                                <option>Myself</option>
+                                <option>My child or teen</option>
+                                <option>Someone else</option>
+                            </select>
+                        </label>
+                        <label class="block">
+                            <span class="mb-1 block text-sm font-bold text-grape-900">Preferred visit</span>
+                            <select required name="location" class="field cursor-pointer">
+                                <option value="" disabled selected>Choose one</option>
+                                <option>Telehealth (Arizona)</option>
+                                <option>Telehealth (Washington)</option>
+                                <option>In person, Mesa, AZ</option>
+                                <option>In person, Vancouver, WA</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <p class="mt-4 flex gap-2.5 rounded-xl bg-grape-50 p-3 text-xs leading-relaxed text-ink/70">
+                        <svg class="mt-0.5 h-4 w-4 shrink-0 text-grape-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        <span>Please don't include medical details here. We'll talk about your health privately during your visit.</span>
+                    </p>
+
+                    <label class="mt-4 flex items-start gap-3 text-xs leading-relaxed text-ink/70">
+                        <input required type="checkbox" name="contact_consent" value="yes" class="mt-0.5 h-4 w-4 shrink-0 rounded accent-grape-600">
+                        <span>I agree that Thrive Psychiatry &amp; Wellness may contact me by phone, text or email about scheduling. Message and data rates may apply. Reply STOP to opt out. Consent isn't a condition of care. See our <a href="/privacy" target="_blank" rel="noopener" class="font-bold text-grape-600 underline">Privacy Policy</a>.</span>
+                    </label>
+
+                    <button type="submit" class="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-sunrise-500 px-6 py-4 text-lg font-bold text-white shadow-soft transition hover:bg-sunrise-600 disabled:opacity-60">
+                        Request My Appointment
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <p class="mt-3 text-center text-xs text-ink/50">Free to request. No obligation.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ INSURANCE BAR ============ -->
+    <section class="border-b border-grape-100 bg-white py-6">
+        <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-6 gap-y-2 px-4 text-sm font-semibold text-ink/50 sm:px-6">
+            <span class="w-full text-center text-xs font-bold uppercase tracking-widest text-sunrise-600 sm:w-auto">Insurance we accept</span>
+            <span>Aetna</span><span>Blue Cross Blue Shield</span><span>Cigna</span><span>Curative</span><span>Humana</span><span>Medicare</span><span>Moda</span><span>Tricare</span><span>United Healthcare / Optum</span>
+        </div>
+    </section>
+
+    <!-- ============ CONDITIONS ============ -->
+    <section class="py-16 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6">
+            <div class="max-w-2xl">
+                <p class="font-bold uppercase tracking-widest text-sunrise-600">How we can help</p>
+                <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Care for the whole range of mental health.</h2>
+                <p class="mt-4 text-lg text-ink/70">For children, teens and adults. Not sure what you're dealing with? That's what your first visit is for.</p>
+            </div>
+            <ul class="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                <li class="rounded-2xl bg-white p-5 ring-1 ring-grape-100"><p class="font-bold text-grape-900">Depression</p><p class="mt-1 text-sm text-ink/60">Low mood, no energy, losing interest</p></li>
+                <li class="rounded-2xl bg-white p-5 ring-1 ring-grape-100"><p class="font-bold text-grape-900">Anxiety &amp; panic</p><p class="mt-1 text-sm text-ink/60">Constant worry, panic attacks, OCD</p></li>
+                <li class="rounded-2xl bg-white p-5 ring-1 ring-grape-100"><p class="font-bold text-grape-900">ADHD</p><p class="mt-1 text-sm text-ink/60">In-person testing for all ages</p></li>
+                <li class="rounded-2xl bg-white p-5 ring-1 ring-grape-100"><p class="font-bold text-grape-900">Bipolar &amp; mood disorders</p><p class="mt-1 text-sm text-ink/60">Steadier ground for highs and lows</p></li>
+                <li class="rounded-2xl bg-white p-5 ring-1 ring-grape-100"><p class="font-bold text-grape-900">PTSD &amp; trauma</p><p class="mt-1 text-sm text-ink/60">Support after hard experiences</p></li>
+                <li class="rounded-2xl bg-white p-5 ring-1 ring-grape-100"><p class="font-bold text-grape-900">Insomnia</p><p class="mt-1 text-sm text-ink/60">Trouble falling or staying asleep</p></li>
+                <li class="rounded-2xl bg-white p-5 ring-1 ring-grape-100"><p class="font-bold text-grape-900">Schizophrenia</p><p class="mt-1 text-sm text-ink/60">Ongoing, personalized care</p></li>
+                <li class="rounded-2xl bg-white p-5 ring-1 ring-grape-100"><p class="font-bold text-grape-900">Substance use</p><p class="mt-1 text-sm text-ink/60">Detox planning &amp; MAT</p></li>
+            </ul>
+            <div class="mt-8">
+                <a href="#request" class="inline-flex items-center gap-2 rounded-full bg-grape-600 px-7 py-3.5 font-bold text-white transition hover:bg-grape-700">Request an Appointment <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ WHY THRIVE ============ -->
+    <section class="bg-white py-16 lg:py-24">
+        <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16">
+            <div class="relative">
+                <div class="absolute -left-4 -top-4 h-full w-full rounded-[2rem] bg-sun-300"></div>
+                <img src="/assets/img/therapist-listens.webp" alt="Provider listening to a patient during a visit" loading="lazy" class="relative aspect-[4/3] w-full rounded-[2rem] object-cover shadow-lift">
+            </div>
+            <div>
+                <p class="font-bold uppercase tracking-widest text-sunrise-600">Why Thrive</p>
+                <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Felt rushed somewhere else? Not here.</h2>
+                <dl class="mt-8 space-y-6">
+                    <div class="flex gap-4">
+                        <dt class="w-28 shrink-0 whitespace-nowrap font-display text-3xl font-semibold text-sunrise-500">90 min</dt>
+                        <dd class="text-lg text-ink/70">Your first visit is a full 90 minutes. Most practices give you about 15.</dd>
+                    </div>
+                    <div class="flex gap-4">
+                        <dt class="w-28 shrink-0 whitespace-nowrap font-display text-3xl font-semibold text-sunrise-500">30 min</dt>
+                        <dd class="text-lg text-ink/70">Follow-ups leave room for real conversation, not a quick refill check.</dd>
+                    </div>
+                    <div class="flex gap-4">
+                        <dt class="w-28 shrink-0 whitespace-nowrap font-display text-3xl font-semibold text-sunrise-500">Text</dt>
+                        <dd class="text-lg text-ink/70">Questions, refills or rescheduling between visits. Just text the office.</dd>
+                    </div>
+                    <div class="flex gap-4">
+                        <dt class="w-28 shrink-0 whitespace-nowrap font-display text-3xl font-semibold text-sunrise-500">More</dt>
+                        <dd class="text-lg text-ink/70">Medication when it helps, plus therapy, strategies and options like ExoMind TMS when it hasn't.</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="py-16 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6">
+            <p class="font-bold uppercase tracking-widest text-sunrise-600">How it works</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Getting started is easy.</h2>
+            <ol class="mt-10 grid gap-5 md:grid-cols-3">
+                <li class="rounded-[2rem] bg-white p-7 ring-1 ring-grape-100">
+                    <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sunrise-500 font-display text-xl font-semibold text-white">1</span>
+                    <h3 class="mt-5 font-display text-2xl font-semibold text-grape-900">Request a time</h3>
+                    <p class="mt-2 text-ink/70">Fill out the short form. We'll reach out to schedule and check your insurance.</p>
+                </li>
+                <li class="rounded-[2rem] bg-white p-7 ring-1 ring-grape-100">
+                    <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sunrise-500 font-display text-xl font-semibold text-white">2</span>
+                    <h3 class="mt-5 font-display text-2xl font-semibold text-grape-900">Your first visit</h3>
+                    <p class="mt-2 text-ink/70">A 90-minute evaluation, in person or by secure telehealth. We listen to your whole story first.</p>
+                </li>
+                <li class="rounded-[2rem] bg-white p-7 ring-1 ring-grape-100">
+                    <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sunrise-500 font-display text-xl font-semibold text-white">3</span>
+                    <h3 class="mt-5 font-display text-2xl font-semibold text-grape-900">Your plan</h3>
+                    <p class="mt-2 text-ink/70">We build a plan together and keep adjusting with regular follow-ups.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="bg-grape-50 py-16 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6">
+            <p class="font-bold uppercase tracking-widest text-sunrise-600">Google reviews</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">What patients and families say.</h2>
+            <!-- Verbatim public Google reviews, first name + last initial only. Don't edit wording or add health details. -->
+            <div class="mt-10 grid gap-5 md:grid-cols-3">
+                <figure class="flex flex-col rounded-[2rem] bg-white p-7 shadow-soft">
+                    <div class="flex gap-0.5 text-sunrise-500" aria-label="5 out of 5 stars"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+                    <blockquote class="mt-4 flex-1 text-ink/80">"Jennifer is incredible! I see a huuugggeee difference in my sons demeanor, and personality after one visit. I'd highly, highly recommend her. She really takes the time to hear you out, and never makes you feel judged, or looked down on."</blockquote>
+                    <figcaption class="mt-5 font-bold text-grape-900">Chris C.</figcaption>
+                </figure>
+                <figure class="flex flex-col rounded-[2rem] bg-white p-7 shadow-soft">
+                    <div class="flex gap-0.5 text-sunrise-500" aria-label="5 out of 5 stars"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+                    <blockquote class="mt-4 flex-1 text-ink/80">"I have had a great experience with Jennifer! She has helped diagnose and treat me for a couple mental illnesses I had been struggling with for years. I am very happy now with the treatment she has given me. She listens to my concerns and works with me to get a working treatment plan"</blockquote>
+                    <figcaption class="mt-5 font-bold text-grape-900">Arianna C.</figcaption>
+                </figure>
+                <figure class="flex flex-col rounded-[2rem] bg-white p-7 shadow-soft">
+                    <div class="flex gap-0.5 text-sunrise-500" aria-label="5 out of 5 stars"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+                    <blockquote class="mt-4 flex-1 text-ink/80">"Very attentive and friendly. Addresses concerns and gets back to you in a timely manner when needed."</blockquote>
+                    <figcaption class="mt-5 font-bold text-grape-900">Cheyann L.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="py-16 lg:py-24">
+        <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-3">
+            <div>
+                <p class="font-bold uppercase tracking-widest text-sunrise-600">FAQ</p>
+                <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Before you book.</h2>
+            </div>
+            <div class="space-y-3 lg:col-span-2">
+                <details class="group rounded-2xl bg-white shadow-soft ring-1 ring-grape-100">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-display text-lg font-semibold text-grape-900">Do you take my insurance?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sunrise-100 text-sunrise-600 transition-transform">+</span></summary>
+                    <p class="px-6 pb-6 text-ink/75">We accept Aetna, Blue Cross Blue Shield, Cigna, Curative, Humana, Medicare, Moda, Tricare and United Healthcare/Optum. Not sure about your plan? We'll check it for you when we reach out.</p>
+                </details>
+                <details class="group rounded-2xl bg-white shadow-soft ring-1 ring-grape-100">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-display text-lg font-semibold text-grape-900">Can I be seen by telehealth?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sunrise-100 text-sunrise-600 transition-transform">+</span></summary>
+                    <p class="px-6 pb-6 text-ink/75">Yes. Many visits can be done by secure video anywhere in Arizona or Washington. ADHD and substance use evaluations need to be in person, and follow-ups can usually be done by telehealth.</p>
+                </details>
+                <details class="group rounded-2xl bg-white shadow-soft ring-1 ring-grape-100">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-display text-lg font-semibold text-grape-900">Do you see children and teens?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sunrise-100 text-sunrise-600 transition-transform">+</span></summary>
+                    <p class="px-6 pb-6 text-ink/75">Yes. We care for children, adolescents and adults, and we involve parents in every decision for younger patients.</p>
+                </details>
+                <details class="group rounded-2xl bg-white shadow-soft ring-1 ring-grape-100">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-display text-lg font-semibold text-grape-900">Is my information kept private?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sunrise-100 text-sunrise-600 transition-transform">+</span></summary>
+                    <p class="px-6 pb-6 text-ink/75">Yes. Your care is confidential. This form only asks for contact details so we can schedule. Please share health details during your visit, not on this form.</p>
+                </details>
+                <details class="group rounded-2xl bg-white shadow-soft ring-1 ring-grape-100">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-display text-lg font-semibold text-grape-900">Do I have to take medication?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sunrise-100 text-sunrise-600 transition-transform">+</span></summary>
+                    <p class="px-6 pb-6 text-ink/75">No. Medication is one option, and you're part of every decision. Plans can also include therapy recommendations, practical strategies and, for depression that hasn't improved with medication, ExoMind TMS.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="relative overflow-hidden bg-grape-900 py-16 text-white lg:py-20">
+        <div class="sunburst pointer-events-none absolute -bottom-10 left-1/2 h-72 w-[56rem] -translate-x-1/2 opacity-[0.12]"></div>
+        <div class="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
+            <h2 class="font-display text-4xl font-semibold tracking-tight sm:text-5xl">Ready to feel more like <span class="text-sun-300">yourself again?</span></h2>
+            <p class="mx-auto mt-4 max-w-xl text-lg text-white/75">Taking the first step is the hardest part. We'll make the rest easy.</p>
+            <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+                <a href="#request" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-sunrise-500 px-8 py-4 text-lg font-bold text-white shadow-lift transition hover:-translate-y-0.5 hover:bg-sunrise-600">Request an Appointment</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="bg-ink px-4 py-8 text-sm text-white/50 sm:px-6">
+    <div class="mx-auto flex max-w-7xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; <span data-year>2026</span> Thrive Psychiatry &amp; Wellness LLC · 3707 East Southern Ave. #1096, Mesa, AZ 85206</p>
+        <p class="flex flex-wrap gap-x-5 gap-y-2"><a href="/crisis" class="hover:text-white">Crisis Resources</a><a href="/privacy" class="hover:text-white">Privacy Policy</a><a href="/terms" class="hover:text-white">Terms</a><button type="button" data-cookie-settings class="hover:text-white">Cookie settings</button></p>
+    </div>
+    <p class="mx-auto mt-4 max-w-7xl text-xs text-white/35">Our office can't respond to emergencies. If you or someone else is in danger, call 911. For a mental health crisis, call or text 988.</p>
+</footer>
+
+<!-- Cookie consent: shown on first visit, before the page can be used.
+     Shares the main site's choice ("thrive-cookie-consent" in localStorage).
+     To add any tag later, wrap it in window.thriveConsent.onAccept(() => { ... }) AND see the privacy notes at the top. -->
+<div id="cookie-consent" style="display:none" class="fixed inset-0 z-[70] items-end justify-center bg-grape-900/60 p-3 backdrop-blur-sm sm:items-center sm:p-6" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
+    <div class="w-full max-w-lg rounded-[2rem] bg-white p-6 shadow-lift sm:p-8">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-grape-50 text-grape-600"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+        <p id="cookie-title" class="mt-4 font-display text-2xl font-semibold text-grape-900">Your privacy comes first</p>
+        <p class="mt-2 leading-relaxed text-ink/70">We use only the cookies needed to run this page. We don't sell your information or use advertising trackers here. Choose whether you're OK with optional cookies. You can change this any time. See our <a href="/privacy#cookies" target="_blank" rel="noopener" class="font-bold text-grape-600 underline decoration-sunrise-400 underline-offset-2">Privacy Policy</a>.</p>
+        <div class="mt-6 flex flex-col-reverse gap-3 sm:flex-row">
+            <button type="button" data-cookie-choice="declined" class="flex-1 rounded-full px-6 py-3.5 font-bold text-grape-700 ring-1 ring-grape-200 transition hover:bg-grape-50">Essential only</button>
+            <button type="button" data-cookie-choice="accepted" class="flex-1 rounded-full bg-grape-600 px-6 py-3.5 font-bold text-white transition hover:bg-grape-700">Accept all</button>
+        </div>
+    </div>
+</div>
+
+<!-- Mobile action bar -->
+<div class="fixed inset-x-0 bottom-0 z-40 border-t border-grape-100 bg-white/95 p-2 backdrop-blur lg:hidden">
+    <a href="#request" class="flex items-center justify-center gap-2 rounded-full bg-sunrise-500 py-3.5 font-bold text-white">Request an Appointment</a>
+</div>
+
+<script>
+(() => {
+    document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+    // Cookie consent: ask first; page is usable once a choice is made
+    const KEY = 'thrive-cookie-consent';
+    const dialog = document.getElementById('cookie-consent');
+    const read = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
+    const write = (v) => { try { localStorage.setItem(KEY, v); } catch (e) { /* storage blocked */ } };
+    let choice = read();
+    const waiting = [];
+    window.thriveConsent = {
+        get: () => choice,
+        onAccept: (fn) => (choice === 'accepted' ? fn() : waiting.push(fn)),
+    };
+    const open = () => {
+        dialog.style.display = 'flex';
+        document.documentElement.style.overflow = 'hidden';
+        dialog.querySelector('[data-cookie-choice="accepted"]').focus();
+    };
+    const close = () => {
+        dialog.style.display = 'none';
+        document.documentElement.style.overflow = '';
+    };
+    dialog.querySelectorAll('[data-cookie-choice]').forEach((b) => b.addEventListener('click', () => {
+        choice = b.dataset.cookieChoice;
+        write(choice);
+        close();
+        if (choice === 'accepted') waiting.splice(0).forEach((fn) => fn());
+    }));
+    document.querySelectorAll('[data-cookie-settings]').forEach((b) => b.addEventListener('click', open));
+    // Keep keyboard focus inside the dialog while it's open
+    dialog.addEventListener('keydown', (ev) => {
+        if (ev.key !== 'Tab') return;
+        const items = [...dialog.querySelectorAll('a, button')];
+        const first = items[0], last = items[items.length - 1];
+        if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+        else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+    });
+    if (!choice) open();
+
+    // Prevent double submits; native validation handles required fields
+    const form = document.getElementById('lp-form');
+    form.addEventListener('submit', () => {
+        const btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        btn.firstChild.textContent = 'Sending… ';
+    });
+})();
+</script>
+</body>
+</html>

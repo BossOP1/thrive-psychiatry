@@ -88,4 +88,9 @@ if (is_dir($root . '/assets')) {
     printf("Copied %d asset files\n", copy_dir($root . '/assets', $dist . '/assets'));
 }
 
+// Static landing pages (plain HTML) live in lp/ and are copied as-is
+if (is_dir($root . '/lp')) {
+    printf("Copied %d landing page files\n", copy_dir($root . '/lp', $dist . '/lp'));
+}
+
 echo "Done -> dist/\n";
