@@ -8,8 +8,9 @@
 
 require __DIR__ . '/inc/site.php';
 
-$page_title = 'Privacy Policy | Thrive Psychiatry & Wellness';
-$page_description = 'How Thrive Psychiatry & Wellness collects, uses and protects information shared through our website, forms and text messages.';
+$page_title = 'Privacy Policy | Thrive Psychiatry & Wellness, Mesa AZ';
+$page_path = '/privacy';
+$page_description = 'How Thrive Psychiatry & Wellness in Mesa, AZ collects, uses and protects the information you share through our website, contact forms and text messages.';
 $legal_title = 'Privacy Policy';
 $legal_updated = 'October 30, 2026';
 

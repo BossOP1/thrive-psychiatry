@@ -7,6 +7,7 @@
 require __DIR__ . '/inc/site.php';
 
 $page_title = 'Thank You | Thrive Psychiatry & Wellness';
+$page_path = '/thank-you';
 $page_description = 'Thanks for reaching out to Thrive Psychiatry & Wellness. We\'ll be in touch soon.';
 $page_noindex = true;
 

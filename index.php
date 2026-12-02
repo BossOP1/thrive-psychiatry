@@ -8,13 +8,11 @@
  * Content notes for the team:
  *  - Stock photos (assets/img/stock-*.webp) are placeholders. Replace with real Thrive
  *    photography from Jennifer's shared Drive (office, Weston, team, ExoMind room).
- *  - Reviews are real Google reviews (see $reviews). Only add verbatim quotes.
+ *  - Reviews are real Google reviews (see $reviews in inc/site.php). Only add verbatim quotes.
  *  - Contact form posts to Formester (see FORM_ENDPOINT). The TMS quiz posts nowhere yet.
  */
 
 require __DIR__ . '/inc/site.php';
-
-const FORM_ENDPOINT = 'https://app.formester.com/forms/wOwLXI7iE/submissions'; // Formester; set its success redirect to /thank-you
 
 // Ordered by Jennifer's service priority. TMS is rendered as the featured card.
 // Card photos are Unsplash placeholders: ADHD by Compare Fibre, Medication by Alef Morais,
@@ -22,6 +20,7 @@ const FORM_ENDPOINT = 'https://app.formester.com/forms/wOwLXI7iE/submissions'; /
 $services = [
     [
         'slug'  => 'tms',
+        'url'   => '/tms-therapy',
         'title' => 'TMS with ExoMind',
         'blurb' => 'A modern, medication-free treatment for depression that hasn\'t lifted with medication alone. Sit back, relax, and get on with your day.',
         'short' => 'Medication-free depression treatment',
@@ -30,43 +29,51 @@ $services = [
     ],
     [
         'slug'  => 'adhd',
+        'url'   => '/adhd-testing',
         'title' => 'ADHD Evaluations & Treatment',
         'blurb' => 'Thorough, in-person evaluations for kids, teens and adults, followed by a treatment plan that fits your work, school and family life.',
         'short' => 'In-person evaluations for kids, teens & adults',
         'icon'  => 'target',
         'image' => 'service-adhd.webp',
+        'alt'   => 'Boy wearing headphones doing homework at a desk',
         'pos'   => 'object-[30%_center]',
     ],
     [
         'slug'  => 'medication-management',
+        'url'   => '/medication-management',
         'title' => 'Medication Management',
         'blurb' => 'Thoughtful prescribing and real follow-up. We adjust together, and you can text us between visits.',
         'short' => 'Thoughtful prescribing, real follow-up',
         'icon'  => 'pill',
         'image' => 'service-medication.webp',
+        'alt'   => 'Young man smiling while making pour-over coffee at home',
         'pos'   => 'object-[center_30%]',
     ],
     [
         'slug'  => 'mood-disorders',
+        'url'   => '/depression-treatment',
         'title' => 'Depression, Anxiety & Mood',
         'blurb' => 'Care for depression, anxiety, bipolar and other mood disorders, centered on getting you back to the life you want.',
         'short' => 'Depression, anxiety, bipolar & more',
         'icon'  => 'sun',
         'image' => 'service-mood.webp',
+        'alt'   => 'Young woman in sunglasses laughing with her arms stretched out',
         'pos'   => 'object-[center_25%]',
     ],
     [
         'slug'  => 'psychiatric-evaluations',
+        'url'   => '/psychiatric-evaluation',
         'title' => 'Comprehensive Psychiatric Evaluations',
         'blurb' => 'A full 90-minute first visit, so we understand your whole story before we make any recommendations.',
         'short' => 'A full 90-minute first visit',
         'icon'  => 'clipboard',
         'image' => 'service-evaluations.webp',
+        'alt'   => 'Two women talking by a bright office window',
         'pos'   => 'object-[center_35%]',
     ],
 ];
 
-$also_treat = ['Anxiety', 'Insomnia', 'Bipolar Disorder', 'Brain Fog', 'Cognitive Decline', 'Anger Management', 'Schizophrenia', 'Substance Use'];
+$also_treat = ['Anxiety' => 'anxiety-treatment', 'Insomnia' => 'insomnia', 'Bipolar Disorder' => 'bipolar-disorder', 'Brain Fog' => 'brain-fog', 'Cognitive Decline' => 'cognitive-decline', 'Anger Management' => 'anger-management', 'Schizophrenia' => 'schizophrenia', 'Substance Use' => 'substance-use-disorder'];
 
 $faqs = [
     [
@@ -99,17 +106,14 @@ $faqs = [
     ],
 ];
 
-// Google reviews (verbatim). Shown as first name + last initial.
-$reviews = [
-    ['Jennifer E.', 'Jennifer\'s ability to figure out which meds will make a positive difference in your life is worth seeing her for. In addition, her PA, Watson, was a perfect fit for my bi-polar adult son. And when his insurance balked at approving his meds, Watson jumped in and got it fixed. I appreciate both of these people!'],
-    ['Chris C.', 'Jennifer is incredible! I see a huuugggeee difference in my sons demeanor, and personality after one visit. I\'d highly, highly recommend her. She really takes the time to hear you out, and never makes you feel judged, or looked down on. If you, or your child is struggling, Give her a call! She can help!'],
-    ['Arianna C.', 'I have had a great experience with Jennifer! She has helped diagnose and treat me for a couple mental illnesses I had been struggling with for years. I am very happy now with the treatment she has given me. She listens to my concerns and works with me to get a working treatment plan'],
-    ['Scott H.', 'Over all the experience has been wonderful. Jennifer is very knowledgable and provides great perspective on issues, offering up real solutions. Actively listens and is very helpful. Highly recommend Jennifer air you are in need of her services. She is one of the best, and I have seen a few in my day.'],
-    ['Cheyann L.', 'Very attentive and friendly. Addresses concerns and gets back to you in a timely manner when needed.'],
+$page_title = 'TMS, ADHD & Psychiatry in Mesa, AZ | Thrive Psychiatry';
+$page_description = 'Personal psychiatric care in Mesa, AZ and Vancouver, WA: ExoMind TMS, ADHD testing and medication management. 90-minute first visits. Call (480) 849-9201.';
+$page_path = '/';
+$page_og_image = 'exomind-patient.webp';
+$page_schema = [
+    ['@type' => 'WebSite', '@id' => SITE_URL . '/#website', 'url' => SITE_URL . '/', 'name' => $practice['name'], 'publisher' => ['@id' => SITE_URL . '/#clinic']],
+    ['@type' => 'FAQPage', '@id' => SITE_URL . '/#faq', 'mainEntity' => array_map(fn ($f) => ['@type' => 'Question', 'name' => $f['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f['a']]], $faqs)],
 ];
-
-$page_title = 'Thrive Psychiatry & Wellness | TMS, ADHD & Psychiatry in Mesa, AZ & Vancouver, WA';
-$page_description = 'Personal psychiatric care that takes its time. ExoMind TMS, ADHD evaluations for kids and adults, medication management and mood disorder treatment in Mesa, AZ and Vancouver, WA. 90-minute first visits, text-friendly, evenings and Saturdays.';
 require __DIR__ . '/inc/head.php';
 ?>
 <body id="top" class="bg-cream font-sans text-ink antialiased pb-20 lg:pb-0">
@@ -150,18 +154,18 @@ require __DIR__ . '/inc/head.php';
                 <div class="mega-panel invisible absolute left-0 top-full w-[760px] translate-y-2 pt-3 opacity-0 transition duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
                     <div class="grid grid-cols-5 gap-2 overflow-hidden rounded-3xl bg-white p-3 shadow-lift ring-1 ring-grape-100">
                         <?php $tms = $services[0]; ?>
-                        <a href="#tms" class="group/tms relative col-span-2 flex flex-col overflow-hidden rounded-2xl bg-grape-700 p-5 text-white">
+                        <a href="/tms-therapy" class="group/tms relative col-span-2 flex flex-col overflow-hidden rounded-2xl bg-grape-700 p-5 text-white">
                             <div class="sunburst pointer-events-none absolute -right-24 -top-16 h-28 w-60 opacity-20"></div>
                             <span class="relative w-fit rounded-full bg-sun-300 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-grape-900"><?= e($tms['tag']) ?></span>
                             <span class="relative mt-3 font-display text-xl font-semibold"><?= e($tms['title']) ?></span>
                             <span class="relative mt-1 text-sm text-grape-100"><?= e($tms['short']) ?></span>
-                            <img src="assets/img/exomind-patient.webp" alt="" class="relative mt-4 h-28 w-full rounded-xl bg-white object-cover object-[70%_center]">
+                            <img src="assets/img/exomind-patient.webp" alt="Patient seated in the ExoMind TMS chair" width="1600" height="844" loading="lazy" class="relative mt-4 h-28 w-full rounded-xl bg-white object-cover object-[70%_center]">
                             <span class="relative mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-sun-300">Explore TMS <?= icon('arrow', 'h-4 w-4 transition group-hover/tms:translate-x-1') ?></span>
                         </a>
                         <div class="col-span-3 flex flex-col">
                             <div class="grid flex-1 gap-1">
                                 <?php foreach (array_slice($services, 1) as $s): ?>
-                                    <a href="#get-started" data-service="<?= e($s['title']) ?>" class="group/item flex items-start gap-3 rounded-2xl p-3 transition hover:bg-grape-50">
+                                    <a href="<?= $s['url'] ?>" class="group/item flex items-start gap-3 rounded-2xl p-3 transition hover:bg-grape-50">
                                         <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sunrise-100 text-sunrise-600 transition group-hover/item:bg-sunrise-500 group-hover/item:text-white"><?= icon($s['icon'], 'h-5 w-5') ?></span>
                                         <span>
                                             <span class="block font-bold text-grape-900"><?= e($s['title']) ?></span>
@@ -170,7 +174,7 @@ require __DIR__ . '/inc/head.php';
                                     </a>
                                 <?php endforeach; ?>
                             </div>
-                            <a href="#services" class="mt-1 flex items-center justify-between rounded-2xl bg-cream px-4 py-3 text-sm font-medium text-ink/70 transition hover:text-grape-700">
+                            <a href="/services" class="mt-1 flex items-center justify-between rounded-2xl bg-cream px-4 py-3 text-sm font-medium text-ink/70 transition hover:text-grape-700">
                                 <span>Anxiety, insomnia, brain fog &amp; more</span>
                                 <span class="inline-flex items-center gap-1 font-bold text-grape-600">All services <?= icon('arrow', 'h-4 w-4') ?></span>
                             </a>
@@ -179,7 +183,7 @@ require __DIR__ . '/inc/head.php';
                 </div>
             </div>
             <a href="#tms" class="nav-link rounded-full px-4 py-2.5 font-medium text-ink/80 transition hover:text-grape-700" data-spy="tms">TMS / ExoMind</a>
-            <a href="#why-thrive" class="nav-link rounded-full px-4 py-2.5 font-medium text-ink/80 transition hover:text-grape-700" data-spy="why-thrive">Why Thrive</a>
+            <a href="/conditions" class="nav-link rounded-full px-4 py-2.5 font-medium text-ink/80 transition hover:text-grape-700">Conditions</a>
             <a href="#about" class="nav-link rounded-full px-4 py-2.5 font-medium text-ink/80 transition hover:text-grape-700" data-spy="about">About</a>
             <a href="#locations" class="nav-link rounded-full px-4 py-2.5 font-medium text-ink/80 transition hover:text-grape-700" data-spy="locations">Locations</a>
             <a href="#faq" class="nav-link rounded-full px-4 py-2.5 font-medium text-ink/80 transition hover:text-grape-700" data-spy="faq">FAQ</a>
@@ -209,7 +213,7 @@ require __DIR__ . '/inc/head.php';
             <p class="px-1 text-xs font-bold uppercase tracking-widest text-sunrise-600">Services</p>
             <div class="mt-2 grid gap-1 sm:grid-cols-2">
                 <?php foreach ($services as $i => $s): ?>
-                    <a href="<?= $i === 0 ? '#tms' : '#get-started' ?>" <?= $i ? 'data-service="' . e($s['title']) . '"' : '' ?> class="flex items-center gap-3 rounded-2xl p-2.5 transition hover:bg-grape-50 <?= $i === 0 ? 'bg-grape-50' : '' ?>">
+                    <a href="<?= $s['url'] ?>" class="flex items-center gap-3 rounded-2xl p-2.5 transition hover:bg-grape-50 <?= $i === 0 ? 'bg-grape-50' : '' ?>">
                         <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl <?= $i === 0 ? 'bg-grape-600 text-sun-300' : 'bg-sunrise-100 text-sunrise-600' ?>"><?= icon($s['icon'], 'h-5 w-5') ?></span>
                         <span class="leading-tight">
                             <span class="block font-bold text-grape-900"><?= e($s['title']) ?></span>
@@ -219,10 +223,12 @@ require __DIR__ . '/inc/head.php';
                 <?php endforeach; ?>
             </div>
             <div class="mt-4 grid grid-cols-2 gap-x-4 border-t border-grape-50 pt-4 text-lg font-medium">
-                <a href="#why-thrive" class="py-2.5">Why Thrive</a>
-                <a href="#about" class="py-2.5">About</a>
-                <a href="#locations" class="py-2.5">Locations</a>
-                <a href="#faq" class="py-2.5">FAQ</a>
+                <a href="/conditions" class="py-2.5">Conditions</a>
+                <a href="/about-jennifer-anderson" class="py-2.5">About</a>
+                <a href="/psychiatry-mesa-az" class="py-2.5">Locations</a>
+                <a href="/insurance" class="py-2.5">Insurance</a>
+                <a href="/faq" class="py-2.5">FAQ</a>
+                <a href="/blog" class="py-2.5">Blog</a>
             </div>
             <div class="mt-4 grid grid-cols-2 gap-3">
                 <a href="sms:<?= $practice['phone_raw'] ?>" class="flex items-center justify-center gap-2 rounded-full py-3 font-bold text-grape-700 ring-1 ring-grape-200"><?= icon('message', 'h-5 w-5') ?><span data-desktop="Call or text">Text us</span></a>
@@ -290,18 +296,18 @@ require __DIR__ . '/inc/head.php';
                 <?php foreach ($services as $i => $s): ?>
                     <?php if ($i === 0): ?>
                         <!-- Featured: TMS -->
-                        <a href="#tms" class="reveal group relative overflow-hidden rounded-[2rem] bg-grape-700 p-8 text-white shadow-lift transition hover:-translate-y-1 md:col-span-2 lg:row-span-2 lg:col-span-1 flex flex-col">
+                        <a href="/tms-therapy" class="reveal group relative overflow-hidden rounded-[2rem] bg-grape-700 p-8 text-white shadow-lift transition hover:-translate-y-1 md:col-span-2 lg:row-span-2 lg:col-span-1 flex flex-col">
                             <div class="sunburst pointer-events-none absolute -right-16 -top-10 h-48 w-80 opacity-30"></div>
                             <span class="relative inline-flex w-fit items-center gap-1.5 rounded-full bg-sun-300 px-3 py-1 text-xs font-bold uppercase tracking-wider text-grape-900"><?= e($s['tag']) ?></span>
                             <span class="relative mt-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 text-sun-300"><?= icon($s['icon'], 'h-7 w-7') ?></span>
                             <h3 class="relative mt-5 font-display text-3xl font-semibold"><?= e($s['title']) ?></h3>
                             <p class="relative mt-3 text-grape-100"><?= e($s['blurb']) ?></p>
-                            <img src="assets/img/exomind-patient.webp" alt="Patient relaxing during an ExoMind treatment" class="relative mt-6 w-full rounded-2xl bg-white object-cover lg:mt-auto">
+                            <img src="assets/img/exomind-patient.webp" alt="Patient relaxing during an ExoMind treatment" width="1600" height="844" loading="lazy" class="relative mt-6 w-full rounded-2xl bg-white object-cover lg:mt-auto">
                             <span class="relative mt-6 inline-flex items-center gap-2 font-bold text-sun-300">Explore TMS <?= icon('arrow', 'h-5 w-5 transition group-hover:translate-x-1') ?></span>
                         </a>
                     <?php else: ?>
-                        <a href="#get-started" data-service="<?= e($s['title']) ?>" class="reveal group relative isolate flex min-h-[22rem] flex-col justify-end overflow-hidden rounded-[2rem] p-7 text-white shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-lift">
-                            <img src="assets/img/<?= e($s['image']) ?>" alt="" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover <?= $s['pos'] ?> transition duration-700 group-hover:scale-105">
+                        <a href="<?= $s['url'] ?>" class="reveal group relative isolate flex min-h-[22rem] flex-col justify-end overflow-hidden rounded-[2rem] p-7 text-white shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-lift">
+                            <img src="assets/img/<?= e($s['image']) ?>" alt="<?= e($s['alt']) ?>" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover <?= $s['pos'] ?> transition duration-700 group-hover:scale-105">
                             <div class="absolute inset-0 -z-10 bg-gradient-to-t from-grape-900/95 from-10% via-grape-900/50 via-40% to-transparent to-65%"></div>
                             <span class="absolute left-6 top-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-grape-900/35 text-sun-300 ring-1 ring-white/25 backdrop-blur-md transition group-hover:bg-sunrise-500 group-hover:text-white group-hover:ring-sunrise-500"><?= icon($s['icon'], 'h-6 w-6') ?></span>
                             <h3 class="font-display text-2xl font-semibold leading-tight"><?= e($s['title']) ?></h3>
@@ -314,9 +320,10 @@ require __DIR__ . '/inc/head.php';
 
             <div class="reveal mt-10 flex flex-wrap items-center gap-2">
                 <span class="mr-2 font-medium text-ink/60">We also help with:</span>
-                <?php foreach ($also_treat as $t): ?>
-                    <span class="rounded-full bg-white px-4 py-1.5 text-sm font-medium text-grape-800 ring-1 ring-grape-100"><?= e($t) ?></span>
+                <?php foreach ($also_treat as $t => $slug): ?>
+                    <a href="/<?= $slug ?>" class="rounded-full bg-white px-4 py-1.5 text-sm font-medium text-grape-800 ring-1 ring-grape-100 transition hover:bg-grape-50 hover:ring-grape-300"><?= e($t) ?></a>
                 <?php endforeach; ?>
+                <a href="/conditions" class="inline-flex items-center gap-1 px-2 py-1.5 text-sm font-bold text-grape-600">All conditions <?= icon('arrow', 'h-4 w-4') ?></a>
             </div>
         </div>
     </section>
@@ -441,6 +448,7 @@ require __DIR__ . '/inc/head.php';
                 <div class="mt-8 flex flex-wrap gap-3">
                     <a href="#get-started" class="inline-flex items-center gap-2 rounded-full bg-grape-600 px-7 py-3.5 font-bold text-white transition hover:-translate-y-0.5 hover:bg-grape-700">Request a Consultation <?= icon('arrow', 'h-5 w-5') ?></a>
                     <a href="sms:<?= $practice['phone_raw'] ?>" class="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 font-bold text-grape-700 ring-1 ring-grape-200 transition hover:ring-grape-400"><?= icon('message', 'h-5 w-5') ?> <span data-desktop="Call or Text <?= e($practice['phone']) ?>">Text the Office</span></a>
+                    <a href="/about-jennifer-anderson" class="group inline-flex items-center gap-2 px-2 py-3.5 font-bold text-grape-700"><span class="border-b-2 border-sunrise-400 pb-0.5">More about Jennifer</span> <?= icon('arrow', 'h-5 w-5 transition group-hover:translate-x-1') ?></a>
                 </div>
             </div>
         </div>
@@ -519,7 +527,7 @@ require __DIR__ . '/inc/head.php';
             </div>
 
             <div id="google-reviews" class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-6">
-                <?php foreach ($reviews as $i => [$who, $quote]): ?>
+                <?php foreach (array_values($reviews) as $i => [$who, $quote]): ?>
                     <figure class="reveal flex flex-col rounded-[2rem] bg-white p-8 shadow-soft ring-1 ring-grape-100 <?= $i < 3 ? 'lg:col-span-2' : 'lg:col-span-3' ?> <?= $i === 4 ? 'md:col-span-2' : '' ?>">
                         <span class="block font-display text-6xl leading-[0.5] text-sunrise-400" aria-hidden="true">&ldquo;</span>
                         <blockquote class="mt-4 flex-1 text-lg leading-relaxed text-ink/75"><?= e($quote) ?></blockquote>
@@ -561,6 +569,7 @@ require __DIR__ . '/inc/head.php';
                             <p class="flex gap-3"><span class="text-grape-600"><?= icon('pin') ?></span><span><?= e($practice['mesa_addr']) ?><br><?= e($practice['mesa_city']) ?></span></p>
                             <p class="flex gap-3"><span class="text-grape-600"><?= icon('phone') ?></span><a href="tel:<?= $practice['phone_raw'] ?>" class="font-medium hover:text-grape-600"><?= e($practice['phone']) ?></a></p>
                             <a href="<?= e($practice['maps']) ?>" target="_blank" rel="noopener" class="inline-flex items-center gap-2 font-bold text-grape-600 hover:text-grape-800">Get Directions <?= icon('arrow', 'h-5 w-5') ?></a>
+                            <a href="/psychiatry-mesa-az" class="inline-flex items-center gap-2 font-bold text-grape-600 hover:text-grape-800">About our Mesa office <?= icon('arrow', 'h-5 w-5') ?></a>
                         </div>
                         <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 text-sm">
                             <?php foreach ($practice['hours'] as $d => $h): ?>
@@ -575,14 +584,15 @@ require __DIR__ . '/inc/head.php';
                     <p class="mt-4 text-ink/75">Jennifer continues to see patients in Southwest Washington through in-person and telehealth visits.</p>
                     <!-- TODO: add Vancouver address / visit schedule once confirmed -->
                     <p class="mt-4 flex gap-3"><span class="text-grape-600"><?= icon('video') ?></span>Telehealth available statewide</p>
+                    <a href="/psychiatry-vancouver-wa" class="mt-4 inline-flex items-center gap-2 font-bold text-grape-600 hover:text-grape-800">Care in Vancouver, WA <?= icon('arrow', 'h-5 w-5') ?></a>
                     <a href="#get-started" data-location="Vancouver, WA" class="mt-auto inline-flex items-center gap-2 pt-6 font-bold text-grape-600 hover:text-grape-800">Request a Vancouver Appointment <?= icon('arrow', 'h-5 w-5') ?></a>
                 </article>
             </div>
 
             <div class="reveal mt-10 rounded-[2rem] p-6 ring-1 ring-grape-100 sm:p-8">
-                <p class="font-display text-lg font-semibold text-grape-900">Insurance we accept</p>
+                <p class="font-display text-lg font-semibold text-grape-900">Insurance we accept <a href="/insurance" class="ml-2 text-sm font-bold text-grape-600 underline decoration-sunrise-400 underline-offset-2">Details</a></p>
                 <div class="mt-4 flex flex-wrap gap-2">
-                    <?php foreach (['Aetna', 'Blue Cross Blue Shield', 'Cigna', 'Curative', 'Humana', 'Medicare', 'Moda', 'Tricare', 'United Healthcare / Optum'] as $ins): ?>
+                    <?php foreach ($insurers as $ins): ?>
                         <span class="rounded-full bg-cream px-4 py-2 text-sm font-medium"><?= e($ins) ?></span>
                     <?php endforeach; ?>
                 </div>
@@ -612,81 +622,7 @@ require __DIR__ . '/inc/head.php';
         </div>
     </section>
 
-    <!-- ============ GET STARTED (FORM) ============ -->
-    <?php
-    $field = 'mt-1 w-full border-0 border-b border-grape-200 bg-transparent px-0 py-2.5 text-lg text-ink placeholder:text-ink/30 focus:border-grape-600 focus:outline-none focus:ring-0';
-    $label = 'text-xs font-bold uppercase tracking-widest text-ink/45';
-    ?>
-    <section id="get-started" class="scroll-mt-24 bg-grape-900 py-16 lg:py-24">
-        <div class="mx-auto grid max-w-7xl gap-14 px-4 sm:px-6 lg:grid-cols-12 lg:gap-20">
-            <div class="reveal text-white lg:col-span-5">
-                <p class="font-bold uppercase tracking-widest text-sun-300">Get started</p>
-                <h2 class="mt-4 font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">Ready to start <span class="text-sun-300">thriving?</span></h2>
-                <p class="mt-6 max-w-md text-lg leading-relaxed text-white/70">Leave a few details and we'll reach out the way you prefer. It takes about a minute.</p>
-                <a href="sms:<?= $practice['phone_raw'] ?>" class="group mt-10 inline-flex items-center gap-2 text-lg font-bold">
-                    <span class="text-white/60" data-desktop="or call or text">or text us</span>
-                    <span class="border-b-2 border-sunrise-400 pb-0.5 transition group-hover:border-sun-300"><?= e($practice['phone']) ?></span>
-                </a>
-            </div>
-
-            <form id="contact-form" action="<?= FORM_ENDPOINT ?>" method="post" accept-charset="UTF-8" class="reveal rounded-[2rem] bg-white p-7 sm:p-10 lg:col-span-7">
-                <div class="grid gap-x-8 gap-y-7 sm:grid-cols-2">
-                    <label class="block">
-                        <span class="<?= $label ?>">Name</span>
-                        <input required name="name" autocomplete="name" placeholder="First & last" class="<?= $field ?>">
-                    </label>
-                    <label class="block">
-                        <span class="<?= $label ?>">Mobile phone</span>
-                        <input required name="phone" type="tel" autocomplete="tel" placeholder="(480) 000-0000" class="<?= $field ?>">
-                    </label>
-                    <label class="block">
-                        <span class="<?= $label ?>">Interested in</span>
-                        <select id="f-service" name="service" class="<?= $field ?> cursor-pointer">
-                            <?php foreach ($services as $s): ?><option><?= e($s['title']) ?></option><?php endforeach; ?>
-                            <option>Not sure yet</option>
-                        </select>
-                    </label>
-                    <label class="block">
-                        <span class="<?= $label ?>">Location</span>
-                        <select id="f-location" name="location" class="<?= $field ?> cursor-pointer">
-                            <option>Mesa, AZ</option>
-                            <option>Vancouver, WA</option>
-                            <option>Telehealth (AZ or WA)</option>
-                        </select>
-                    </label>
-                    <label class="block">
-                        <span class="<?= $label ?>">Email</span>
-                        <input required name="email" type="email" autocomplete="email" placeholder="you@email.com" class="<?= $field ?>">
-                    </label>
-                    <fieldset>
-                        <legend class="<?= $label ?>">Reach me by</legend>
-                        <div class="mt-3 flex gap-2">
-                            <?php foreach (['Text', 'Call', 'Email'] as $k => $m): ?>
-                                <label class="cursor-pointer">
-                                    <input type="radio" name="contact_pref" value="<?= $m ?>" class="peer sr-only" <?= $k === 0 ? 'checked' : '' ?>>
-                                    <span class="inline-block rounded-full px-4 py-1.5 text-sm font-bold text-ink/60 ring-1 ring-grape-200 transition peer-checked:bg-grape-900 peer-checked:text-white peer-checked:ring-grape-900 peer-focus-visible:ring-2 peer-focus-visible:ring-grape-500"><?= $m ?></span>
-                                </label>
-                            <?php endforeach; ?>
-                        </div>
-                    </fieldset>
-                    <label class="block sm:col-span-2">
-                        <span class="<?= $label ?>">Message <span class="normal-case tracking-normal font-normal">(optional)</span></span>
-                        <textarea name="message" rows="3" placeholder="Anything you'd like us to know, like the best time to reach you" class="<?= $field ?> resize-y"></textarea>
-                    </label>
-                </div>
-
-                <div class="mt-10 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-                    <label class="flex max-w-xs items-start gap-3 text-sm text-ink/55">
-                        <input required type="checkbox" name="consent" class="mt-0.5 h-4 w-4 shrink-0 rounded border-grape-300 text-grape-600 focus:ring-grape-500">
-                        <span>OK to contact me by text, call or email. Msg &amp; data rates may apply; reply STOP to opt out. Please don't share medical details here. <a href="/privacy" class="font-bold text-grape-700 underline underline-offset-2">Privacy Policy</a></span>
-                    </label>
-                    <button type="submit" class="group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-sunrise-500 px-8 py-4 font-bold text-white transition hover:-translate-y-0.5 hover:bg-sunrise-600">
-                        Request a Consultation <?= icon('arrow', 'h-5 w-5 transition group-hover:translate-x-1') ?>
-                    </button>
-                </div>
-            </form>
-        </div>
-    </section>
+    <?php require __DIR__ . '/inc/contact-form.php'; ?>
 </main>
 
 <!-- ============ FOOTER ============ -->
@@ -724,16 +660,19 @@ require __DIR__ . '/inc/head.php';
                 <p class="text-xs font-bold uppercase tracking-widest text-white/40">Services</p>
                 <ul class="mt-4 space-y-2.5">
                     <?php foreach ($services as $i => $s): ?>
-                        <li><a href="<?= $i === 0 ? '#tms' : '#get-started' ?>" <?= $i ? 'data-service="' . e($s['title']) . '"' : '' ?> class="<?= $flink ?>"><?= e(str_replace(' with ExoMind', '', $s['title'])) ?></a></li>
+                        <li><a href="<?= $s['url'] ?>" class="<?= $flink ?>"><?= e(str_replace(' with ExoMind', '', $s['title'])) ?></a></li>
                     <?php endforeach; ?>
                 </ul>
             </div>
             <div class="lg:col-span-2">
                 <p class="text-xs font-bold uppercase tracking-widest text-white/40">Practice</p>
                 <ul class="mt-4 space-y-2.5">
-                    <li><a href="#why-thrive" class="<?= $flink ?>">Why Thrive</a></li>
-                    <li><a href="#about" class="<?= $flink ?>">About Jennifer</a></li>
-                    <li><a href="#faq" class="<?= $flink ?>">FAQ</a></li>
+                    <li><a href="/about-jennifer-anderson" class="<?= $flink ?>">About Jennifer</a></li>
+                    <li><a href="/conditions" class="<?= $flink ?>">Conditions We Treat</a></li>
+                    <li><a href="/insurance" class="<?= $flink ?>">Insurance</a></li>
+                    <li><a href="/faq" class="<?= $flink ?>">FAQ</a></li>
+                    <li><a href="/blog" class="<?= $flink ?>">Blog</a></li>
+                    <li><a href="/contact" class="<?= $flink ?>">Contact</a></li>
                     <li><a href="<?= e($practice['portal']) ?>" target="_blank" rel="noopener" class="<?= $flink ?>">Patient Portal</a></li>
                 </ul>
             </div>
@@ -741,12 +680,12 @@ require __DIR__ . '/inc/head.php';
                 <p class="text-xs font-bold uppercase tracking-widest text-white/40">Locations</p>
                 <div class="mt-4 grid gap-6 sm:grid-cols-2">
                     <div>
-                        <p class="font-bold text-white">Mesa, AZ</p>
+                        <a href="/psychiatry-mesa-az" class="font-bold text-white hover:text-sun-300">Mesa, AZ</a>
                         <p class="mt-1 leading-relaxed"><?= e($practice['mesa_addr']) ?><br><?= e($practice['mesa_city']) ?></p>
                         <a href="<?= e($practice['maps']) ?>" target="_blank" rel="noopener" class="mt-2 inline-flex items-center gap-1.5 text-sm font-bold text-sun-300 hover:text-white">Directions <?= icon('arrow', 'h-4 w-4') ?></a>
                     </div>
                     <div>
-                        <p class="font-bold text-white">Vancouver, WA</p>
+                        <a href="/psychiatry-vancouver-wa" class="font-bold text-white hover:text-sun-300">Vancouver, WA</a>
                         <p class="mt-1 leading-relaxed">In person &amp; telehealth</p>
                         <a href="tel:<?= $practice['phone_raw'] ?>" class="mt-2 inline-flex text-sm font-bold text-sun-300 hover:text-white"><?= e($practice['phone']) ?></a>
                     </div>

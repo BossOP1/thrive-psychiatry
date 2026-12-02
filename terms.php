@@ -8,8 +8,9 @@
 
 require __DIR__ . '/inc/site.php';
 
-$page_title = 'Terms of Use | Thrive Psychiatry & Wellness';
-$page_description = 'The terms that apply when you use the Thrive Psychiatry & Wellness website.';
+$page_title = 'Terms of Use | Thrive Psychiatry & Wellness, Mesa AZ';
+$page_path = '/terms';
+$page_description = 'The terms that apply when you use the Thrive Psychiatry & Wellness website, including our forms, text messaging and the information published on this site.';
 $legal_title = 'Terms of Use';
 $legal_updated = 'October 30, 2026';
 
