@@ -7,71 +7,44 @@ DirectoryIndex index.php index.html
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
-    # Uncomment once SSL is installed to force HTTPS + www
-    # RewriteCond %{HTTPS} off [OR]
-    # RewriteCond %{HTTP_HOST} !^www\. [NC]
-    # RewriteRule ^ https://www.wethrivepsychiatry.com%{REQUEST_URI} [R=301,L]
-
     # Keep internal files private
-    RewriteRule ^(inc/|build\.php$|netlify\.toml$|\.git) - [F,L]
+    RewriteRule ^(inc/|build\.php$|netlify\.toml$|tailwind\.config\.js$|src/|\.git) - [F,L]
 
-    # Old WordPress pages -> homepage (assets/img/redirection/thrive_psychiatry_sitemap.csv)
-    # New Patients
-    RewriteRule ^new-patients/?$ /? [R=301,L,NC]
-    # Meet Us
-    RewriteRule ^meet-us/?$ /? [R=301,L,NC]
-    # Patient Portal
-    RewriteRule ^patient-portal/?$ /? [R=301,L,NC]
-    # Insurance & Payment Options
-    RewriteRule ^insurance-and-payment-options/?$ /? [R=301,L,NC]
-    # Contact
-    RewriteRule ^contact/?$ /? [R=301,L,NC]
-    # FAQs
-    RewriteRule ^faq-s/?$ /? [R=301,L,NC]
-    # Blog Toolkit
-    RewriteRule ^blog(/.*)?$ /? [R=301,L,NC]
-    # Therapy Recommendations
-    RewriteRule ^therapy-recommendations/?$ /? [R=301,L,NC]
-    # Services
-    RewriteRule ^services/?$ /? [R=301,L,NC]
-    # ADHD Testing
-    RewriteRule ^adhd-testing/?$ /? [R=301,L,NC]
-    # Anger Management
-    RewriteRule ^anger-management/?$ /? [R=301,L,NC]
-    # Anxiety & Depression
-    RewriteRule ^anxiety-and-depression/?$ /? [R=301,L,NC]
-    # Behavioral Disorders
-    RewriteRule ^behavioral-health/?$ /? [R=301,L,NC]
-    # Bipolar Disorder / Mood Disorders
-    RewriteRule ^mood-disorders/?$ /? [R=301,L,NC]
-    # Cognitive Decline
-    RewriteRule ^cognitive-decline/?$ /? [R=301,L,NC]
-    # EMTONE
-    RewriteRule ^emtone/?$ /? [R=301,L,NC]
-    # EXOMIND
-    RewriteRule ^exomind/?$ /? [R=301,L,NC]
-    # Insomnia
-    RewriteRule ^insomnia/?$ /? [R=301,L,NC]
-    # Schizophrenia
-    RewriteRule ^schizophrenia/?$ /? [R=301,L,NC]
-    # Substance Use Disorder
-    RewriteRule ^what-is-a-substance-use-disorder/?$ /? [R=301,L,NC]
-    # Transcranial Magnetic Stimulation (TMS)
-    RewriteRule ^transcranial-magnetic-stimulation/?$ /? [R=301,L,NC]
-    # Brain Fog
-    RewriteRule ^brain-fog/?$ /? [R=301,L,NC]
-    # The Importance of Psychiatric Care
-    RewriteRule ^the-importance-of-psychiatric-care/?$ /? [R=301,L,NC]
-    # Wellness Treatment
-    RewriteRule ^wellness-treatment/?$ /? [R=301,L,NC]
+    # Old WordPress pages (assets/img/redirection/thrive_psychiatry_sitemap.csv) -> closest current page, in one hop.
+    # Old slugs that are live pages again (adhd-testing, insomnia, services, blog, contact...) only lose their trailing slash below.
+    RewriteRule ^new-patients/?$ https://www.wethrivepsychiatry.com/contact [R=301,L,NC]
+    RewriteRule ^meet-us/?$ https://www.wethrivepsychiatry.com/about-jennifer-anderson [R=301,L,NC]
+    RewriteRule ^patient-portal/?$ https://www.wethrivepsychiatry.com/ [R=301,L,NC]
+    RewriteRule ^insurance-and-payment-options/?$ https://www.wethrivepsychiatry.com/insurance [R=301,L,NC]
+    RewriteRule ^faq-s/?$ https://www.wethrivepsychiatry.com/faq [R=301,L,NC]
+    RewriteRule ^blog/.+$ https://www.wethrivepsychiatry.com/blog [R=301,L,NC]
+    RewriteRule ^therapy-recommendations/?$ https://www.wethrivepsychiatry.com/ [R=301,L,NC]
+    RewriteRule ^anxiety-and-depression/?$ https://www.wethrivepsychiatry.com/depression-treatment [R=301,L,NC]
+    RewriteRule ^behavioral-health/?$ https://www.wethrivepsychiatry.com/conditions [R=301,L,NC]
+    RewriteRule ^mood-disorders/?$ https://www.wethrivepsychiatry.com/bipolar-disorder [R=301,L,NC]
+    RewriteRule ^emtone/?$ https://www.wethrivepsychiatry.com/ [R=301,L,NC]
+    RewriteRule ^exomind/?$ https://www.wethrivepsychiatry.com/tms-therapy [R=301,L,NC]
+    RewriteRule ^transcranial-magnetic-stimulation/?$ https://www.wethrivepsychiatry.com/tms-therapy [R=301,L,NC]
+    RewriteRule ^what-is-a-substance-use-disorder/?$ https://www.wethrivepsychiatry.com/substance-use-disorder [R=301,L,NC]
+    RewriteRule ^the-importance-of-psychiatric-care/?$ https://www.wethrivepsychiatry.com/psychiatric-evaluation [R=301,L,NC]
+    RewriteRule ^wellness-treatment/?$ https://www.wethrivepsychiatry.com/services [R=301,L,NC]
 
     # /index.php or /index.html -> /
     RewriteCond %{THE_REQUEST} \s/+index\.(php|html)[\s?] [NC]
-    RewriteRule ^ / [R=301,L]
+    RewriteRule ^ https://www.wethrivepsychiatry.com/ [R=301,L]
 
     # /privacy.php or /privacy.html -> /privacy
     RewriteCond %{THE_REQUEST} \s/+([^.\s?]+)\.(php|html)[\s?] [NC]
-    RewriteRule ^ /%1 [R=301,L]
+    RewriteRule ^ https://www.wethrivepsychiatry.com/%1 [R=301,L]
+
+    # /page/ -> /page
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+)/$ https://www.wethrivepsychiatry.com/$1 [R=301,L]
+
+    # One host: https://www.
+    RewriteCond %{HTTPS} off [OR]
+    RewriteCond %{HTTP_HOST} !^www\. [NC]
+    RewriteRule ^ https://www.wethrivepsychiatry.com%{REQUEST_URI} [R=301,L]
 
     # /privacy -> privacy.php (PHP upload) or privacy.html (dist/ upload)
     RewriteCond %{REQUEST_FILENAME} !-d
