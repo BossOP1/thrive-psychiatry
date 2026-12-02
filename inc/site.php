@@ -3,7 +3,7 @@
  * Shared practice details for every page.
  */
 
-const SITE_URL = 'https://www.wethrivepsychiatry.com';
+defined('SITE_URL') || define('SITE_URL', 'https://www.wethrivepsychiatry.com');
 
 $practice = [
     'name'       => 'Thrive Psychiatry & Wellness',
@@ -41,4 +41,4 @@ $reviews = [
 $insurers = ['Aetna', 'Blue Cross Blue Shield', 'Cigna', 'Curative', 'Humana', 'Medicare', 'Moda', 'Tricare', 'United Healthcare / Optum'];
 
 require_once __DIR__ . '/helpers.php';
-require_once __DIR__ . '/pages.php';
+require __DIR__ . '/pages.php'; // not _once: build.php renders every page in one process, each in its own scope

@@ -49,14 +49,17 @@ $site_pages = [
     ],
 ];
 
+$GLOBALS['site_pages'] = $site_pages;
+
+if (!function_exists('page_info')) {
 function page_info(string $slug): ?array
 {
-    global $site_pages;
-    foreach ($site_pages as $group => $list) {
+    foreach ($GLOBALS['site_pages'] as $group => $list) {
         if (isset($list[$slug])) {
             [$label, $summary, $icon] = $list[$slug];
             return ['slug' => $slug, 'group' => $group, 'label' => $label, 'summary' => $summary, 'icon' => $icon];
         }
     }
     return null;
+}
 }
