@@ -8,7 +8,7 @@ DirectoryIndex index.php index.html
     RewriteEngine On
 
     # Keep internal files private
-    RewriteRule ^(inc/|build\.php$|netlify\.toml$|tailwind\.config\.js$|src/|\.git) - [F,L]
+    RewriteRule ^(inc/|build\.php$|netlify\.toml$|tailwind\.config\.js$|src/|assets/img/redirection/|\.git) - [F,L]
 
     # Old WordPress pages (assets/img/redirection/thrive_psychiatry_sitemap.csv) -> closest current page, in one hop.
     # Old slugs that are live pages again (adhd-testing, insomnia, services, blog, contact...) only lose their trailing slash below.
@@ -53,6 +53,11 @@ DirectoryIndex index.php index.html
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_FILENAME}.html -f
     RewriteRule ^([^/]+)$ $1.html [L]
+
+    # Anything else: branded 404 page (the page itself sends the 404 status)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ 404.php [L]
 </IfModule>
 
 <IfModule mod_headers.c>

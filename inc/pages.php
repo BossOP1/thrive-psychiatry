@@ -42,6 +42,7 @@ $site_pages = [
         'conditions' => ['Conditions We Treat', 'Depression, anxiety, ADHD, bipolar, sleep and more.', 'heart'],
     ],
     'blog' => [
+        // BLOG-SCHEDULER:CARDS
         'what-is-tms-therapy-like'                      => ['What is a TMS session actually like?', 'What happens in the chair, how it feels and how a course of TMS fits into your week.', 'zap'],
         'signs-your-antidepressant-is-not-working'      => ['Signs your antidepressant isn\'t working', 'How to tell when it\'s time to revisit your medication, and what your options are.', 'pill'],
         'psychiatric-nurse-practitioner-vs-psychiatrist' => ['Psychiatric nurse practitioner vs. psychiatrist', 'What a PMHNP does, how training differs and what that means for your care.', 'users'],
