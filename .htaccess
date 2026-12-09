@@ -24,8 +24,6 @@ DirectoryIndex index.php index.html
     RewriteRule ^patient-portal/?$ /? [R=301,L,NC]
     # Insurance & Payment Options
     RewriteRule ^insurance-and-payment-options/?$ /? [R=301,L,NC]
-    # Contact
-    RewriteRule ^contact/?$ /? [R=301,L,NC]
     # FAQs
     RewriteRule ^faq-s/?$ /faq? [R=301,L,NC]
     # Blog Toolkit

@@ -24,24 +24,24 @@ $conditions = [
         'meta_title' => 'Anger Management in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Psychiatric help for anger that feels out of control, in Mesa, AZ and by telehealth in Arizona and Washington. Find the causes, learn your triggers and build better tools.',
         'h1'         => 'When anger starts running your life.',
-        'lede'       => 'Everyone gets angry. But when it flares fast, pushes people away or damages relationships, it\'s worth getting help. We\'ll look at what\'s behind it and build tools that work.',
+        'lede'       => 'Everyone experiences anger. But when it becomes difficult to manage, pushes people away, or damages relationships, it may be time to seek support. We\'ll work with you to understand what\'s behind your anger and develop healthier ways to manage it.',
         'cta'        => 'Request an Appointment',
 
         'signs_title' => 'Signs anger may be a problem',
         'signs' => [
             'Going from calm to furious in seconds',
-            'Lashing out verbally or physically over small things',
+            'Lashing out verbally or physically in response to minor frustrations',
             'Pushing people away when they try to get close',
-            'Drinking or using substances to cope, or getting angrier when you do',
-            'Regret afterward, or loved ones walking on eggshells',
-            'Physical signs like a racing heart or high blood pressure',
+            'Using alcohol or other substances to cope with anger, or experiencing increased anger after using them',
+            'Feeling regret after angry outbursts or noticing loved ones walking on eggshells around you',
+            'Physical reactions during anger, such as a racing heart or muscle tension',
         ],
 
         'sections' => [
             [
                 'h' => 'Anger is often a signal',
                 'p' => [
-                    'Uncontrolled anger can build over time from a hard relationship or situation, and it can also be rooted in past trauma. It often travels with other conditions like ADHD, depression, anxiety, bipolar disorder or substance use. Finding the cause is the first step to getting it under control.',
+                    'Difficulty managing anger can develop over time due to challenging relationships, stressful situations, or past trauma. It may also be associated with conditions such as ADHD, depression, anxiety, bipolar disorder, or substance use disorders. Understanding the underlying causes is an important step toward managing anger effectively.',
                 ],
             ],
             [
@@ -49,18 +49,18 @@ $conditions = [
                 'style' => 'rows',
                 'cards' => [
                     [null, 'Find the cause', 'A thorough evaluation of what\'s driving the anger, including any underlying conditions.'],
-                    [null, 'Know your triggers', 'Learn to spot the people, places and situations that set you off, and how to handle them.'],
-                    [null, 'Calm-down tools', 'Breathing practices and other strategies to stop an outburst before it starts.'],
-                    [null, 'Therapy', 'Cognitive behavioral therapy (CBT) to change the thought patterns that fuel anger.'],
-                    [null, 'Medication', 'When appropriate, medication to take the edge off and treat any underlying condition.'],
+                    [null, 'Know your triggers', 'Learn to recognize the people, places, and situations that trigger anger and develop healthier ways to respond.'],
+                    [null, 'Coping strategies', 'Breathing exercises and other techniques to help manage anger before it escalates.'],
+                    [null, 'Therapy', 'Cognitive behavioral therapy (CBT) can help identify and change thought patterns that contribute to anger.'],
+                    [null, 'Medication', 'When appropriate, medication management may help address underlying conditions that contribute to difficulties managing anger.'],
                 ],
             ],
             [
                 'h' => 'Private, one-on-one care',
                 'panel' => true,
-                'image' => ['telehealth-online.webp', 'Provider meeting with a patient by video call', 'object-center'],
+                'image' => ['telehealth-online.webp', 'Provider meeting with a patient by video call', 'object-right'],
                 'p' => [
-                    'Group classes help some people, but many prefer one-on-one care. Anger management visits can be done by secure telehealth, from the privacy of home, anywhere in Arizona or Washington.',
+                    'While group classes may benefit some individuals, others prefer personalized, one-on-one care. Anger management appointments are also available through secure telehealth, allowing you to receive care from the privacy of your home anywhere in Arizona or Washington.',
                 ],
             ],
         ],
@@ -68,9 +68,9 @@ $conditions = [
         'related' => ['psychiatric-evaluations', 'medication-management', 'adhd-testing'],
 
         'faqs' => [
-            ['Can anger management be done by telehealth?', 'Yes. Visits can be done by secure video anywhere in Arizona or Washington.'],
+            ['Is anger management available through telehealth?', 'Yes. Visits can be done by secure video anywhere in Arizona or Washington.'],
             ['Is medication part of anger management?', 'Sometimes. Many people do well with therapy and strategies alone. If an underlying condition is involved, medication may help, and we\'ll decide together.'],
-            ['Do you see teens for anger?', 'Yes. We see children, teens and adults. For kids, see our page on behavioral disorders too.'],
+            ['Do you provide anger management care for teens?', 'Yes. We see children, teens and adults. For kids, see our page on behavioral disorders too.'],
         ],
     ],
 
@@ -83,10 +83,11 @@ $conditions = [
         'image' => 'doctor-boy-mother.webp',
         'pos'   => 'object-center',
         'alt'   => 'Provider talking with a young boy and his mother',
+        'hero'  => ['child-family-session.webp', 'Child and parent talking with a provider at a small table', 'aspect-[3/2]'],
 
         'meta_title' => 'Child & Teen Behavioral Disorders in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Evaluation and treatment for behavioral disorders in children and teens in Mesa, AZ, including ODD, ADHD, anxiety and depression. Care led by a former special education teacher.',
-        'h1'         => 'Behavior problems aren\'t just a phase.',
+        'h1'         => 'When behavior becomes a bigger concern.',
         'lede'       => 'Arguing, fighting, lying and constant meltdowns are exhausting for the whole family. The earlier we understand what\'s behind them, the better the outcome.',
         'cta'        => 'Request an Evaluation',
 
@@ -104,7 +105,7 @@ $conditions = [
             [
                 'h' => 'Don\'t wait for it to pass',
                 'p' => [
-                    'Being a child or teen today is hard, and most young people find their way through. Some struggle more. Behaviors like arguing, fighting, lying and bullying need attention early, because without help they can grow into more serious problems that hurt the child or others.',
+                    'Growing up comes with challenges, and some children and teens may need additional support. Persistent behavioral concerns, such as frequent arguing, aggression, lying, or bullying, may benefit from early evaluation and appropriate care.',
                 ],
                 'image' => ['woman-child-couch.webp', 'Mother and young child laughing together on a sofa', 'object-center'],
             ],
@@ -117,7 +118,7 @@ $conditions = [
                     [null, 'Anxiety', 'Worry that shows up as irritability or avoidance.'],
                     [null, 'Depression', 'Moodiness, withdrawal and loss of interest.'],
                     [null, 'OCD', 'Repetitive thoughts or behaviors that are hard to stop.'],
-                    [null, 'Emotional behavioral disorder', 'Emotional reactions that get in the way of school and home.'],
+                    [null, 'Emotional and behavioral difficulties', 'Difficulty managing emotions and behaviors that interfere with daily life at school or home.'],
                 ],
             ],
             [
@@ -152,7 +153,7 @@ $conditions = [
         'meta_title' => 'Bipolar Disorder Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Diagnosis and treatment for bipolar I, bipolar II and cyclothymia in Mesa, AZ and by telehealth in Arizona and Washington. Personalized plans and ongoing medication management.',
         'h1'         => 'Steadier ground for big highs and lows.',
-        'lede'       => 'Bipolar and other mood disorders swing between low, depressive periods and high, manic ones. With the right diagnosis and plan, many people find much more stability.',
+        'lede'       => 'Bipolar disorder can involve episodes of depression, mania, or hypomania that affect mood, energy, and daily functioning. With an accurate diagnosis and personalized treatment plan, many people can achieve greater mood stability.',
         'cta'        => 'Request an Appointment',
 
         'signs_title' => 'Signs of a manic episode',
@@ -169,8 +170,8 @@ $conditions = [
             [
                 'h' => 'What is a mood disorder?',
                 'p' => [
-                    'A mood disorder combines low moods and high moods. Low periods look like depression: losing interest in activities, sleep problems, fatigue, weight changes, trouble concentrating and feeling worthless.',
-                    'What sets it apart from depression is mania. Milder mania may last a few days while someone still keeps up with work and life. More severe mania is more intense, gets in the way of functioning, and can sometimes require hospitalization.',
+                    'Mood disorders are mental health conditions that affect a person\'s emotional state, energy levels, and daily functioning. Depressive symptoms may include loss of interest in activities, sleep problems, fatigue, weight changes, difficulty concentrating, and feelings of worthlessness.',
+                    'Bipolar disorder is distinguished from depressive disorders by the presence of manic or hypomanic episodes. Hypomania is less severe than mania, while manic episodes can significantly interfere with daily functioning and may require hospitalization.',
                 ],
                 'image' => ['hands-comfort.webp', 'Two people holding hands across a table in support', 'object-center'],
             ],
@@ -188,8 +189,8 @@ $conditions = [
                 'style' => 'rows',
                 'cards' => [
                     [null, 'Bipolar I', 'Includes at least one full manic episode, often with depressive episodes too.'],
-                    [null, 'Bipolar II', 'Depressive episodes along with milder highs, called hypomania.'],
-                    [null, 'Cyclothymia', 'Ongoing ups and downs that are milder but long-lasting.'],
+                    [null, 'Bipolar II', 'Characterized by major depressive episodes and hypomanic episodes, without a history of full manic episodes.'],
+                    [null, 'Cyclothymia', 'Long-term fluctuations involving hypomanic and depressive symptoms that do not meet the full criteria for hypomanic or major depressive episodes.'],
                 ],
             ],
         ],
@@ -197,7 +198,7 @@ $conditions = [
         'related' => ['anxiety-and-depression', 'medication-management', 'psychiatric-evaluations'],
 
         'faqs' => [
-            ['How is bipolar disorder diagnosed?', 'Through a thorough evaluation of your history, including past highs and lows. Family members\' observations can help too.'],
+            ['How is bipolar disorder diagnosed?', 'Through a comprehensive psychiatric evaluation that considers your medical history, symptoms, and history of depressive, manic, or hypomanic episodes. With your permission, observations from family members may also help inform the evaluation.'],
             ['Is medication needed for bipolar disorder?', 'Medication is often an important part of treatment, alongside therapy and routines. We\'ll explain your options and decide together.'],
             ['Can follow-ups be done by telehealth?', 'Yes. Most follow-ups can be done by secure video in Arizona and Washington.'],
         ],
@@ -212,6 +213,7 @@ $conditions = [
         'image' => 'insomnia-pillow.webp',
         'pos'   => 'object-center',
         'alt'   => 'Person lying in bed covering their face with a pillow',
+        'hero'  => ['awake-in-bed.webp', 'Woman lying awake in bed', 'aspect-[3/2]'],
 
         'meta_title' => 'Insomnia Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Evaluation and treatment for insomnia in Mesa, AZ and by telehealth in Arizona and Washington. We look for the cause and build a plan for better sleep.',
@@ -233,8 +235,8 @@ $conditions = [
             [
                 'h' => 'Two kinds of insomnia',
                 'cards' => [
-                    ['clock', 'Acute insomnia', 'Lasts from one night to a couple of weeks. It\'s often brought on by stress, emotional issues, illness or certain medications.'],
-                    ['calendar', 'Chronic insomnia', 'Happens at least three nights a week for several months. It\'s often linked to long-term stress, pain or mood conditions like depression.'],
+                    ['clock', 'Acute insomnia', 'Short-term insomnia that lasts less than three months. It may be triggered by stress, emotional difficulties, illness, or certain medications.'],
+                    ['calendar', 'Chronic insomnia', 'Difficulty sleeping that occurs at least three nights a week for three months or longer. It may be associated with stress, chronic pain, or mental health conditions such as depression and anxiety.'],
                 ],
             ],
             [
@@ -250,8 +252,8 @@ $conditions = [
                 'cards' => [
                     [null, 'Better sleep habits', 'Some short-term insomnia improves with changes to routines and sleep habits.'],
                     [null, 'Treat the root cause', 'For chronic insomnia, we treat what\'s driving it, such as anxiety, depression or stress.'],
-                    [null, 'Behavioral therapy', 'Techniques like relaxation exercises that build healthier sleep behaviors.'],
-                    [null, 'Medication', 'When insomnia is making it hard to get through the day, we may discuss a prescription sleep aid.'],
+                    [null, 'Behavioral therapy', 'Behavioral approaches, such as cognitive behavioral therapy for insomnia (CBT-I), can help improve sleep habits and address thoughts and behaviors that interfere with sleep.'],
+                    [null, 'Medication', 'When clinically appropriate, medication may be considered based on your symptoms, medical history, and individual treatment needs.'],
                 ],
             ],
         ],
@@ -278,7 +280,7 @@ $conditions = [
         'meta_title' => 'Brain Fog Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Evaluation and care for brain fog in Mesa, AZ, including ExoMind TMS as a cognitive tune-up. Find what\'s affecting your focus, memory and mental clarity.',
         'h1'         => 'Clear the fog. Feel sharp again.',
-        'lede'       => 'Brain fog can make it hard to concentrate, remember things and stay organized. We\'ll look at what\'s behind it, and offer ExoMind TMS as a cognitive tune-up.',
+        'lede'       => 'Brain fog can make it hard to concentrate, remember things, and stay organized. We\'ll work with you to identify potential underlying causes and explore treatment options based on your individual needs.',
         'cta'        => 'Request an Appointment',
 
         'signs_title' => 'Brain fog can feel like',
@@ -313,10 +315,10 @@ $conditions = [
             [
                 'h' => 'ExoMind TMS as a cognitive tune-up',
                 'p' => [
-                    'ExoMind uses gentle magnetic pulses to activate areas of the brain involved in thinking and mental performance. There\'s no surgery, no medication and no anesthesia. You stay awake and can go right back to your day.',
-                    'We start by evaluating your concerns and goals to see if a cognitive tune-up is right for you.',
+                    'ExoMind is a non-invasive form of transcranial magnetic stimulation (TMS) that uses magnetic pulses to stimulate targeted areas of the brain. Treatment does not require anesthesia, and patients can typically return to their daily activities after each session.',
+                    'We start by evaluating your symptoms, medical history, and treatment goals to determine whether ExoMind TMS may be an appropriate option for you.',
                 ],
-                'image' => ['exomind-patient.webp', 'Woman relaxing in the ExoMind treatment chair', 'object-[70%_center]'],
+                'image' => ['exomind-device.webp', 'ExoMind TMS device', 'object-center'],
             ],
         ],
 
@@ -324,7 +326,7 @@ $conditions = [
 
         'faqs' => [
             ['When should I get help for brain fog?', 'Occasional fogginess during stressful times is common. If it lasts or gets in the way of work, conversations or daily life, it\'s worth an evaluation.'],
-            ['Is ExoMind right for everyone with brain fog?', 'Not always. Brain fog has many causes, so we evaluate yours first and recommend what fits.'],
+            ['Could ExoMind TMS be an appropriate treatment option for me?', 'Brain fog can have many underlying causes. We begin with a comprehensive evaluation to identify potential contributing factors and recommend appropriate treatment options based on your individual needs.'],
             ['Are TMS consultations free?', 'Yes. Your ExoMind consultation is free, with no obligation.'],
         ],
     ],
@@ -369,15 +371,15 @@ $conditions = [
                 'cards' => [
                     [null, 'Your story', 'What you\'ve noticed, when it started and how it affects daily life.'],
                     [null, 'Your health', 'A review of your health history, medications, sleep and mood.'],
-                    [null, 'Next steps', 'Whether treatment, further evaluation or ExoMind TMS makes sense for you.'],
+                    [null, 'Next steps', 'Determine appropriate treatment options, further evaluations, or specialist referrals based on your individual needs.'],
                 ],
             ],
             [
-                'h' => 'ExoMind TMS as a cognitive tune-up',
+                'h' => 'Exploring ExoMind TMS',
                 'panel' => true,
                 'p' => [
-                    'We offer ExoMind TMS for people who want to support cognitive function. It uses magnetic pulses to stimulate targeted areas of the brain, with no surgery, anesthesia or sedation, and you can return to your normal activities right after.',
-                    'Because cognitive changes have many causes, ExoMind isn\'t right for everyone. We\'ll evaluate your needs first and explain what to expect before you decide.',
+                    'ExoMind is a non-invasive form of transcranial magnetic stimulation (TMS) that uses magnetic pulses to stimulate targeted areas of the brain. Treatment does not require surgery, anesthesia, or sedation, and patients can typically return to their daily activities after each session.',
+                    'Because cognitive changes can have many underlying causes, we take the time to understand your symptoms, medical history, and individual goals. Our team will discuss available treatment options, including whether ExoMind TMS may be appropriate for your overall care needs.',
                 ],
             ],
         ],
@@ -385,8 +387,8 @@ $conditions = [
         'related' => ['transcranial-magnetic-stimulation', 'psychiatric-evaluations', 'medication-management'],
 
         'faqs' => [
-            ['Can a family member come to the appointment?', 'Yes. Family members often notice changes first, and their input can be very helpful.'],
-            ['Is ExoMind right for me?', 'It depends on what\'s behind your symptoms. We evaluate your concerns first and help you decide.'],
+            ['Can a family member come to the appointment?', 'Yes, with your permission. Family members can provide valuable insights into changes in memory, thinking, and daily functioning.'],
+            ['Is ExoMind right for me?', 'ExoMind may not be appropriate for everyone. We begin by evaluating your symptoms, medical history, and individual needs to determine suitable care options and discuss whether ExoMind may be appropriate for any coexisting conditions.'],
             ['Are TMS consultations free?', 'Yes. Your ExoMind consultation is free, with no obligation.'],
         ],
     ],
@@ -400,6 +402,7 @@ $conditions = [
         'image' => 'young-men-walking.webp',
         'pos'   => 'object-center',
         'alt'   => 'Two young men walking together on a path outdoors',
+        'hero'  => ['young-adult-session.webp', 'Young man talking with a provider', 'aspect-video'],
 
         'meta_title' => 'Schizophrenia Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Personalized psychiatric care for schizophrenia in Mesa, AZ and by telehealth in Arizona and Washington. Early treatment, medication management and support for families.',
@@ -421,23 +424,23 @@ $conditions = [
             [
                 'h' => 'Understanding schizophrenia',
                 'p' => [
-                    'Schizophrenia usually emerges in late adolescence or early adulthood. Its causes aren\'t fully understood, but genetics, environment and brain chemistry likely all play a role. It often runs in families, and stressful life events or drug use can trigger its onset.',
-                    'It exists on a spectrum, based on how long symptoms last and how severe they are.',
+                    'Schizophrenia usually emerges in late adolescence or early adulthood. Its causes aren\'t fully understood, but genetics, environment and brain chemistry likely all play a role. A family history of schizophrenia, stressful life events, and certain substance use may increase the risk of developing the condition.',
+                    'Symptoms can vary in severity, duration, and impact on daily functioning from person to person.',
                 ],
             ],
             [
                 'h' => 'Common symptoms',
                 'cards' => [
-                    ['sun', 'Delusions', 'Believing something that isn\'t true, like having special powers or that others are out to get you.'],
+                    ['sun', 'Delusions', 'Strongly held beliefs that persist despite evidence to the contrary, such as believing one has special powers or is being threatened by others.'],
                     ['message', 'Hallucinations', 'Hearing, seeing, smelling or feeling things others don\'t. Hearing voices is most common.'],
                     ['book', 'Disorganized speech', 'Jumbled speech, unusual word choices or made-up words that are hard for others to follow.'],
-                    ['moon', 'Negative symptoms', 'Flat emotion, avoiding people, losing interest and difficulty holding a conversation.'],
+                    ['moon', 'Negative symptoms', 'Reduced emotional expression, social withdrawal, decreased motivation, and reduced speech.'],
                 ],
             ],
             [
                 'h' => 'Early treatment makes a difference',
                 'p' => [
-                    'For many people, symptoms can be managed with medication and support, and symptoms are usually better controlled when treatment starts soon after they begin. We provide personalized care and ongoing medication management, and we work with families and other providers to keep care connected.',
+                    'For many people, symptoms can be managed with medication and support, and symptoms are usually better controlled when treatment starts soon after they begin. We provide personalized care and ongoing medication management, collaborating with families and other healthcare providers, with the patient\'s consent, to support continuity of care.',
                 ],
                 'image' => ['hands-stack.webp', 'Group of people stacking their hands together in support', 'object-center'],
             ],
@@ -448,7 +451,7 @@ $conditions = [
         'faqs' => [
             ['Can family members be involved?', 'Yes, with the patient\'s permission. Family support can make a big difference.'],
             ['Is schizophrenia treatable?', 'Many people manage their symptoms well with medication and support, especially when treatment starts early.'],
-            ['Can visits be done by telehealth?', 'Many follow-ups can be done by secure video in Arizona and Washington.'],
+            ['Can visits be done by telehealth?', 'Yes. Follow-up appointments may be conducted through secure telehealth in Arizona and Washington when clinically appropriate.'],
         ],
     ],
 
@@ -461,6 +464,7 @@ $conditions = [
         'image' => 'group-living-room.webp',
         'pos'   => 'object-center',
         'alt'   => 'Man meeting with a counselor in a comfortable office',
+        'hero'  => ['one-on-one-consult.webp', 'Two women in a one-on-one conversation by a bright window', 'aspect-[3/2]'],
 
         'meta_title' => 'Substance Use Disorder Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Alcohol and opioid detox planning and medication-assisted treatment (MAT) in Mesa, AZ, including Suboxone and naltrexone, plus care for underlying mental health conditions.',
@@ -481,16 +485,16 @@ $conditions = [
             [
                 'h' => 'What is a substance use disorder?',
                 'p' => [
-                    'A substance use disorder (SUD) is when someone keeps using a substance that impairs their daily life, even when it\'s causing harm. Physical dependence builds, so more is needed to get the same feeling. Many people have tried to stop on their own and couldn\'t.',
+                    'A substance use disorder (SUD) is a condition characterized by difficulty controlling the use of alcohol or other substances despite harmful consequences. It can affect a person\'s health, relationships, responsibilities, and daily functioning. With appropriate treatment and support, recovery is possible.',
                 ],
                 'image' => ['two-men-talking.webp', 'Two men talking openly across a table', 'object-center'],
             ],
             [
-                'h' => 'Detox, planned safely',
+                'h' => 'Medically guided detox',
                 'style' => 'rows',
                 'cards' => [
-                    [null, 'Alcohol', 'Detox often needs a medical setting because of risks like seizures. Light use may be managed at home with medications for withdrawal symptoms. Being honest about how much you drink helps us plan safely.'],
-                    [null, 'Opioids', 'Detox can happen in a facility or at home, ideally with a support person to help with medications. Today most opioid use involves fentanyl, which is dangerous and often mixed with other drugs.'],
+                    [null, 'Alcohol', 'Alcohol withdrawal can involve serious health risks. A medical evaluation helps determine whether outpatient withdrawal management is appropriate or whether a higher level of care is needed.'],
+                    [null, 'Opioids', 'Opioid withdrawal management should be guided by a healthcare professional. We assess your individual needs and recommend appropriate treatment options and ongoing recovery support.'],
                 ],
             ],
             [
@@ -503,7 +507,7 @@ $conditions = [
                     [null, 'Naltrexone', 'Helps reduce cravings for alcohol or opioids. Not an opioid. Also available as a monthly injection.'],
                     [null, 'Acamprosate', 'Helps reduce alcohol cravings.'],
                     [null, 'Disulfiram', 'Causes unpleasant effects if you drink, so it acts as a deterrent.'],
-                    [null, 'Suboxone', 'Prescribed outpatient for opioid use, without the high of other opioids.'],
+                    [null, 'Suboxone', 'Used to treat opioid use disorder by helping reduce withdrawal symptoms and cravings under medical supervision.'],
                 ],
             ],
             [
@@ -513,9 +517,9 @@ $conditions = [
                     'Recovery is a big change, and therapy is strongly recommended alongside medication. We\'ll also look for underlying conditions, like depression, anxiety or ADHD, that may be fueling substance use.',
                 ],
                 'cards' => [
-                    [null, 'Alcohol light-use detox', 'Planned and monitored with you.'],
+                    [null, 'Outpatient alcohol withdrawal management', 'Planned and monitored with you.'],
                     [null, 'Alcohol maintenance', 'Naltrexone, disulfiram or acamprosate.'],
-                    [null, 'Opioid Suboxone detox', 'A safe, structured taper.'],
+                    [null, 'Opioid withdrawal management', 'Individualized, medically guided treatment.'],
                     [null, 'Opioid maintenance', 'Suboxone or naltrexone.'],
                 ],
             ],
@@ -525,8 +529,8 @@ $conditions = [
 
         'faqs' => [
             ['Is the evaluation done in person?', 'Yes. Substance use evaluations are done in person in our Mesa office. Follow-ups can usually be done by telehealth.'],
-            ['Can I detox at home?', 'Sometimes, depending on the substance and how much you use. Alcohol detox often needs a medical setting. We\'ll make a safe plan together.'],
-            ['Is what I share kept private?', 'Yes. Your care is confidential. Being honest about your use helps us keep you safe.'],
+            ['Can I detox at home?', 'Depending on the substance, your medical history, and withdrawal risks, outpatient detox may be an option. A medical evaluation is necessary to determine the most appropriate level of care before beginning detox.'],
+            ['Is what I share kept private?', 'Yes. We respect your privacy and protect your personal health information in accordance with applicable confidentiality laws. Open and honest communication helps us provide appropriate, personalized care.'],
         ],
     ],
 ];

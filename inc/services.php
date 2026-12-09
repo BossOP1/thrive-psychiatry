@@ -29,7 +29,7 @@ $services = [
     [
         'url'   => 'transcranial-magnetic-stimulation',
         'title' => 'TMS with ExoMind',
-        'blurb' => 'A modern, medication-free treatment for depression that hasn\'t lifted with medication alone. Sit back, relax, and get on with your day.',
+        'blurb' => 'A modern, non-invasive treatment option for depression that has not improved with medication alone. Sit back, relax, and return to your daily routine after treatment.',
         'short' => 'Medication-free depression treatment',
         'icon'  => 'zap',
         'tag'   => 'Free consultation',
@@ -110,6 +110,7 @@ $services = [
         'icon'  => 'target',
         'image' => 'service-adhd.webp',
         'pos'   => 'object-[30%_center]',
+        'hero'  => ['adhd-family-consult.webp', 'Provider talking with a boy and his grandfather', 'aspect-video'],
 
         'meta_title' => 'ADHD Testing & Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'In-person ADHD evaluations for children, teens and adults in Mesa, AZ, including TOVA computerized testing, followed by a treatment plan built around school, work and family.',
@@ -124,7 +125,7 @@ $services = [
             'Starting tasks and rarely finishing them',
             'Disorganization and poor time management',
             'Impulsive decisions, a quick temper or mood swings',
-            'Easily frustrated, with few coping skills',
+            'Difficulty sustaining attention or following instructions',
         ],
 
         'sections' => [
@@ -145,7 +146,8 @@ $services = [
                 'style' => 'rows',
                 'p' => [
                     'There\'s no blood test for ADHD. A diagnosis comes from a thorough, in-person evaluation of your background, school history and relationships, plus rating scales from you, or for a child, from parents and teachers.',
-                    'We also use the TOVA (Test of Variables of Attention), a computerized test for ages 4 and up that measures attention, consistency, processing speed, distractibility and self-control. Language and learning disabilities don\'t affect the results. We use it three times:',
+                    'We also use the TOVA (Test of Variables of Attention), a computerized assessment that measures attention and impulse control. The results are considered alongside clinical evaluations, medical history, and other relevant information to support an accurate diagnosis.',
+                    'We may use it at three points in your care:',
                 ],
                 'cards' => [
                     [null, 'Baseline', 'Before any treatment, so we know your starting point.'],
@@ -158,7 +160,7 @@ $services = [
                 'image' => ['mother-boy.webp', 'Mother and young son smiling at each other', 'object-center'],
                 'panel' => true,
                 'p' => [
-                    'For many people, medication makes a real difference. But it isn\'t enough on its own. Strategies, routines and recognizing your own patterns matter just as much, and parents and partners benefit from learning how to help and reduce conflict at home.',
+                    'Medication can be an important part of ADHD treatment for many individuals. Depending on individual needs, treatment may also include behavioral strategies, structured routines, and practical tools to support daily functioning at school, work, and home. Parents and partners may also benefit from guidance on how to provide support.',
                     'Jennifer spent 22 years as a special and general education teacher, and Weston specializes in ADHD for all ages. Together they bring a practical understanding of how ADHD shows up at school, at work and at home.',
                 ],
             ],
@@ -184,56 +186,57 @@ $services = [
         'url'   => 'medication-management',
         'title' => 'Medication Management',
         'blurb' => 'Thoughtful prescribing and real follow-up. We adjust together, and you can text us between visits.',
-        'short' => 'Thoughtful prescribing, real follow-up',
+        'short' => 'Thoughtful prescribing and ongoing follow-up care',
         'icon'  => 'pill',
         'image' => 'service-medication.webp',
         'pos'   => 'object-[center_30%]',
+        'hero'  => ['medication-consult.webp', 'Provider discussing medication with a patient', 'aspect-video'],
 
         'meta_title' => 'Psychiatric Medication Management in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Psychiatric medication management for children, teens and adults in Mesa, AZ and Vancouver, WA. Careful prescribing, 30-minute follow-ups, telehealth visits and texting between appointments.',
-        'h1'         => 'Medication management that actually manages.',
-        'lede'       => 'Thoughtful prescribing and real follow-up. We make decisions together, adjust as you go, and you can text us between visits.',
+        'h1'         => 'Personalized medication management for your mental health.',
+        'lede'       => 'Thoughtful prescribing, personalized treatment plans, and ongoing support. We work with you to monitor your progress, address concerns, and make adjustments as needed.',
         'cta'        => 'Request an Appointment',
 
         'signs_title' => 'This may be a good fit if',
         'signs' => [
-            'You\'re thinking about medication for the first time',
-            'Your current medication isn\'t working the way you hoped',
-            'You\'re dealing with side effects you don\'t like',
-            'You feel rushed through short appointments elsewhere',
-            'You\'re taking several medications and want a fresh review',
-            'You want a provider who also works with your therapist',
+            'You\'re considering medication as part of your treatment',
+            'Your current medication isn\'t providing adequate symptom relief',
+            'You\'re experiencing medication-related side effects',
+            'You\'re looking for more comprehensive medication management',
+            'You would like a review of your current medications',
+            'You\'re looking for coordinated mental health care',
         ],
 
         'sections' => [
             [
-                'h' => 'Medication is a tool, not the whole plan',
+                'h' => 'A comprehensive approach to medication management',
                 'image' => ['therapist-listens.webp', 'Provider listening to a patient during a session', 'object-center'],
                 'p' => [
-                    'Medication helps when it\'s appropriate. But at Thrive we don\'t believe in just prescribing medication. Your plan covers the whole picture, and we\'re happy to partner with your therapist.',
+                    'Medication can play an important role in mental health treatment. At Thrive, we take a comprehensive approach that considers your symptoms, medical history, lifestyle, and overall treatment goals. When appropriate, we also coordinate care with your therapist and other healthcare providers.',
                 ],
                 'cards' => [
                     ['pill', 'The right medication', 'Chosen carefully, at the right dose, for your symptoms and goals.'],
                     ['users', 'Therapy', 'We recommend therapists and coordinate with the one you already see.'],
                     ['target', 'Strategies & skills', 'Practical tools, routines and changing negative self-talk.'],
-                    ['moon', 'Everyday health', 'Sleep, movement and stress all affect how medication works.'],
+                    ['moon', 'Everyday health', 'Sleep, physical activity, and stress management can support your overall mental health and treatment goals.'],
                 ],
             ],
             [
-                'h' => 'What we prescribe for',
+                'h' => 'Conditions we support through medication management',
                 'style' => 'list',
                 'p' => [
                     'We manage psychiatric medication for children, teens and adults across a wide range of conditions.',
                 ],
                 'cards' => [
-                    ['sun', 'Depression & anxiety', 'Including panic attacks, social anxiety and OCD.'],
-                    ['target', 'ADHD', 'Stimulant and non-stimulant options after an in-person evaluation.'],
+                    ['sun', 'Depression & anxiety', 'Including depressive disorders, generalized anxiety, social anxiety, and panic disorder.'],
+                    ['target', 'ADHD', 'Personalized medication options following a comprehensive in-person evaluation.'],
                     ['trend', 'Bipolar & mood disorders', 'Including bipolar I, bipolar II and cyclothymia.'],
                     ['moon', 'Insomnia & sleep problems', 'Trouble falling asleep, staying asleep or waking too early.'],
                     ['heart', 'PTSD & trauma', 'Support for nightmares, anxiety and mood after trauma.'],
                     ['clipboard', 'Schizophrenia', 'Ongoing care with careful monitoring.'],
-                    ['shield', 'Substance use', 'Evaluations are done in person in our office.'],
-                    ['users', 'Kids\' behavioral challenges', 'Including ODD and emotional behavioral disorders.'],
+                    ['shield', 'Substance use', 'Substance use disorder treatment and medication management, when clinically appropriate.'],
+                    ['users', 'Kids\' behavioral challenges', 'Behavioral and emotional concerns in children and adolescents.'],
                 ],
             ],
             [
@@ -242,12 +245,12 @@ $services = [
                     'Finding the right medication and dose can take some fine-tuning. Here\'s how we approach it.',
                 ],
                 'cards' => [
-                    ['book', 'Your full story first', 'We review your history, past medications, other prescriptions, supplements and health conditions before recommending anything.'],
-                    ['trend', 'Careful adjustments', 'We start thoughtfully and adjust based on how you actually respond, not on a one-size-fits-all schedule.'],
-                    ['check', 'Only what you need', 'We aim for the simplest plan that works, and regularly review whether each medication is still helping.'],
-                    ['message', 'Nothing left unexplained', 'You\'ll know why we chose a medication, what to expect, how long it may take and which side effects to watch for.'],
-                    ['link', 'Connected care', 'With your permission, we coordinate with your primary care provider, therapist and family.'],
-                    ['users', 'Decisions made with you', 'You\'re part of every decision. If something doesn\'t feel right, we change course together.'],
+                    ['book', 'Comprehensive evaluation', 'We review your history, past medications, other prescriptions, supplements and health conditions before recommending anything.'],
+                    ['trend', 'Personalized medication adjustments', 'We start thoughtfully and adjust based on how you actually respond, not on a one-size-fits-all schedule.'],
+                    ['check', 'Thoughtful prescribing', 'We aim for the simplest plan that works, and regularly review whether each medication is still helping.'],
+                    ['message', 'Patient education', 'You\'ll know why we chose a medication, what to expect, how long it may take and which side effects to watch for.'],
+                    ['link', 'Coordinated care', 'With your permission, we coordinate with your primary care provider, therapist and family.'],
+                    ['users', 'Shared decision-making', 'You\'re part of every decision. If something doesn\'t feel right, we change course together.'],
                 ],
             ],
             [
@@ -255,7 +258,7 @@ $services = [
                 'image' => ['telehealth-laptop.webp', 'Provider meeting with a patient by video call', 'object-center'],
                 'panel' => true,
                 'p' => [
-                    'Follow-ups are 30 minutes, not a quick refill check, and most can be done by secure telehealth anywhere in Arizona or Washington. Each visit, we talk through:',
+                    'Follow-up appointments are designed to monitor your progress, review medication effectiveness, address side effects, and make treatment adjustments when needed. Many follow-up visits are available through secure telehealth in Arizona and Washington, when clinically appropriate.',
                 ],
                 'cards' => [
                     [null, 'How you\'ve been feeling', 'Mood, focus, anxiety and anything new since last time.'],
@@ -267,9 +270,9 @@ $services = [
             [
                 'h' => 'Support between visits',
                 'image' => ['hands-comfort.webp', 'Two people holding hands across a table in support', 'object-center'],
-                'p' => ['You don\'t have to wait for your next appointment to get help. Between visits, we\'re a text away.'],
+                'p' => ['Our team is available to assist with routine questions, medication refill requests, and appointment-related concerns between scheduled visits.'],
                 'cards' => [
-                    ['message', 'Text the office', 'Questions, refills or rescheduling. Text ' . $practice['phone'] . ' and we reply fast.'],
+                    ['message', 'Text the office', 'Contact our office at ' . $practice['phone'] . ' for routine questions, refill requests, or appointment changes.'],
                     ['shield', 'Insurance help', 'If your insurance needs a prior authorization for a medication, we work with them for you.'],
                     ['calendar', 'Patient portal', 'Forms, appointment details and secure messages in one place.'],
                 ],
@@ -278,10 +281,10 @@ $services = [
                 'h' => 'Taking your medication safely',
                 'style' => 'rows',
                 'cards' => [
-                    ['check', 'Take it as prescribed', 'Same time each day, at the dose we agreed on.'],
-                    ['x', 'Don\'t stop suddenly', 'Some medications need to be tapered. Talk to us before you stop or change anything.'],
-                    ['clipboard', 'Tell us everything', 'Let us know about other prescriptions, over-the-counter medicines, supplements, alcohol and other substances.'],
-                    ['phone', 'Know who to call', 'In a crisis, call or text 988, or call 911. Our office can\'t respond to emergencies.'],
+                    ['check', 'Take medication as prescribed', 'Follow your provider\'s instructions regarding medication dosage, timing, and frequency.'],
+                    ['x', 'Consult your provider before making changes', 'Speak with your provider before stopping, adjusting, or changing your medication.'],
+                    ['clipboard', 'Keep your provider informed', 'Share information about other prescriptions, over-the-counter medications, supplements, alcohol, and other substance use.'],
+                    ['phone', 'Know when to seek immediate help', 'For a mental health crisis, call or text 988. For a medical emergency or immediate danger, call 911.'],
                 ],
             ],
         ],
@@ -295,25 +298,26 @@ $services = [
         ],
 
         'faqs' => [
-            ['How long until my medication starts working?', 'It depends on the medication. Some work within days, while many antidepressants and anti-anxiety medications take a few weeks to reach their full effect. We\'ll tell you what to expect for yours.'],
-            ['Will I have to take medication forever?', 'Not necessarily. Some people take medication for a period of time, others longer term. We review your plan regularly and, when it makes sense, can talk about tapering safely.'],
-            ['Can you take over medication another provider prescribed?', 'Yes. We start with a full evaluation so we understand your history, then decide together whether to continue, adjust or change your current medication.'],
-            ['Do you prescribe for children and teens?', 'Yes. We care for children, adolescents and adults, and we involve parents in every decision for younger patients.'],
-            ['Do you prescribe ADHD medication?', 'Yes, after an in-person ADHD evaluation. Follow-ups can usually be done by telehealth.'],
-            ['Are follow-ups done by telehealth?', 'Most follow-ups can be done by secure video in Arizona and Washington.'],
-            ['What if I have a question between appointments?', 'Text us at the office number. Please don\'t text in an emergency. Call or text 988, or call 911.'],
+            ['How long until my medication starts working?', 'The time it takes for medication to become effective varies depending on the medication, condition, and individual response. Your provider will explain what to expect and monitor your progress.'],
+            ['Will I have to take medication forever?', 'Not necessarily. The duration of treatment depends on your condition, symptoms, and individual needs. Your provider will regularly review your treatment plan and discuss any appropriate adjustments.'],
+            ['Can you take over medication another provider prescribed?', 'We begin with a comprehensive evaluation and review of your current medications to determine whether continuing, adjusting, or changing your treatment is appropriate.'],
+            ['Do you prescribe for children and teens?', 'Yes. We provide age-appropriate psychiatric care for children, adolescents, and adults, involving parents or guardians as appropriate.'],
+            ['Do you prescribe ADHD medication?', 'Medication may be recommended following a comprehensive in-person ADHD evaluation, when clinically appropriate. Follow-up appointments may be available through telehealth.'],
+            ['Are follow-ups done by telehealth?', 'Many follow-up appointments are available through secure telehealth for patients in Arizona and Washington, depending on individual treatment needs and applicable prescribing requirements.'],
+            ['What if I have a question between appointments?', 'You may contact our office for routine questions or medication refill requests. For a mental health crisis, call or text 988. For a medical emergency or immediate danger, call 911.'],
         ],
     ],
 
     // ------------------------------------------------------------------ Mood
     [
         'url'   => 'anxiety-and-depression',
-        'title' => 'Depression, Anxiety & Mood',
+        'title' => 'Depression, Anxiety & Mood Disorders',
         'blurb' => 'Care for depression, anxiety, bipolar and other mood disorders, centered on getting you back to the life you want.',
-        'short' => 'Depression, anxiety, bipolar & more',
+        'short' => 'Depression, anxiety, bipolar disorder, and more',
         'icon'  => 'sun',
         'image' => 'service-mood.webp',
         'pos'   => 'object-[center_25%]',
+        'hero'  => ['supportive-conversation.webp', 'Woman in a supportive conversation on a sofa', 'aspect-[3/2]'],
 
         'meta_title' => 'Depression, Anxiety & Bipolar Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Psychiatric care for depression, anxiety, bipolar disorder and other mood disorders for children, teens and adults in Mesa, AZ and Vancouver, WA. Telehealth available.',
@@ -337,11 +341,11 @@ $services = [
                 'image' => ['woman-laptop-stressed.webp', 'Woman looking tired and stressed at her laptop', 'object-center'],
                 'panel' => true,
                 'p' => [
-                    'Picture a seesaw with anxiety on one end and depression on the other. Sometimes one side is a lot higher, and sometimes you\'re in the middle feeling balanced. The two often show up together, and many treatments help with both.',
+                    'Anxiety and depression often occur together and can share symptoms such as difficulty sleeping, fatigue, and trouble concentrating. Understanding how these conditions affect you helps us develop a personalized treatment plan that addresses your individual needs.',
                 ],
             ],
             [
-                'h' => 'Anxiety takes many forms',
+                'h' => 'Anxiety and related conditions',
                 'style' => 'list',
                 'p' => [
                     'Anxiety is a normal emotion that keeps us alert to danger. It becomes a problem when it\'s persistent and gets in the way of daily life.',
@@ -351,15 +355,15 @@ $services = [
                     [null, 'Social anxiety', 'Intense stress around other people.'],
                     [null, 'Panic attacks', 'A racing heart, sweating, flushing and the urge to escape.'],
                     [null, 'Separation anxiety', 'Often seen in children leaving a caregiver.'],
-                    [null, 'OCD', 'A persistent need for order, perfection and control.'],
+                    [null, 'OCD', 'Recurring, unwanted thoughts and repetitive behaviors or mental rituals that can interfere with daily life.'],
                 ],
             ],
             [
                 'h' => 'Depression',
-                'image' => ['stock-2.webp', 'Woman smiling on a breezy beach', 'object-[center_30%]'],
+                'image' => ['calm-by-the-sea.webp', 'Woman sitting quietly by the sea at sunrise', 'object-right'],
                 'p' => [
-                    'Feeling down after a breakup, a loss or a hard stretch at work is normal. It becomes depression when it lasts and affects how you function day to day. It can affect children, teens and adults of any age.',
-                    'When depression hasn\'t improved with medication, we also offer ExoMind TMS, a non-invasive, medication-free option.',
+                    'Depression is a mental health condition that can affect your mood, energy, motivation, sleep, and daily functioning. It can affect children, teens, and adults.',
+                    'For eligible adults whose depression has not adequately improved with medication, we also offer ExoMind TMS, a non-invasive treatment option.',
                 ],
             ],
             [
@@ -386,7 +390,7 @@ $services = [
         'faqs' => [
             ['Do you treat children and teens?', 'Yes. We care for children, adolescents and adults.'],
             ['Can I be seen by telehealth?', 'Many visits can be done by secure video anywhere in Arizona or Washington.'],
-            ['What if medication hasn\'t helped my depression?', 'Let\'s talk about it. We may adjust your plan, and ExoMind TMS may be an option. TMS consultations are free.'],
+            ['What if medication hasn\'t helped my depression?', 'We can review your treatment history and explore alternative treatment options. ExoMind TMS may be an option for eligible adults whose depression has not adequately improved with medication. We offer free TMS consultations to help determine whether this treatment is appropriate for you.'],
         ],
     ],
 
@@ -399,19 +403,20 @@ $services = [
         'icon'  => 'clipboard',
         'image' => 'service-evaluations.webp',
         'pos'   => 'object-[center_35%]',
+        'hero'  => ['evaluation-session.webp', 'Provider taking notes while a patient talks', 'aspect-video'],
 
         'meta_title' => 'Psychiatric Evaluations in Mesa, AZ | Thrive Psychiatry & Wellness',
         'meta_desc'  => 'Comprehensive 90-minute psychiatric evaluations for children, teens and adults in Mesa, AZ and Vancouver, WA. In person or by telehealth.',
-        'h1'         => 'A first visit that takes its time.',
-        'lede'       => 'Most practices give you about 15 minutes. Your first visit at Thrive is a full 90, so we understand your whole story before we recommend anything.',
+        'h1'         => 'Comprehensive psychiatric evaluations centered on you.',
+        'lede'       => 'Our comprehensive 90-minute initial evaluation allows us to better understand your symptoms, medical history, personal experiences, and treatment goals before developing a personalized care plan.',
         'cta'        => 'Request an Evaluation',
 
         'signs_title' => 'An evaluation can help if',
         'signs' => [
-            'Something feels off, but you\'re not sure what',
-            'You\'d like a clear diagnosis and a plan',
-            'You\'re worried about your child\'s mood or behavior',
-            'You want a second opinion on a past diagnosis',
+            'You\'re experiencing changes in your mood, thoughts, or behavior',
+            'You\'re seeking diagnostic clarity and personalized treatment recommendations',
+            'You\'re concerned about your child\'s emotional or behavioral health',
+            'You\'re seeking a second opinion on an existing diagnosis or treatment plan',
         ],
 
         'sections' => [
@@ -419,27 +424,27 @@ $services = [
                 'h' => 'Why 90 minutes?',
                 'panel' => true,
                 'p' => [
-                    'Because you deserve to be heard. A longer first visit lets us understand your history, your goals and what\'s been getting in your way, so your plan is built around you, not a checklist.',
+                    'Our 90-minute initial evaluation provides dedicated time to discuss your concerns, review your medical and mental health history, understand your daily challenges, and explore appropriate treatment options. This allows us to develop a care plan tailored to your individual needs.',
                 ],
             ],
             [
-                'h' => 'We look at the whole person',
+                'h' => 'A whole-person approach to mental health',
                 'image' => ['hero-family-1280.webp', 'Smiling mother and two daughters sitting together outdoors', 'object-[center_30%]'],
                 'p' => [
-                    'Think of your health as a four-legged chair. If one leg is short, the whole chair wobbles, so we talk about all four.',
+                    'Our psychiatric evaluations consider the different aspects of your life that may influence your mental health and overall well-being.',
                 ],
                 'cards' => [
-                    ['heart', 'Physical', 'Sleep, nutrition, movement and medical conditions.'],
-                    ['users', 'Social', 'Family, friends, coworkers and support.'],
-                    ['target', 'Functional', 'How work, school and daily life are going.'],
-                    ['sun', 'Mental', 'Your mood, thoughts and emotions.'],
+                    ['heart', 'Physical', 'Sleep, nutrition, physical activity, and medical history.'],
+                    ['users', 'Social', 'Relationships, family dynamics, social environment, and support systems.'],
+                    ['target', 'Functional', 'Daily responsibilities, work, school, and overall functioning.'],
+                    ['sun', 'Mental', 'Emotional well-being, mood, thoughts, behaviors, and mental health history.'],
                 ],
             ],
             [
-                'h' => 'You help build the plan',
+                'h' => 'A personalized treatment plan built together',
                 'image' => ['stock-3.webp', 'Couple smiling and sharing coffee at home', 'object-center'],
                 'p' => [
-                    'At the end of your evaluation, we talk through what we found and create a plan together. That might include therapy recommendations, practical strategies, medication when it\'s appropriate, or ExoMind TMS. You\'re part of every decision.',
+                    'Following your evaluation, we discuss our findings and work with you to develop a personalized treatment plan. Recommendations may include medication management, therapy referrals, lifestyle strategies, or advanced treatment options such as ExoMind TMS, when clinically appropriate. We encourage your active involvement throughout the decision-making process.',
                 ],
             ],
         ],
@@ -453,9 +458,9 @@ $services = [
         ],
 
         'faqs' => [
-            ['Can my evaluation be done by telehealth?', 'Most can. ADHD and substance use evaluations need to be done in person.'],
-            ['Do you see children?', 'Yes. We evaluate children, adolescents and adults.'],
-            ['What insurance do you accept?', 'We accept Aetna, Blue Cross Blue Shield, Cigna, Curative, Humana, Medicare, Moda, Tricare and United Healthcare/Optum. Not sure about your plan? Text us and we\'ll check.'],
+            ['Can my evaluation be done by telehealth?', 'Many psychiatric evaluations are available through secure telehealth for patients in Arizona and Washington. ADHD and substance use disorder evaluations are conducted in person.'],
+            ['Do you see children?', 'Yes. We provide comprehensive psychiatric evaluations for children, adolescents, and adults, with care tailored to each individual\'s age and mental health needs.'],
+            ['What insurance do you accept?', 'We accept a range of insurance plans, including Aetna, Blue Cross Blue Shield, Cigna, Curative, Humana, Medicare, Moda, Providence, TRICARE, and UnitedHealthcare/Optum, plus Oscar, Carelon, and Oxford through Headway. Coverage may vary depending on your individual plan and services. Please contact our office to verify your coverage.'],
         ],
     ],
 ];

@@ -7,14 +7,14 @@
 $faqs = [
     [
         'q' => 'Do you take my insurance?',
-        'a' => 'We accept Aetna, Blue Cross Blue Shield, Cigna, Curative, Humana, Medicare, Moda, Tricare and United Healthcare/Optum. Not sure about your plan? Text us and we\'ll check for you.',
+        'a' => 'We accept Aetna, Blue Cross Blue Shield, Cigna, Curative, Humana, Medicare, Moda, Providence, TRICARE and UnitedHealthcare/Optum, plus Oscar, Carelon and Oxford through Headway. Not sure about your plan? Text us and we\'ll check for you.',
     ],
     [
         'q' => 'Is the TMS consultation really free?',
         'a' => 'Yes. Your TMS consultation is free, with no obligation. We\'ll talk through your history, explain how ExoMind works, and help you decide if it\'s a good fit.',
     ],
     [
-        'q' => 'Can I be seen by telehealth?',
+        'q' => 'Do you offer telehealth appointments?',
         'a' => 'Many visits can be done by secure video in Arizona and Washington. ADHD and substance use evaluations need to be in person, and follow-ups can usually be done by telehealth.',
     ],
     [
@@ -23,7 +23,7 @@ $faqs = [
     ],
     [
         'q' => 'Can I really text you?',
-        'a' => 'Yes. Text ' . $practice['phone'] . ' for scheduling, questions and quick follow-ups. Please don\'t text in an emergency. Call or text 988 instead.',
+        'a' => 'Yes. Text ' . $practice['phone'] . ' for scheduling, questions, and quick follow-ups. Please do not text the practice during an emergency. For mental health crisis support, call or text 988. If you or someone else is in immediate danger, call 911.',
     ],
     [
         'q' => 'Do you have evening or weekend appointments?',

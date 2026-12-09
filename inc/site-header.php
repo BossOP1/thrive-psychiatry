@@ -95,7 +95,7 @@ $nav_tms = $services[0];
                         </div>
                         <a href="/anxiety-and-depression" class="mt-1 flex items-center justify-between rounded-2xl bg-cream px-4 py-3 text-sm font-medium text-ink/70 transition hover:text-grape-700">
                             <span>Looking for depression or anxiety care?</span>
-                            <span class="inline-flex items-center gap-1 font-bold text-grape-600">Depression, Anxiety &amp; Mood <?= icon('arrow', 'h-4 w-4') ?></span>
+                            <span class="inline-flex items-center gap-1 font-bold text-grape-600">Depression, Anxiety &amp; Mood Disorders <?= icon('arrow', 'h-4 w-4') ?></span>
                         </a>
                     </div>
                 </div>
@@ -104,6 +104,7 @@ $nav_tms = $services[0];
             <a href="/about" class="<?= $nav_cls ?>" <?= $here === 'about' ? 'aria-current="true"' : '' ?>>About</a>
             <a href="/#locations" class="<?= $nav_cls ?>" data-spy="locations">Locations</a>
             <a href="/faq" class="<?= $nav_cls ?>" data-spy="faq" <?= $here === 'faq' ? 'aria-current="true"' : '' ?>>FAQ</a>
+            <a href="/contact" class="<?= $nav_cls ?>" <?= $here === 'contact' ? 'aria-current="true"' : '' ?>>Contact</a>
         </nav>
 
         <div class="flex items-center gap-2 sm:gap-3">
@@ -151,6 +152,7 @@ $nav_tms = $services[0];
                 <a href="/about" class="py-2.5">About</a>
                 <a href="/#locations" class="py-2.5">Locations</a>
                 <a href="/faq" class="py-2.5">FAQ</a>
+                <a href="/contact" class="py-2.5">Contact</a>
                 <a href="/crisis" class="py-2.5">Crisis Resources</a>
                 <a href="<?= e($practice['portal']) ?>" target="_blank" rel="noopener" class="py-2.5">Patient Portal</a>
             </div>

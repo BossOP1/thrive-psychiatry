@@ -28,7 +28,7 @@ $is_tms = in_array('transcranial-magnetic-stimulation', [$s['url'], ...($s['rela
 $more = $is_condition
     ? array_map(fn ($u) => $services_by_url[$u], $s['related'])
     : array_values(array_filter($services, fn ($o) => $o['url'] !== $s['url']));
-$more_title = $is_condition ? 'How we can help' : 'Other ways we can help';
+$more_title = 'Related Services';
 $other_conditions = array_filter($conditions, fn ($c) => $c['url'] !== $s['url']);
 
 // Prefill the homepage form: the service itself, or a condition's main related service
@@ -36,10 +36,10 @@ $book_service = $is_condition ? $services_by_url[$s['related'][0]]['title'] : $s
 $book = '/?service=' . rawurlencode($book_service) . '#get-started';
 
 $steps = $s['steps'] ?? [
-    ['Reach out', 'Request a time online, or call or text the office. We\'ll be in touch to confirm.'],
-    ['Full evaluation', 'A 90-minute first visit so we understand your whole story, in person or by telehealth.'],
-    ['Your plan', 'We build a plan together: therapy recommendations, strategies and medication if it\'s right for you.'],
-    ['Ongoing care', '30-minute follow-ups, usually by telehealth, plus texting between visits.'],
+    ['Reach out', 'Request an appointment online, or call or text our office. We\'ll be in touch to confirm your appointment.'],
+    ['Comprehensive evaluation', 'A comprehensive 90-minute initial evaluation, available in person or through telehealth, to help us understand your needs and concerns.'],
+    ['Your personalized plan', 'Together, we\'ll develop a treatment plan that may include medication management, therapy recommendations, and other supportive strategies based on your needs.'],
+    ['Ongoing care', 'Regular 30-minute follow-ups to monitor your progress, address concerns, and adjust your treatment plan as needed, with text communication between visits.'],
 ];
 
 $page_title = $s['meta_title'];
@@ -73,7 +73,8 @@ require __DIR__ . '/page-header.php';
             </div>
             <div class="relative">
                 <div class="absolute -right-3 -top-3 h-full w-full rounded-[2rem] bg-sunrise-500 sm:-right-4 sm:-top-4"></div>
-                <img src="assets/img/<?= e($s['image']) ?>" alt="<?= e($s['alt'] ?? '') ?>" class="relative aspect-[4/3] w-full rounded-[2rem] bg-white object-cover <?= $s['pos'] ?> shadow-lift">
+                <?php [$hero_img, $hero_alt, $hero_cls] = $s['hero'] ?? [$s['image'], $s['alt'] ?? '', 'aspect-[4/3] ' . $s['pos']]; ?>
+                <img src="assets/img/<?= e($hero_img) ?>" alt="<?= e($hero_alt) ?>" class="relative w-full rounded-[2rem] bg-white object-cover <?= $hero_cls ?> shadow-lift">
                 <?php if ($is_tms): ?>
                     <div class="absolute -bottom-6 -left-2 w-2/5 overflow-hidden rounded-2xl border-4 border-grape-900 shadow-lift sm:-left-6">
                         <img src="assets/img/exomind-applicator.webp" alt="Close-up of the ExoMind applicator" class="w-full object-cover">
@@ -266,7 +267,7 @@ require __DIR__ . '/page-header.php';
                         <p class="mt-1 text-ink/70">Jennifer Anderson, PMHNP-BC &amp; Weston Hilland, PMHNP-BC<?= $is_tms ? ', with Kacie Neilson, NCMA' : '' ?></p>
                     </div>
                 </div>
-                <a href="/about#team" class="inline-flex shrink-0 items-center gap-2 font-bold text-grape-700 hover:text-grape-900">Meet the team <?= icon('arrow', 'h-5 w-5') ?></a>
+                <a href="/about#team" class="inline-flex shrink-0 items-center gap-2 font-bold text-grape-700 hover:text-grape-900">Meet the Team <?= icon('arrow', 'h-5 w-5') ?></a>
             </div>
         </div>
     </section>
@@ -277,7 +278,7 @@ require __DIR__ . '/page-header.php';
             <div>
                 <p class="font-bold uppercase tracking-widest text-sunrise-600">FAQ</p>
                 <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Common questions</h2>
-                <p class="mt-4 text-lg text-ink/70">Don't see yours? <a href="sms:<?= $practice['phone_raw'] ?>" class="font-bold text-grape-600 underline decoration-sunrise-400 decoration-2 underline-offset-4"><span data-desktop="Text us at <?= e($practice['phone']) ?>">Text us</span></a>, we're quick.</p>
+                <p class="mt-4 text-lg text-ink/70">Have another question? <a href="sms:<?= $practice['phone_raw'] ?>" class="font-bold text-grape-600 underline decoration-sunrise-400 decoration-2 underline-offset-4">Text us at <?= e($practice['phone']) ?></a>, and we'll be happy to help.</p>
             </div>
             <div class="space-y-3 lg:col-span-2">
                 <?php foreach ($s['faqs'] as [$q, $a]): ?>
@@ -303,7 +304,7 @@ require __DIR__ . '/page-header.php';
                         <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-sunrise-100 text-sunrise-600 transition group-hover:bg-sunrise-500 group-hover:text-white"><?= icon($o['icon'], 'h-6 w-6') ?></span>
                         <span class="mt-4 font-display text-xl font-semibold text-grape-900"><?= e($o['title']) ?></span>
                         <span class="mt-1 text-sm text-ink/60"><?= e($o['short']) ?></span>
-                        <span class="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-bold text-grape-600">Learn more <?= icon('arrow', 'h-4 w-4 transition group-hover:translate-x-1') ?></span>
+                        <span class="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-bold text-grape-600">Learn More <?= icon('arrow', 'h-4 w-4 transition group-hover:translate-x-1') ?></span>
                     </a>
                 <?php endforeach; ?>
             </div>

@@ -45,12 +45,6 @@
   force = true
 
 [[redirects]]
-  from = "/contact"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/faq-s"
   to = "/faq"
   status = 301

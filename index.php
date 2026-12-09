@@ -14,8 +14,6 @@
 
 require __DIR__ . '/inc/site.php';
 
-const FORM_ENDPOINT = 'https://app.formester.com/forms/wOwLXI7iE/submissions'; // Formester; set its success redirect to /thank-you
-
 require __DIR__ . '/inc/services.php';
 
 require __DIR__ . '/inc/conditions.php';
@@ -62,7 +60,7 @@ require __DIR__ . '/inc/head.php';
                     </span>
                 </h1>
                 <p class="reveal mt-7 max-w-xl text-lg leading-relaxed text-white/85 sm:text-xl">
-                    Personal psychiatric care that actually takes the time to know you, with modern treatments like <strong class="text-white">ExoMind TMS</strong> to help you get back to work, family, friends and everything you love.
+                    Personalized psychiatric care that takes the time to get to know you, with modern treatment options like <strong class="text-white">ExoMind TMS</strong> to help you get back to enjoying work, family, friends, and everything you love.
                 </p>
                 <div class="reveal mt-9 flex flex-col gap-3 sm:flex-row">
                     <a href="#get-started" class="group inline-flex items-center justify-center gap-2 rounded-full bg-sunrise-500 px-8 py-4 text-lg font-bold text-white shadow-lift transition hover:-translate-y-0.5 hover:bg-sunrise-600">
@@ -76,7 +74,7 @@ require __DIR__ . '/inc/head.php';
                 <ul class="reveal mt-10 grid grid-cols-2 gap-x-6 gap-y-3 text-sm font-medium text-white/90 sm:flex sm:flex-wrap">
                     <li class="flex items-center gap-2"><span class="text-sun-300"><?= icon('clock', 'h-5 w-5') ?></span>90-Minute First Visits</li>
                     <li class="flex items-center gap-2"><span class="text-sun-300"><?= icon('message', 'h-5 w-5') ?></span>Text-Friendly</li>
-                    <li class="flex items-center gap-2"><span class="text-sun-300"><?= icon('moon', 'h-5 w-5') ?></span>Evenings &amp; Saturdays</li>
+                    <li class="flex items-center gap-2"><span class="text-sun-300"><?= icon('moon', 'h-5 w-5') ?></span>Evenings &amp; Select Saturdays</li>
                     <li class="flex items-center gap-2"><span class="text-sun-300"><?= icon('video', 'h-5 w-5') ?></span>In-Person or Telehealth</li>
                 </ul>
             </div>
@@ -102,7 +100,7 @@ require __DIR__ . '/inc/head.php';
                             <span class="relative mt-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 text-sun-300"><?= icon($s['icon'], 'h-7 w-7') ?></span>
                             <h3 class="relative mt-5 font-display text-3xl font-semibold"><?= e($s['title']) ?></h3>
                             <p class="relative mt-3 text-grape-100"><?= e($s['blurb']) ?></p>
-                            <img src="assets/img/exomind-patient.webp" alt="Patient relaxing during an ExoMind treatment" class="relative mt-6 w-full rounded-2xl bg-white object-cover lg:mt-auto">
+                            <img src="assets/img/exomind-patient.webp" alt="Patient relaxing during an ExoMind treatment" class="relative mt-6 min-h-[16rem] w-full flex-1 rounded-2xl bg-white object-cover object-[75%_center]">
                             <span class="relative mt-6 inline-flex items-center gap-2 font-bold text-sun-300">Explore TMS <?= icon('arrow', 'h-5 w-5 transition group-hover:translate-x-1') ?></span>
                         </a>
                     <?php else: ?>
@@ -146,23 +144,23 @@ require __DIR__ . '/inc/head.php';
 
             <div class="lg:col-span-7">
                 <div class="reveal flex flex-wrap items-end gap-x-6 gap-y-2">
-                    <span data-count="90" class="bg-gradient-to-br from-sunrise-400 via-sunrise-500 to-grape-600 bg-clip-text pr-3 font-display text-[8rem] font-semibold leading-[0.8] tracking-tighter text-transparent sm:text-[11rem]">90</span>
+                    <span class="bg-gradient-to-br from-sunrise-400 via-sunrise-500 to-grape-600 bg-clip-text pr-3 font-display text-[8rem] font-semibold leading-[0.8] tracking-tighter text-transparent sm:text-[11rem]"><span data-count="90">90</span>-</span>
                     <p class="pb-2">
                         <span class="block font-display text-2xl font-semibold text-grape-900 sm:text-3xl">minute first visit.</span>
-                        <span class="mt-1 block text-ink/50">Most practices give you about 15.</span>
+                        <span class="mt-1 block text-ink/50">More time to understand your needs, history, and goals.</span>
                     </p>
                 </div>
 
                 <dl class="mt-12 border-t border-grape-100">
                     <?php
                     $diffs = [
-                        ['30 min', 'Every follow-up leaves room for real conversation.'],
-                        ['Text us', 'Questions, refills or rescheduling. We reply fast.'],
-                        ['After hours', 'Open until 8pm Mon, Tue & Thu, plus select Saturdays.'],
-                        ['Together', 'Shared decisions, built around your goals.'],
+                        ['30-Minute Follow-Ups', 'Every follow-up leaves room for real conversation.'],
+                        ['Text us', 'Text us for questions, refill requests, or rescheduling. We\'ll get back to you as soon as possible.'],
+                        ['After hours', 'Open until 8 PM on Mondays, Tuesdays, and Thursdays, with select Saturday appointments available.'],
+                        ['Together', 'Shared decision-making and personalized care built around your goals.'],
                     ];
                     foreach ($diffs as [$label, $copy]): ?>
-                        <div class="reveal group grid gap-1 border-b border-grape-100 py-7 sm:grid-cols-[13rem_1fr] sm:items-baseline sm:gap-8">
+                        <div class="reveal group grid gap-1 border-b border-grape-100 py-7 sm:grid-cols-[17rem_1fr] sm:items-baseline sm:gap-8">
                             <dt class="font-display text-2xl font-semibold text-grape-900 transition-colors group-hover:text-sunrise-600"><?= e($label) ?></dt>
                             <dd class="text-lg text-ink/60"><?= e($copy) ?></dd>
                         </div>
@@ -181,7 +179,7 @@ require __DIR__ . '/inc/head.php';
                     <p class="inline-flex items-center gap-2 rounded-full bg-sun-300 px-4 py-1.5 text-sm font-bold uppercase tracking-wider text-grape-900">TMS consultations are free</p>
                     <h2 class="mt-6 font-display text-4xl font-semibold tracking-tight sm:text-5xl">When medication isn't enough, <span class="text-sun-300">there's ExoMind.</span></h2>
                     <p class="mt-5 text-lg leading-relaxed text-grape-100">
-                        ExoMind is a modern form of Transcranial Magnetic Stimulation (TMS). It uses gentle magnetic pulses to stimulate areas of the brain involved in mood. It's non-invasive and medication-free, and you can get back to your day right after each session.
+                        ExoMind is a modern form of transcranial magnetic stimulation (TMS) that uses magnetic pulses to stimulate areas of the brain involved in mood regulation. It is a non-invasive, medication-free treatment option that typically allows patients to return to their daily activities after each session.
                     </p>
                     <!-- TODO: confirm session length, course length & clearance language with ExoMind-approved materials -->
                     <ul class="mt-8 grid gap-4 sm:grid-cols-2">
@@ -194,7 +192,7 @@ require __DIR__ . '/inc/head.php';
                             Take the TMS Quiz
                         </button>
                         <a href="#get-started" data-service="TMS with ExoMind" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-white/40 px-8 py-4 text-lg font-bold transition hover:border-white hover:bg-white hover:text-grape-900">
-                            Book a Free Consultation
+                            Book a Free TMS Consultation
                         </a>
                     </div>
                 </div>
@@ -241,8 +239,8 @@ require __DIR__ . '/inc/head.php';
                 <!-- TODO: replace with Jennifer's own bio/voice from the onboarding form -->
                 <div class="mt-6 space-y-4 text-lg leading-relaxed text-ink/75">
                     <p>I started Thrive because I believe people deserve more than a quick appointment and a prescription. When you sit down with me, we take the time to understand your story, your goals and what's been getting in your way.</p>
-                    <p>With 22 years of both general ed and special ed experience as a junior high and high school teacher, I have a deep passion for working with children and adolescents.</p>
-                    <p>My goal isn't just for you to feel "less bad." It's for you to get back to <strong class="text-grape-800">living</strong>: showing up for your family, enjoying your friends, doing well at work and school, and feeling like yourself again.</p>
+                    <p>With 22 years of experience as a junior high and high school teacher in both general and special education, I have a deep passion for working with children and adolescents.</p>
+                    <p>My goal goes beyond helping you feel better. I want to help you get back to <strong class="text-grape-800">living fully</strong>: showing up for your family, spending time with friends, doing well at work or school, and feeling like yourself again.</p>
                 </div>
                 <div class="mt-8 flex flex-wrap gap-3">
                     <a href="#get-started" class="inline-flex items-center gap-2 rounded-full bg-grape-600 px-7 py-3.5 font-bold text-white transition hover:-translate-y-0.5 hover:bg-grape-700">Request a Consultation <?= icon('arrow', 'h-5 w-5') ?></a>
@@ -270,9 +268,9 @@ require __DIR__ . '/inc/head.php';
             <div class="lg:col-span-7 lg:pt-4">
                 <?php
                 $steps = [
-                    ['About 1 minute', 'Reach out your way', 'Text, call or send a quick form. No phone tag. We\'ll get back to you fast.'],
-                    ['90 minutes', 'Your first visit', 'In person or by video. We get to know you, your history, and what you want from life, without watching the clock.'],
-                    ['30-min follow-ups', 'Start thriving', 'A plan built with you, from medication to ExoMind TMS, with texting in between visits.'],
+                    ['About 1 minute', 'Reach out your way', 'Text us, give us a call, or fill out a quick form. No phone tag. We\'ll get back to you as soon as possible.'],
+                    ['90 minutes', 'Your first visit', 'Whether in person or through telehealth, we take the time to understand you, your history, and your goals without making you feel rushed.'],
+                    ['30-min follow-ups', 'Start thriving', 'A personalized treatment plan developed with you, with options such as medication management and ExoMind TMS, along with text communication between visits.'],
                 ];
                 $lastStep = count($steps) - 1;
                 ?>
@@ -302,7 +300,7 @@ require __DIR__ . '/inc/head.php';
 
                 <div class="reveal mt-12 flex flex-col gap-4 border-t border-grape-100 pt-10 sm:ml-[5.5rem] sm:flex-row sm:items-center">
                     <a href="#get-started" class="group inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-sunrise-500 px-8 py-4 font-bold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-sunrise-600">Get Started <?= icon('arrow', 'h-5 w-5 transition group-hover:translate-x-1') ?></a>
-                    <p class="text-sm text-ink/55">In person in Mesa &amp; Vancouver, or by video anywhere in AZ &amp; WA.</p>
+                    <p class="text-sm text-ink/55">In-person appointments in Mesa and Vancouver, or telehealth appointments throughout Arizona and Washington.</p>
                 </div>
             </div>
         </div>
@@ -353,46 +351,20 @@ require __DIR__ . '/inc/head.php';
         <div class="mx-auto max-w-7xl px-4 sm:px-6">
             <div class="reveal max-w-2xl">
                 <p class="font-bold uppercase tracking-widest text-sunrise-600">Locations</p>
-                <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Two states. Same personal care.</h2>
-                <p class="mt-4 text-lg text-ink/70">See us in person or by secure telehealth anywhere in Arizona or Washington.</p>
+                <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Two states.<br>Same personal care.</h2>
+                <p class="mt-4 text-lg text-ink/70">Visit us in Mesa, Arizona, or Vancouver, Washington, or connect with us through secure telehealth throughout both states.</p>
             </div>
 
-            <div class="mt-12 grid gap-6 lg:grid-cols-5">
-                <article class="reveal rounded-[2rem] bg-grape-50 p-8 lg:col-span-3">
-                    <div class="flex flex-wrap items-center gap-3">
-                        <h3 class="font-display text-3xl font-semibold text-grape-900">Mesa, Arizona</h3>
-                        <span class="rounded-full bg-sunrise-500 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">ExoMind TMS here</span>
-                    </div>
-                    <div class="mt-6 grid gap-8 sm:grid-cols-2">
-                        <div class="space-y-4">
-                            <p class="flex gap-3"><span class="text-grape-600"><?= icon('pin') ?></span><span><?= e($practice['mesa_addr']) ?><br><?= e($practice['mesa_city']) ?></span></p>
-                            <p class="flex gap-3"><span class="text-grape-600"><?= icon('phone') ?></span><a href="tel:<?= $practice['phone_raw'] ?>" class="font-medium hover:text-grape-600"><?= e($practice['phone']) ?></a></p>
-                            <a href="<?= e($practice['maps']) ?>" target="_blank" rel="noopener" class="inline-flex items-center gap-2 font-bold text-grape-600 hover:text-grape-800">Get Directions <?= icon('arrow', 'h-5 w-5') ?></a>
-                        </div>
-                        <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 text-sm">
-                            <?php foreach ($practice['hours'] as $d => $h): ?>
-                                <dt class="font-bold text-grape-900"><?= $d ?></dt><dd class="text-ink/70"><?= e($h) ?></dd>
-                            <?php endforeach; ?>
-                        </dl>
-                    </div>
-                </article>
-
-                <article class="reveal flex flex-col rounded-[2rem] bg-sunrise-100/70 p-8 lg:col-span-2">
-                    <h3 class="font-display text-3xl font-semibold text-grape-900">Vancouver, Washington</h3>
-                    <p class="mt-4 text-ink/75">Jennifer continues to see patients in Southwest Washington through in-person and telehealth visits.</p>
-                    <!-- TODO: add Vancouver address / visit schedule once confirmed -->
-                    <p class="mt-4 flex gap-3"><span class="text-grape-600"><?= icon('video') ?></span>Telehealth available statewide</p>
-                    <a href="#get-started" data-location="Vancouver, WA" class="mt-auto inline-flex items-center gap-2 pt-6 font-bold text-grape-600 hover:text-grape-800">Request a Vancouver Appointment <?= icon('arrow', 'h-5 w-5') ?></a>
-                </article>
-            </div>
+            <?php $card_reveal = 'reveal'; require __DIR__ . '/inc/location-cards.php'; ?>
 
             <div class="reveal mt-10 rounded-[2rem] p-6 ring-1 ring-grape-100 sm:p-8">
                 <p class="font-display text-lg font-semibold text-grape-900">Insurance we accept</p>
                 <div class="mt-4 flex flex-wrap gap-2">
-                    <?php foreach (['Aetna', 'Blue Cross Blue Shield', 'Cigna', 'Curative', 'Humana', 'Medicare', 'Moda', 'Tricare', 'United Healthcare / Optum'] as $ins): ?>
+                    <?php foreach (['Aetna', 'Blue Cross Blue Shield', 'Carelon', 'Cigna', 'Curative', 'Humana', 'Medicare', 'Moda', 'Oscar', 'Oxford', 'Providence', 'TRICARE', 'UnitedHealthcare'] as $ins): ?>
                         <span class="rounded-full bg-cream px-4 py-2 text-sm font-medium"><?= e($ins) ?></span>
                     <?php endforeach; ?>
                 </div>
+                <p class="mt-4 text-sm text-ink/60">Oscar, Carelon and Oxford are accepted through Headway.</p>
             </div>
         </div>
     </section>
@@ -404,7 +376,7 @@ require __DIR__ . '/inc/head.php';
                 <p class="font-bold uppercase tracking-widest text-sunrise-600">FAQ</p>
                 <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">Questions? We've got you.</h2>
                 <a href="/faq" class="group mt-6 inline-flex items-center gap-2 font-bold text-grape-700"><span class="border-b-2 border-sunrise-400 pb-0.5 transition group-hover:border-grape-600">See all FAQs</span> <?= icon('arrow', 'h-5 w-5 transition group-hover:translate-x-1') ?></a>
-                <p class="mt-4 text-lg text-ink/70">Don't see yours? <a href="sms:<?= $practice['phone_raw'] ?>" class="font-bold text-grape-600 underline decoration-sunrise-400 decoration-2 underline-offset-4"><span data-desktop="Text us at <?= e($practice['phone']) ?>">Text us</span></a>, we're quick.</p>
+                <p class="mt-4 text-lg text-ink/70">Have another question? <a href="sms:<?= $practice['phone_raw'] ?>" class="font-bold text-grape-600 underline decoration-sunrise-400 decoration-2 underline-offset-4">Text us at <?= e($practice['phone']) ?></a>, and we'll be happy to help.</p>
             </div>
             <div class="space-y-3 lg:col-span-2">
                 <?php foreach ($faqs as $f): ?>
@@ -421,87 +393,26 @@ require __DIR__ . '/inc/head.php';
     </section>
 
     <!-- ============ GET STARTED (FORM) ============ -->
-    <?php
-    $field = 'mt-1 w-full border-0 border-b border-grape-200 bg-transparent px-0 py-2.5 text-lg text-ink placeholder:text-ink/30 focus:border-grape-600 focus:outline-none focus:ring-0';
-    $label = 'text-xs font-bold uppercase tracking-widest text-ink/45';
-    ?>
     <section id="get-started" class="scroll-mt-24 bg-grape-900 py-16 lg:py-24">
         <div class="mx-auto grid max-w-7xl gap-14 px-4 sm:px-6 lg:grid-cols-12 lg:gap-20">
             <div class="reveal text-white lg:col-span-5">
                 <p class="font-bold uppercase tracking-widest text-sun-300">Get started</p>
                 <h2 class="mt-4 font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">Ready to start <span class="text-sun-300">thriving?</span></h2>
-                <p class="mt-6 max-w-md text-lg leading-relaxed text-white/70">Leave a few details and we'll reach out the way you prefer. It takes about a minute.</p>
+                <p class="mt-6 max-w-md text-lg leading-relaxed text-white/70">Share a few details, and we'll contact you using your preferred method. It only takes about a minute.</p>
                 <a href="sms:<?= $practice['phone_raw'] ?>" class="group mt-10 inline-flex items-center gap-2 text-lg font-bold">
-                    <span class="text-white/60" data-desktop="or call or text">or text us</span>
+                    <span class="text-white/60">You can also call or text us at</span>
                     <span class="border-b-2 border-sunrise-400 pb-0.5 transition group-hover:border-sun-300"><?= e($practice['phone']) ?></span>
                 </a>
             </div>
 
-            <form id="contact-form" action="<?= FORM_ENDPOINT ?>" method="post" accept-charset="UTF-8" class="reveal rounded-[2rem] bg-white p-7 sm:p-10 lg:col-span-7">
-                <div class="grid gap-x-8 gap-y-7 sm:grid-cols-2">
-                    <label class="block">
-                        <span class="<?= $label ?>">Name</span>
-                        <input required name="name" autocomplete="name" placeholder="First & last" class="<?= $field ?>">
-                    </label>
-                    <label class="block">
-                        <span class="<?= $label ?>">Mobile phone</span>
-                        <input required name="phone" type="tel" autocomplete="tel" placeholder="(480) 000-0000" class="<?= $field ?>">
-                    </label>
-                    <label class="block">
-                        <span class="<?= $label ?>">Interested in</span>
-                        <select id="f-service" name="service" class="<?= $field ?> cursor-pointer">
-                            <?php foreach ($services as $s): ?><option><?= e($s['title']) ?></option><?php endforeach; ?>
-                            <option>Not sure yet</option>
-                        </select>
-                    </label>
-                    <label class="block">
-                        <span class="<?= $label ?>">Location</span>
-                        <select id="f-location" name="location" class="<?= $field ?> cursor-pointer">
-                            <option>Mesa, AZ</option>
-                            <option>Vancouver, WA</option>
-                            <option>Telehealth (AZ or WA)</option>
-                        </select>
-                    </label>
-                    <label class="block">
-                        <span class="<?= $label ?>">Email</span>
-                        <input required name="email" type="email" autocomplete="email" placeholder="you@email.com" class="<?= $field ?>">
-                    </label>
-                    <fieldset>
-                        <legend class="<?= $label ?>">Reach me by</legend>
-                        <div class="mt-3 flex gap-2">
-                            <?php foreach (['Text', 'Call', 'Email'] as $k => $m): ?>
-                                <label class="cursor-pointer">
-                                    <input type="radio" name="contact_pref" value="<?= $m ?>" class="peer sr-only" <?= $k === 0 ? 'checked' : '' ?>>
-                                    <span class="inline-block rounded-full px-4 py-1.5 text-sm font-bold text-ink/60 ring-1 ring-grape-200 transition peer-checked:bg-grape-900 peer-checked:text-white peer-checked:ring-grape-900 peer-focus-visible:ring-2 peer-focus-visible:ring-grape-500"><?= $m ?></span>
-                                </label>
-                            <?php endforeach; ?>
-                        </div>
-                    </fieldset>
-                    <label class="block sm:col-span-2">
-                        <span class="<?= $label ?>">Message <span class="normal-case tracking-normal font-normal">(optional)</span></span>
-                        <textarea name="message" rows="3" placeholder="Anything you'd like us to know, like the best time to reach you" class="<?= $field ?> resize-y"></textarea>
-                    </label>
-                </div>
-
-                <div class="mt-10 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-                    <label class="flex max-w-xs items-start gap-3 text-sm text-ink/55">
-                        <input required type="checkbox" name="consent" class="mt-0.5 h-4 w-4 shrink-0 rounded border-grape-300 text-grape-600 focus:ring-grape-500">
-                        <span>OK to contact me by text, call or email. Msg &amp; data rates may apply; reply STOP to opt out. Please don't share medical details here. <a href="/privacy" class="font-bold text-grape-700 underline underline-offset-2">Privacy Policy</a></span>
-                    </label>
-                    <button type="submit" class="group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-sunrise-500 px-8 py-4 font-bold text-white transition hover:-translate-y-0.5 hover:bg-sunrise-600">
-                        Request a Consultation <?= icon('arrow', 'h-5 w-5 transition group-hover:translate-x-1') ?>
-                    </button>
-                </div>
-            </form>
+<?php $form_class = 'reveal lg:col-span-7'; require __DIR__ . '/inc/contact-form.php'; ?>
         </div>
     </section>
 </main>
 
-<!-- ============ FOOTER ============ -->
-<?php $flink = 'text-white/60 transition hover:text-white'; ?>
-<footer class="bg-ink text-white/60">
+<!-- ============ CLOSING CTA (homepage only; sits on top of the footer) ============ -->
+<section class="bg-ink text-white/60">
     <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <!-- Closing line -->
         <div class="flex flex-col gap-8 border-b border-white/10 py-14 lg:flex-row lg:items-end lg:justify-between">
             <p class="font-display text-4xl font-semibold leading-[1.05] tracking-tight text-white sm:text-5xl">Don't just get by.<br><span class="text-sun-300">Thrive.</span></p>
             <div class="flex flex-col gap-3 sm:flex-row">
@@ -510,74 +421,9 @@ require __DIR__ . '/inc/head.php';
             </div>
         </div>
 
-        <!-- Columns -->
-        <div class="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12">
-            <div class="lg:col-span-3">
-                <img src="assets/img/logo-light.webp" alt="Thrive Psychiatry & Wellness" class="h-16 w-auto" width="478" height="392" loading="lazy">
-                <p class="mt-5 max-w-xs leading-relaxed">Personal psychiatric care that takes its time, so you can get back to living.</p>
-                <p class="mt-6 text-xs font-bold uppercase tracking-widest text-white/40">Hours</p>
-                <dl class="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
-                    <?php
-                    // Group days that share hours, e.g. "Mon, Tue, Thu  9am – 8pm"
-                    $hour_groups = [];
-                    foreach ($practice['hours'] as $d => $h) {
-                        $hour_groups[$h][] = $d;
-                    }
-                    foreach ($hour_groups as $h => $days): ?>
-                        <dt class="font-bold text-white"><?= e(implode(', ', $days)) ?></dt><dd><?= e($h) ?></dd>
-                    <?php endforeach; ?>
-                </dl>
-            </div>
-            <div class="lg:col-span-3">
-                <p class="text-xs font-bold uppercase tracking-widest text-white/40">Services</p>
-                <ul class="mt-4 space-y-2.5">
-                    <?php foreach ($services as $s): ?>
-                        <li><a href="/<?= e($s['url']) ?>" class="<?= $flink ?>"><?= e(str_replace(' with ExoMind', '', $s['title'])) ?></a></li>
-                    <?php endforeach; ?>
-                </ul>
-            </div>
-            <div class="lg:col-span-2">
-                <p class="text-xs font-bold uppercase tracking-widest text-white/40">Practice</p>
-                <ul class="mt-4 space-y-2.5">
-                    <li><a href="#why-thrive" class="<?= $flink ?>">Why Thrive</a></li>
-                    <li><a href="/about" class="<?= $flink ?>">About Us</a></li>
-                    <li><a href="/faq" class="<?= $flink ?>">FAQ</a></li>
-                    <li><a href="<?= e($practice['portal']) ?>" target="_blank" rel="noopener" class="<?= $flink ?>">Patient Portal</a></li>
-                </ul>
-            </div>
-            <div class="sm:col-span-2 lg:col-span-4">
-                <p class="text-xs font-bold uppercase tracking-widest text-white/40">Locations</p>
-                <div class="mt-4 grid gap-6 sm:grid-cols-2">
-                    <div>
-                        <p class="font-bold text-white">Mesa, AZ</p>
-                        <p class="mt-1 leading-relaxed"><?= e($practice['mesa_addr']) ?><br><?= e($practice['mesa_city']) ?></p>
-                        <a href="<?= e($practice['maps']) ?>" target="_blank" rel="noopener" class="mt-2 inline-flex items-center gap-1.5 text-sm font-bold text-sun-300 hover:text-white">Directions <?= icon('arrow', 'h-4 w-4') ?></a>
-                    </div>
-                    <div>
-                        <p class="font-bold text-white">Vancouver, WA</p>
-                        <p class="mt-1 leading-relaxed">In person &amp; telehealth</p>
-                        <a href="tel:<?= $practice['phone_raw'] ?>" class="mt-2 inline-flex text-sm font-bold text-sun-300 hover:text-white"><?= e($practice['phone']) ?></a>
-                    </div>
-                </div>
-                <div class="mt-6">
-                    <div data-consent-placeholder class="flex h-48 flex-col items-center justify-center gap-3 rounded-2xl bg-white/5 px-6 text-center ring-1 ring-white/10">
-                        <p class="text-sm">The map is provided by Google and may set cookies.</p>
-                        <button type="button" data-cookie-choice="accepted" class="rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-white ring-1 ring-white/20 transition hover:bg-white hover:text-ink">Accept cookies &amp; show map</button>
-                    </div>
-                    <iframe data-consent-src="<?= e($practice['maps_embed']) ?>" hidden title="Map of Thrive Psychiatry & Wellness in Mesa, AZ" class="h-48 w-full rounded-2xl border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-            </div>
-        </div>
-
-<?php require __DIR__ . '/inc/crisis-note.php'; ?>
-
-        <!-- Legal -->
-        <div class="flex flex-col justify-between gap-3 py-8 text-sm text-white/40 sm:flex-row">
-            <p>&copy; <?= date('Y') ?> Thrive Psychiatry &amp; Wellness LLC</p>
-            <p class="flex flex-wrap gap-x-6 gap-y-2"><a href="/crisis" class="hover:text-white">Crisis Resources</a><a href="/privacy" class="hover:text-white">Privacy Policy</a><a href="/terms" class="hover:text-white">Terms</a><button type="button" data-cookie-settings class="hover:text-white">Cookie settings</button><a href="#top" class="hover:text-white">Back to top ↑</a></p>
-        </div>
     </div>
-</footer>
+</section>
+<?php require __DIR__ . '/inc/site-footer.php'; ?>
 
 <script>
 (() => {

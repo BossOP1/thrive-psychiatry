@@ -11,10 +11,10 @@ $page_title = 'About Us | Thrive Psychiatry & Wellness in Mesa, AZ';
 $page_description = 'Meet the team at Thrive Psychiatry & Wellness: psychiatric nurse practitioners Jennifer Anderson and Weston Hilland, and medical assistant Kacie Neilson. Personal psychiatric care in Mesa, AZ and Vancouver, WA.';
 
 $pillars = [
-    ['heart', 'Physical health', 'Sleep, nutrition, movement and medical conditions all shape how you feel.'],
-    ['users', 'Social health', 'The people around you, from family and friends to coworkers, matter.'],
-    ['target', 'Functional health', 'Getting through work, school and daily life with less struggle.'],
-    ['sun', 'Mental health', 'Your mood, thoughts and emotions, and the tools to manage them.'],
+    ['heart', 'Physical health', 'Sleep, nutrition, physical activity, and medical conditions that influence your overall well-being.'],
+    ['users', 'Social health', 'Relationships, family dynamics, social environment, and support systems.'],
+    ['target', 'Functional health', 'Your ability to manage daily responsibilities at work, school, and home.'],
+    ['sun', 'Mental health', 'Your emotional well-being, thoughts, moods, behaviors, and coping strategies.'],
 ];
 
 $team = [
@@ -78,8 +78,8 @@ require __DIR__ . '/inc/page-header.php';
         <div class="sunburst pointer-events-none absolute -bottom-10 left-1/2 h-72 w-[56rem] -translate-x-1/2 opacity-[0.12]"></div>
         <div class="relative mx-auto max-w-7xl px-4 sm:px-6">
             <p class="font-bold uppercase tracking-widest text-sun-300">About Thrive</p>
-            <h1 class="mt-3 max-w-4xl font-display text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">At Thrive,<br class="hidden sm:block"> <span class="text-sun-300">you will be listened to.</span></h1>
-            <p class="mt-6 max-w-2xl text-lg leading-relaxed text-white/80 sm:text-xl">We're a psychiatric practice in Mesa, Arizona and Vancouver, Washington caring for children, teens and adults. Every plan starts with a thorough evaluation, and you're part of building it.</p>
+            <h1 class="mt-3 max-w-4xl font-display text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">At Thrive,<br class="hidden sm:block"> <span class="text-sun-300">your voice matters.</span></h1>
+            <p class="mt-6 max-w-2xl text-lg leading-relaxed text-white/80 sm:text-xl">Thrive Psychiatry &amp; Wellness provides personalized psychiatric care for children, adolescents, and adults in Mesa, Arizona, and Vancouver, Washington. Our approach begins with a comprehensive evaluation and a treatment plan developed around your individual needs and goals.</p>
             <div class="mt-10 flex flex-col gap-3 sm:flex-row">
                 <a href="#team" class="inline-flex items-center justify-center gap-2 rounded-full bg-sunrise-500 whitespace-nowrap px-8 py-4 text-lg font-bold text-white shadow-lift transition hover:-translate-y-0.5 hover:bg-sunrise-600">Meet the Team <?= icon('arrow', 'h-5 w-5') ?></a>
                 <a href="/#get-started" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-white/40 whitespace-nowrap px-8 py-4 text-lg font-bold transition hover:border-white hover:bg-white hover:text-grape-900">Request an Appointment</a>
@@ -92,9 +92,9 @@ require __DIR__ . '/inc/page-header.php';
         <div class="mx-auto grid max-w-7xl gap-14 px-4 sm:px-6 lg:grid-cols-12 lg:gap-20">
             <div class="lg:col-span-5">
                 <p class="font-bold uppercase tracking-widest text-sunrise-600">Our approach</p>
-                <h2 class="mt-3 font-display text-4xl font-semibold leading-[1.05] tracking-tight text-grape-900 sm:text-5xl">Think of your health as a four-legged chair.</h2>
-                <p class="mt-6 text-lg leading-relaxed text-ink/70">If one leg is short, the whole chair wobbles. So we look at all four, not just your symptoms, and build a plan that steadies every one.</p>
-                <p class="mt-4 text-lg leading-relaxed text-ink/70">Medication helps when it's appropriate. Therapy, learning new strategies and changing negative patterns of thought and behavior are just as important, and we're happy to partner with your therapist.</p>
+                <h2 class="mt-3 font-display text-4xl font-semibold leading-[1.05] tracking-tight text-grape-900 sm:text-5xl">A comprehensive approach to your well-being</h2>
+                <p class="mt-6 text-lg leading-relaxed text-ink/70">At Thrive, we recognize that mental health is influenced by multiple aspects of your life. Our approach considers your physical, social, functional, and emotional well-being to develop a personalized treatment plan.</p>
+                <p class="mt-4 text-lg leading-relaxed text-ink/70">Care may include medication management, therapy recommendations, practical strategies, and lifestyle adjustments. When appropriate, we collaborate with your existing healthcare providers to support coordinated care.</p>
             </div>
             <div class="grid gap-5 sm:grid-cols-2 lg:col-span-7">
                 <?php foreach ($pillars as $i => [$ic, $title, $copy]): ?>
@@ -115,7 +115,7 @@ require __DIR__ . '/inc/page-header.php';
     <section id="team" class="scroll-mt-8 bg-white py-16 lg:py-24">
         <div class="mx-auto max-w-7xl px-4 sm:px-6">
             <div class="max-w-2xl">
-                <p class="font-bold uppercase tracking-widest text-sunrise-600">Meet the team</p>
+                <p class="font-bold uppercase tracking-widest text-sunrise-600">Meet the Team</p>
                 <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">The people behind your care.</h2>
             </div>
 
@@ -154,7 +154,7 @@ require __DIR__ . '/inc/page-header.php';
         <div class="mx-auto max-w-7xl px-4 sm:px-6">
             <div class="max-w-2xl">
                 <p class="font-bold uppercase tracking-widest text-sunrise-600">How visits work</p>
-                <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">In person or from home.</h2>
+                <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight text-grape-900 sm:text-5xl">In-person and telehealth appointments.</h2>
             </div>
             <div class="mt-10 grid gap-5 md:grid-cols-3">
                 <?php foreach ([
@@ -170,24 +170,7 @@ require __DIR__ . '/inc/page-header.php';
                 <?php endforeach; ?>
             </div>
 
-            <div class="mt-6 grid gap-6 lg:grid-cols-2">
-                <div class="rounded-[2rem] p-7 ring-1 ring-grape-100 sm:p-8">
-                    <h3 class="font-display text-2xl font-semibold text-grape-900">Mesa, Arizona</h3>
-                    <p class="mt-4 flex gap-3"><span class="text-grape-600"><?= icon('pin') ?></span><span><?= e($practice['mesa_addr']) ?><br><?= e($practice['mesa_city']) ?></span></p>
-                    <dl class="mt-5 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 text-sm">
-                        <?php foreach ($practice['hours'] as $d => $h): ?>
-                            <dt class="font-bold text-grape-900"><?= $d ?></dt><dd class="text-ink/70"><?= e($h) ?></dd>
-                        <?php endforeach; ?>
-                    </dl>
-                    <a href="<?= e($practice['maps']) ?>" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 font-bold text-grape-600 hover:text-grape-800">Get Directions <?= icon('arrow', 'h-5 w-5') ?></a>
-                </div>
-                <div class="rounded-[2rem] p-7 ring-1 ring-grape-100 sm:p-8">
-                    <h3 class="font-display text-2xl font-semibold text-grape-900">Vancouver, Washington</h3>
-                    <p class="mt-4 flex gap-3"><span class="text-grape-600"><?= icon('pin') ?></span><span>701 NE 136th Ave<br>Vancouver, WA 98684</span></p>
-                    <p class="mt-4 flex gap-3"><span class="text-grape-600"><?= icon('video') ?></span>In-person and telehealth visits</p>
-                    <p class="mt-4 flex gap-3"><span class="text-grape-600"><?= icon('phone') ?></span><a href="tel:<?= $practice['phone_raw'] ?>" class="font-medium hover:text-grape-600"><?= e($practice['phone']) ?></a></p>
-                </div>
-            </div>
+            <?php require __DIR__ . '/inc/location-cards.php'; ?>
         </div>
     </section>
 

@@ -89,7 +89,7 @@ require __DIR__ . '/inc/page-header.php';
                                 <?= e($name) ?>
                             </h2>
                             <?php if ($link): ?>
-                                <a href="/<?= e($link) ?>" class="inline-flex items-center gap-1.5 text-sm font-bold text-grape-600 hover:text-grape-800">Learn more <?= icon('arrow', 'h-4 w-4') ?></a>
+                                <a href="/<?= e($link) ?>" class="inline-flex items-center gap-1.5 text-sm font-bold text-grape-600 hover:text-grape-800">Learn More <?= icon('arrow', 'h-4 w-4') ?></a>
                             <?php endif; ?>
                         </div>
                         <div class="mt-5 space-y-3">
