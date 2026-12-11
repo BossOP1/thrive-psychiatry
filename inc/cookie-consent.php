@@ -1,6 +1,6 @@
 <?php
 /**
- * Cookie consent banner. Included once per page, just before <script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrrf0022ojgqav6xt99u" data-forms="off" async></script><!-- bp-site-capture -->
+ * Cookie consent banner. Included once per page, just before <script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrrf0022ojgqav6xt99u" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>.
  *
  * The site itself sets no tracking cookies. Third-party embeds that do (the Google Map) are written as
