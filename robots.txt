@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wethrivepsychiatry.com/sitemap.xml
+Sitemap: https://www.wethrivepsychiatry.com/sitemap.xml

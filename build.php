@@ -84,6 +84,12 @@ foreach ($pages as $page) {
     printf("Built %s.html (%s KB)\n", $name, number_format(strlen($html) / 1024, 1));
 }
 
+foreach (['robots.txt', 'sitemap.xml'] as $static) {
+    if (is_file("{$root}/{$static}")) {
+        copy("{$root}/{$static}", "{$dist}/{$static}");
+    }
+}
+
 if (is_dir($root . '/assets')) {
     printf("Copied %d asset files\n", copy_dir($root . '/assets', $dist . '/assets'));
 }

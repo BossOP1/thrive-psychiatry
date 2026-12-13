@@ -6,8 +6,9 @@
 
 require __DIR__ . '/inc/site.php';
 
-$page_title = 'Crisis Resources | Thrive Psychiatry & Wellness';
-$page_description = 'Free, 24/7 mental health crisis lines for Arizona and Southwest Washington, including 988, the Arizona Statewide Crisis Line and the Southwest Washington Crisis Line.';
+$page_title = 'Mental Health Crisis Lines in Arizona & Washington | Thrive';
+$page_path = '/crisis';
+$page_description = 'Free 24/7 mental health crisis lines for Arizona and Southwest Washington: 988, the Arizona Statewide Crisis Line and the SW Washington Crisis Line.';
 
 $lines = [
     [
