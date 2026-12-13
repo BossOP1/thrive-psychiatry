@@ -5,6 +5,7 @@
 
 $practice = [
     'name'       => 'Thrive Psychiatry & Wellness',
+    'url'        => 'https://wethrivepsychiatry.com',
     'phone'      => '(480) 849-9201',
     'phone_raw'  => '4808499201',
     'portal'     => 'https://portal.kareo.com/',

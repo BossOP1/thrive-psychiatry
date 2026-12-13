@@ -35,6 +35,7 @@ $services = [
         'short' => 'In-person evaluations for kids, teens & adults',
         'icon'  => 'target',
         'image' => 'service-adhd.webp',
+        'alt'   => 'Boy in headphones focused on his schoolwork at a desk',
         'pos'   => 'object-[30%_center]',
     ],
     [
@@ -44,6 +45,7 @@ $services = [
         'short' => 'Thoughtful prescribing, real follow-up',
         'icon'  => 'pill',
         'image' => 'service-medication.webp',
+        'alt'   => 'Young man smiling while making pour-over coffee at home',
         'pos'   => 'object-[center_30%]',
     ],
     [
@@ -53,6 +55,7 @@ $services = [
         'short' => 'Depression, anxiety, bipolar & more',
         'icon'  => 'sun',
         'image' => 'service-mood.webp',
+        'alt'   => 'Young woman in sunglasses laughing with her arms spread wide',
         'pos'   => 'object-[center_25%]',
     ],
     [
@@ -62,6 +65,7 @@ $services = [
         'short' => 'A full 90-minute first visit',
         'icon'  => 'clipboard',
         'image' => 'service-evaluations.webp',
+        'alt'   => 'Two women talking and smiling by a bright office window',
         'pos'   => 'object-[center_35%]',
     ],
 ];
@@ -110,6 +114,7 @@ $reviews = [
 
 $page_title = 'Thrive Psychiatry & Wellness | TMS, ADHD & Psychiatry in Mesa, AZ & Vancouver, WA';
 $page_description = 'Personal psychiatric care that takes its time. ExoMind TMS, ADHD evaluations for kids and adults, medication management and mood disorder treatment in Mesa, AZ and Vancouver, WA. 90-minute first visits, text-friendly, evenings and Saturdays.';
+$page_schema = practice_schema($practice);
 require __DIR__ . '/inc/head.php';
 ?>
 <body id="top" class="bg-cream font-sans text-ink antialiased pb-20 lg:pb-0">
@@ -155,7 +160,7 @@ require __DIR__ . '/inc/head.php';
                             <span class="relative w-fit rounded-full bg-sun-300 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-grape-900"><?= e($tms['tag']) ?></span>
                             <span class="relative mt-3 font-display text-xl font-semibold"><?= e($tms['title']) ?></span>
                             <span class="relative mt-1 text-sm text-grape-100"><?= e($tms['short']) ?></span>
-                            <img src="assets/img/exomind-patient.webp" alt="" class="relative mt-4 h-28 w-full rounded-xl bg-white object-cover object-[70%_center]">
+                            <img src="assets/img/exomind-patient.webp" alt="Patient relaxing in the ExoMind TMS chair" loading="lazy" class="relative mt-4 h-28 w-full rounded-xl bg-white object-cover object-[70%_center]">
                             <span class="relative mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-sun-300">Explore TMS <?= icon('arrow', 'h-4 w-4 transition group-hover/tms:translate-x-1') ?></span>
                         </a>
                         <div class="col-span-3 flex flex-col">
@@ -301,7 +306,7 @@ require __DIR__ . '/inc/head.php';
                         </a>
                     <?php else: ?>
                         <a href="#get-started" data-service="<?= e($s['title']) ?>" class="reveal group relative isolate flex min-h-[22rem] flex-col justify-end overflow-hidden rounded-[2rem] p-7 text-white shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-lift">
-                            <img src="assets/img/<?= e($s['image']) ?>" alt="" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover <?= $s['pos'] ?> transition duration-700 group-hover:scale-105">
+                            <img src="assets/img/<?= e($s['image']) ?>" alt="<?= e($s['alt']) ?>" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover <?= $s['pos'] ?> transition duration-700 group-hover:scale-105">
                             <div class="absolute inset-0 -z-10 bg-gradient-to-t from-grape-900/95 from-10% via-grape-900/50 via-40% to-transparent to-65%"></div>
                             <span class="absolute left-6 top-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-grape-900/35 text-sun-300 ring-1 ring-white/25 backdrop-blur-md transition group-hover:bg-sunrise-500 group-hover:text-white group-hover:ring-sunrise-500"><?= icon($s['icon'], 'h-6 w-6') ?></span>
                             <h3 class="font-display text-2xl font-semibold leading-tight"><?= e($s['title']) ?></h3>
@@ -921,5 +926,6 @@ require __DIR__ . '/inc/head.php';
 })();
 </script>
 <?php require __DIR__ . '/inc/cookie-consent.php'; ?>
+<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrrf0022ojgqav6xt99u" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>
 </html>

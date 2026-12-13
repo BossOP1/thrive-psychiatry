@@ -5,6 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($page_title) ?></title>
     <meta name="description" content="<?= e($page_description) ?>">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="<?= e($practice['name']) ?>">
+    <meta property="og:title" content="<?= e($page_title) ?>">
+    <meta property="og:description" content="<?= e($page_description) ?>">
+    <meta property="og:image" content="<?= e($practice['url']) ?>/assets/img/hero-family-1280.webp">
+    <meta name="twitter:card" content="summary_large_image">
+<?php foreach ($page_schema ?? [] as $block): ?>
+    <script type="application/ld+json"><?= json_encode($block, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
+<?php endforeach; ?>
 <?php if (!empty($page_noindex)): ?>
     <meta name="robots" content="noindex">
 <?php endif; ?>

@@ -36,3 +36,43 @@ function e(string $s): string
 {
     return htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
 }
+
+// JSON-LD for the practice, built only from $practice so it always matches what the page shows.
+function practice_schema(array $p): array
+{
+    $days = ['Mon' => 'Monday', 'Tue' => 'Tuesday', 'Wed' => 'Wednesday', 'Thu' => 'Thursday', 'Fri' => 'Friday', 'Sat' => 'Saturday', 'Sun' => 'Sunday'];
+    $hours = [];
+    foreach ($p['hours'] as $d => $h) {
+        // Only fixed "9am – 8pm" style hours; "Select Saturdays" and "Closed" are left out.
+        if (preg_match('/^(\d{1,2})am\s*–\s*(\d{1,2})pm$/u', $h, $m)) {
+            $hours[] = ['@type' => 'OpeningHoursSpecification', 'dayOfWeek' => $days[$d], 'opens' => sprintf('%02d:00', $m[1]), 'closes' => sprintf('%02d:00', $m[2] + 12)];
+        }
+    }
+    [$city, $rest] = array_map('trim', explode(',', $p['mesa_city'], 2));
+    [$region, $zip] = explode(' ', $rest, 2);
+    return [
+        [
+            '@context' => 'https://schema.org',
+            '@type' => 'MedicalClinic',
+            '@id' => $p['url'] . '/#clinic',
+            'name' => $p['name'],
+            'url' => $p['url'] . '/',
+            'logo' => $p['url'] . '/assets/img/logo.webp',
+            'image' => $p['url'] . '/assets/img/hero-family-1280.webp',
+            'telephone' => '+1-' . substr($p['phone_raw'], 0, 3) . '-' . substr($p['phone_raw'], 3, 3) . '-' . substr($p['phone_raw'], 6),
+            'medicalSpecialty' => 'Psychiatric',
+            'address' => ['@type' => 'PostalAddress', 'streetAddress' => $p['mesa_addr'], 'addressLocality' => $city, 'addressRegion' => $region, 'postalCode' => $zip, 'addressCountry' => 'US'],
+            'hasMap' => $p['maps'],
+            'openingHoursSpecification' => $hours,
+        ],
+        [
+            '@context' => 'https://schema.org',
+            '@type' => 'WebSite',
+            '@id' => $p['url'] . '/#website',
+            'name' => $p['name'],
+            'url' => $p['url'] . '/',
+            'publisher' => ['@id' => $p['url'] . '/#clinic'],
+        ],
+    ];
+}
+
