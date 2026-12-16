@@ -95,7 +95,7 @@ $services = [
         'faqs' => [
             ['Does ExoMind hurt?', 'ExoMind is non-invasive and most people describe it as comfortable. Your provider checks in with you throughout each session.'],
             ['Is it safe?', 'TMS doesn\'t involve surgery, anesthesia or sedation. Before starting, your provider reviews your medical history to make sure ExoMind is appropriate for you.'],
-            ['How many sessions will I need?', 'The ExoMind journey is six sessions, followed by a progress review. Your provider will walk you through the recommended schedule.'],
+            ['How many sessions will I need?', 'The ExoMind journey typically consists of six sessions, followed by a progress review. Your provider will walk you through the recommended schedule.'],
             ['How much does it cost?', 'We\'ll go over current pricing and any financing options during your free consultation, so you know the full cost before you decide.'],
             ['What if it doesn\'t work for me?', 'People respond differently. We track your progress throughout and, if you don\'t see the improvement you hoped for, we\'ll talk through other options.'],
         ],
@@ -145,7 +145,7 @@ $services = [
                 'h' => 'How we test for ADHD',
                 'style' => 'rows',
                 'p' => [
-                    'There\'s no blood test for ADHD. A diagnosis comes from a thorough, in-person evaluation of your background, school history and relationships, plus rating scales from you, or for a child, from parents and teachers.',
+                    'There\'s no blood test for ADHD. A diagnosis comes from a thorough, in-person evaluation of your background, school history, and relationships. This also includes rating scales from you or, for a child, from parents and teachers.',
                     'We also use the TOVA (Test of Variables of Attention), a computerized assessment that measures attention and impulse control. The results are considered alongside clinical evaluations, medical history, and other relevant information to support an accurate diagnosis.',
                     'We may use it at three points in your care:',
                 ],
@@ -161,7 +161,7 @@ $services = [
                 'panel' => true,
                 'p' => [
                     'Medication can be an important part of ADHD treatment for many individuals. Depending on individual needs, treatment may also include behavioral strategies, structured routines, and practical tools to support daily functioning at school, work, and home. Parents and partners may also benefit from guidance on how to provide support.',
-                    'Jennifer spent 22 years as a special and general education teacher, and Weston specializes in ADHD for all ages. Together they bring a practical understanding of how ADHD shows up at school, at work and at home.',
+                    'Jennifer spent 22 years as a special and general education teacher, and Weston specializes in ADHD for all ages. Together, they bring a practical understanding of how ADHD shows up at school, at work, and at home.',
                 ],
             ],
         ],
@@ -176,7 +176,7 @@ $services = [
 
         'faqs' => [
             ['What ages do you evaluate?', 'We evaluate children, teens and adults. TOVA testing can be used from age 4 and up.'],
-            ['Can the evaluation be done by telehealth?', 'ADHD evaluations need to be done in person. Follow-up visits can usually be done by secure video.'],
+            ['Can the evaluation be done by telehealth?', 'ADHD evaluations need to be done in-person. Follow-up visits can usually be done by secure video.'],
             ['Do I have to take medication?', 'No. Medication is one option, and we\'ll talk through the pros and cons together. Every plan also includes practical strategies and routines.'],
         ],
     ],
@@ -406,7 +406,7 @@ $services = [
         'hero'  => ['evaluation-session.webp', 'Provider taking notes while a patient talks', 'aspect-video'],
 
         'meta_title' => 'Psychiatric Evaluations in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'Comprehensive 90-minute psychiatric evaluations for children, teens and adults in Mesa, AZ and Vancouver, WA. In person or by telehealth.',
+        'meta_desc'  => 'Comprehensive 90-minute psychiatric evaluations for children, teens and adults in Mesa, AZ and Vancouver, WA. In-person or by telehealth.',
         'h1'         => 'Comprehensive psychiatric evaluations centered on you.',
         'lede'       => 'Our comprehensive 90-minute initial evaluation allows us to better understand your symptoms, medical history, personal experiences, and treatment goals before developing a personalized care plan.',
         'cta'        => 'Request an Evaluation',
@@ -453,12 +453,12 @@ $services = [
         'steps' => [
             ['Book', 'Request a time online or call or text the office. We\'ll be in touch to confirm.'],
             ['Complete intake forms', 'You\'ll get a link to set up your patient portal. Completing forms ahead of time lets us review your information before we meet.'],
-            ['Your 90-minute visit', 'In person in Mesa or by secure telehealth. For telehealth, log in to the portal a few minutes early.'],
+            ['Your 90-minute visit', 'In-person in Mesa or by secure telehealth. For telehealth, log in to the portal a few minutes early.'],
             ['Your plan', 'We finish by building a plan together and scheduling follow-up.'],
         ],
 
         'faqs' => [
-            ['Can my evaluation be done by telehealth?', 'Many psychiatric evaluations are available through secure telehealth for patients in Arizona and Washington. ADHD and substance use disorder evaluations are conducted in person.'],
+            ['Can my evaluation be done by telehealth?', 'Many psychiatric evaluations are available through secure telehealth for patients in Arizona and Washington. ADHD and substance use disorder evaluations are conducted in-person.'],
             ['Do you see children?', 'Yes. We provide comprehensive psychiatric evaluations for children, adolescents, and adults, with care tailored to each individual\'s age and mental health needs.'],
             ['What insurance do you accept?', 'We accept a range of insurance plans, including Aetna, Blue Cross Blue Shield, Cigna, Curative, Humana, Medicare, Moda, Providence, TRICARE, and UnitedHealthcare/Optum, plus Oscar, Carelon, and Oxford through Headway. Coverage may vary depending on your individual plan and services. Please contact our office to verify your coverage.'],
         ],

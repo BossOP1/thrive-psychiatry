@@ -44,7 +44,7 @@ require __DIR__ . '/inc/page-header.php';
                         <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-sun-300"><?= icon('video', 'h-5 w-5') ?></span>
                         <span>
                             <span class="block text-xs font-bold uppercase tracking-widest text-white/50">Vancouver, WA</span>
-                            <span class="mt-1 block text-lg font-bold">In Person &amp; Telehealth</span>
+                            <span class="mt-1 block text-lg font-bold">In-Person &amp; Telehealth</span>
                         </span>
                     </li>
                     <li class="flex items-start gap-4">

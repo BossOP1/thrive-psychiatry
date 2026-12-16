@@ -58,7 +58,7 @@ if (!isset($services)) {
                     </div>
                     <div>
                         <p class="font-bold text-white">Vancouver, WA</p>
-                        <p class="mt-1 leading-relaxed">In person &amp; telehealth</p>
+                        <p class="mt-1 leading-relaxed">In-person &amp; telehealth</p>
                         <a href="tel:<?= $practice['phone_raw'] ?>" class="mt-2 inline-flex text-sm font-bold text-sun-300 hover:text-white"><?= e($practice['phone']) ?></a>
                     </div>
                 </div>

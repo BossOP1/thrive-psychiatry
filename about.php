@@ -159,7 +159,7 @@ require __DIR__ . '/inc/page-header.php';
             <div class="mt-10 grid gap-5 md:grid-cols-3">
                 <?php foreach ([
                     ['video', 'Telehealth for most visits', 'Most appointments can be done by secure video, anywhere in Arizona or Washington.'],
-                    ['pin', 'Some evaluations in person', 'ADHD and substance use evaluations are done in the office. Follow-ups can usually be telehealth.'],
+                    ['pin', 'Some evaluations in-person', 'ADHD and substance use evaluations are done in the office. Follow-ups can usually be telehealth.'],
                     ['users', 'Children, teens & adults', 'We see the whole family, and we work alongside your therapist, primary care provider and loved ones.'],
                 ] as [$ic, $title, $copy]): ?>
                     <div class="rounded-[2rem] bg-grape-50 p-7">

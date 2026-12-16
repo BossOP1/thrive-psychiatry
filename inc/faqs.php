@@ -15,7 +15,7 @@ $faqs = [
     ],
     [
         'q' => 'Do you offer telehealth appointments?',
-        'a' => 'Many visits can be done by secure video in Arizona and Washington. ADHD and substance use evaluations need to be in person, and follow-ups can usually be done by telehealth.',
+        'a' => 'Many visits can be done by secure video in Arizona and Washington. ADHD and substance use evaluations need to be in-person, and follow-ups can usually be done by telehealth.',
     ],
     [
         'q' => 'Why is the first appointment 90 minutes?',

@@ -269,7 +269,7 @@ require __DIR__ . '/inc/head.php';
                 <?php
                 $steps = [
                     ['About 1 minute', 'Reach out your way', 'Text us, give us a call, or fill out a quick form. No phone tag. We\'ll get back to you as soon as possible.'],
-                    ['90 minutes', 'Your first visit', 'Whether in person or through telehealth, we take the time to understand you, your history, and your goals without making you feel rushed.'],
+                    ['90 minutes', 'Your first visit', 'Whether in-person or through telehealth, we take the time to understand you, your history, and your goals without making you feel rushed.'],
                     ['30-min follow-ups', 'Start thriving', 'A personalized treatment plan developed with you, with options such as medication management and ExoMind TMS, along with text communication between visits.'],
                 ];
                 $lastStep = count($steps) - 1;

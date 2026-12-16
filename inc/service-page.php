@@ -36,8 +36,8 @@ $book_service = $is_condition ? $services_by_url[$s['related'][0]]['title'] : $s
 $book = '/?service=' . rawurlencode($book_service) . '#get-started';
 
 $steps = $s['steps'] ?? [
-    ['Reach out', 'Request an appointment online, or call or text our office. We\'ll be in touch to confirm your appointment.'],
-    ['Comprehensive evaluation', 'A comprehensive 90-minute initial evaluation, available in person or through telehealth, to help us understand your needs and concerns.'],
+    ['Reach out', 'Request an appointment online, call or text our office. We\'ll be in touch to confirm your appointment.'],
+    ['Comprehensive evaluation', 'A comprehensive 90-minute initial evaluation, available in-person or through telehealth, to help us understand your needs and concerns.'],
     ['Your personalized plan', 'Together, we\'ll develop a treatment plan that may include medication management, therapy recommendations, and other supportive strategies based on your needs.'],
     ['Ongoing care', 'Regular 30-minute follow-ups to monitor your progress, address concerns, and adjust your treatment plan as needed, with text communication between visits.'],
 ];

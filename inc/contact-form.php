@@ -14,7 +14,7 @@ $label = 'text-xs font-bold uppercase tracking-widest text-ink/45';
                 <div class="grid gap-x-8 gap-y-7 sm:grid-cols-2">
                     <label class="block">
                         <span class="<?= $label ?>">Name</span>
-                        <input required name="name" autocomplete="name" placeholder="First & last" class="<?= $field ?>">
+                        <input required name="name" autocomplete="name" placeholder="First & Last" class="<?= $field ?>">
                     </label>
                     <label class="block">
                         <span class="<?= $label ?>">Mobile phone</span>

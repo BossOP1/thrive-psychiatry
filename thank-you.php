@@ -46,7 +46,7 @@ require __DIR__ . '/inc/page-header.php';
                 <?php
                 $steps = [
                     ['message', 'We reach out', 'A member of our team will text, call or email you, whichever you chose, to answer questions and check your insurance.'],
-                    ['calendar', 'We book your first visit', 'We\'ll find a time that works for you, in person in Mesa or by telehealth anywhere in Arizona or Washington.'],
+                    ['calendar', 'We book your first visit', 'We\'ll find a time that works for you, in-person in Mesa or by telehealth anywhere in Arizona or Washington.'],
                     ['clock', 'Your 90-minute visit', 'We take the time to understand your story and goals, then build a plan together. No rushing.'],
                 ];
                 foreach ($steps as $n => [$ic, $title, $copy]): ?>

@@ -24,7 +24,7 @@ $nav_tms = $services[0];
     <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2 sm:px-6">
         <p class="flex items-center gap-2">
             <span class="relative flex h-2 w-2"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60 motion-reduce:hidden"></span><span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span></span>
-            <span><span class="font-medium text-white">Accepting new patients</span><span class="hidden lg:inline"> · Arizona &amp; Washington · In Person &amp; Telehealth</span></span>
+            <span><span class="font-medium text-white">Accepting new patients</span><span class="hidden lg:inline"> · Arizona &amp; Washington · In-Person &amp; Telehealth</span></span>
         </p>
         <div class="flex items-center gap-4">
             <a href="/#locations" class="hidden items-center gap-1.5 hover:text-white xl:inline-flex"><?= icon('pin', 'h-3.5 w-3.5 text-sun-300') ?>Mesa, AZ</a>

@@ -528,7 +528,7 @@ $conditions = [
         'related' => ['psychiatric-evaluations', 'medication-management', 'anxiety-and-depression'],
 
         'faqs' => [
-            ['Is the evaluation done in person?', 'Yes. Substance use evaluations are done in person in our Mesa office. Follow-ups can usually be done by telehealth.'],
+            ['Is the evaluation done in-person?', 'Yes. Substance use evaluations are done in-person in our Mesa office. Follow-ups can usually be done by telehealth.'],
             ['Can I detox at home?', 'Depending on the substance, your medical history, and withdrawal risks, outpatient detox may be an option. A medical evaluation is necessary to determine the most appropriate level of care before beginning detox.'],
             ['Is what I share kept private?', 'Yes. We respect your privacy and protect your personal health information in accordance with applicable confidentiality laws. Open and honest communication helps us provide appropriate, personalized care.'],
         ],
