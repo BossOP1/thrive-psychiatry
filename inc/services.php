@@ -451,7 +451,7 @@ $services = [
 
         'steps_title' => 'What to expect',
         'steps' => [
-            ['Book', 'Request a time online or call or text the office. We\'ll be in touch to confirm.'],
+            ['Book', 'Request an appointment online, call or text our office. We\'ll be in touch to confirm your appointment.'],
             ['Complete intake forms', 'You\'ll get a link to set up your patient portal. Completing forms ahead of time lets us review your information before we meet.'],
             ['Your 90-minute visit', 'In-person in Mesa or by secure telehealth. For telehealth, log in to the portal a few minutes early.'],
             ['Your plan', 'We finish by building a plan together and scheduling follow-up.'],
