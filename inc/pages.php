@@ -43,6 +43,7 @@ $site_pages = [
     ],
     'blog' => [
         // BLOG-SCHEDULER:CARDS
+'psychiatry-insurance-benefits-before-year-end' => ['Using psychiatry benefits before the year resets', 'What to check on your plan, and what to ask, before the new year.', 'clipboard'], // data-post-slug="psychiatry-insurance-benefits-before-year-end"
 'holiday-blues-vs-depression' => ['Holiday blues or depression?', 'How to tell a rough December from depression, and when to get help.', 'sun'], // data-post-slug="holiday-blues-vs-depression"
         'what-is-tms-therapy-like'                      => ['What is a TMS session actually like?', 'What happens in the chair, how it feels and how a course of TMS fits into your week.', 'zap'],
         'signs-your-antidepressant-is-not-working'      => ['Signs your antidepressant isn\'t working', 'How to tell when it\'s time to revisit your medication, and what your options are.', 'pill'],
