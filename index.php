@@ -29,8 +29,9 @@ $reviews = [
     ['Cheyann L.', 'Very attentive and friendly. Addresses concerns and gets back to you in a timely manner when needed.'],
 ];
 
-$page_title = 'Thrive Psychiatry & Wellness | TMS, ADHD & Psychiatry in Mesa, AZ & Vancouver, WA';
-$page_description = 'Personal psychiatric care that takes its time. ExoMind TMS, ADHD evaluations for kids and adults, medication management and mood disorder treatment in Mesa, AZ and Vancouver, WA. 90-minute first visits, text-friendly, evenings and Saturdays.';
+$page_title = 'Thrive Psychiatry & Wellness | TMS, ADHD & Psychiatry in Mesa, AZ';
+$page_schema = practice_schema($practice);
+$page_description = 'Personal psychiatric care in Mesa, AZ and Vancouver, WA: ExoMind TMS, ADHD evaluations, medication management and mood disorder treatment.';
 require __DIR__ . '/inc/head.php';
 ?>
 <body id="top" class="bg-cream font-sans text-ink antialiased pb-20 lg:pb-0">
@@ -105,7 +106,7 @@ require __DIR__ . '/inc/head.php';
                         </a>
                     <?php else: ?>
                         <a href="/<?= e($s['url']) ?>" class="reveal group relative isolate flex min-h-[22rem] flex-col justify-end overflow-hidden rounded-[2rem] p-7 text-white shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-lift">
-                            <img src="assets/img/<?= e($s['image']) ?>" alt="" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover <?= $s['pos'] ?> transition duration-700 group-hover:scale-105">
+                            <img src="assets/img/<?= e($s['image']) ?>" alt="<?= e($s['title']) ?>" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover <?= $s['pos'] ?> transition duration-700 group-hover:scale-105">
                             <div class="absolute inset-0 -z-10 bg-gradient-to-t from-grape-900/95 from-10% via-grape-900/50 via-40% to-transparent to-65%"></div>
                             <span class="absolute left-6 top-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-grape-900/35 text-sun-300 ring-1 ring-white/25 backdrop-blur-md transition group-hover:bg-sunrise-500 group-hover:text-white group-hover:ring-sunrise-500"><?= icon($s['icon'], 'h-6 w-6') ?></span>
                             <h3 class="font-display text-2xl font-semibold leading-tight"><?= e($s['title']) ?></h3>

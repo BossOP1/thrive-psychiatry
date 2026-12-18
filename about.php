@@ -8,7 +8,7 @@ require __DIR__ . '/inc/site.php';
 $page_slug = 'about';
 
 $page_title = 'About Us | Thrive Psychiatry & Wellness in Mesa, AZ';
-$page_description = 'Meet the team at Thrive Psychiatry & Wellness: psychiatric nurse practitioners Jennifer Anderson and Weston Hilland, and medical assistant Kacie Neilson. Personal psychiatric care in Mesa, AZ and Vancouver, WA.';
+$page_description = 'Meet psychiatric nurse practitioners Jennifer Anderson and Weston Hilland and medical assistant Kacie Neilson at Thrive Psychiatry & Wellness in Mesa, AZ.';
 
 $pillars = [
     ['heart', 'Physical health', 'Sleep, nutrition, physical activity, and medical conditions that influence your overall well-being.'],

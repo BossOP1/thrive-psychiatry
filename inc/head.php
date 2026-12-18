@@ -3,8 +3,30 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+<?php
+// Titles over 65 characters lose the trailing brand suffix.
+if (mb_strlen($page_title) > 65) {
+    $page_title = preg_replace('/\s*\|\s*Thrive Psychiatry( & Wellness)?[^|]*$/u', '', $page_title);
+}
+$seo_path = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH) ?: '';
+$seo_path = preg_replace('~(/index)?(\.php|\.html)?/?$~', '', $seo_path);
+$seo_url = SITE_URL . ($seo_path === '' ? '/' : $seo_path);
+?>
     <title><?= e($page_title) ?></title>
     <meta name="description" content="<?= e($page_description) ?>">
+<?php if (empty($page_noindex) && isset($_SERVER['REQUEST_URI'])): ?>
+    <link rel="canonical" href="<?= e($seo_url) ?>">
+<?php endif; ?>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Thrive Psychiatry &amp; Wellness">
+    <meta property="og:title" content="<?= e($page_title) ?>">
+    <meta property="og:description" content="<?= e($page_description) ?>">
+    <meta property="og:url" content="<?= e($seo_url) ?>">
+    <meta property="og:image" content="<?= e(SITE_URL) ?>/assets/img/hero-family-1280.webp">
+    <meta name="twitter:card" content="summary_large_image">
+<?php foreach ($page_schema ?? [] as $seo_ld): ?>
+    <script type="application/ld+json"><?= json_encode($seo_ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
+<?php endforeach; ?>
 <?php if (!empty($page_noindex)): ?>
     <meta name="robots" content="noindex">
 <?php endif; ?>

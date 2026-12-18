@@ -22,7 +22,7 @@ $conditions = [
         'alt'   => 'Frustrated man holding his head at his desk',
 
         'meta_title' => 'Anger Management in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'Psychiatric help for anger that feels out of control, in Mesa, AZ and by telehealth in Arizona and Washington. Find the causes, learn your triggers and build better tools.',
+        'meta_desc'  => 'Psychiatric help for anger that feels out of control, in Mesa, AZ and by telehealth in Arizona and Washington. Find the causes and learn your triggers.',
         'h1'         => 'When anger starts running your life.',
         'lede'       => 'Everyone experiences anger. But when it becomes difficult to manage, pushes people away, or damages relationships, it may be time to seek support. We\'ll work with you to understand what\'s behind your anger and develop healthier ways to manage it.',
         'cta'        => 'Request an Appointment',
@@ -86,7 +86,7 @@ $conditions = [
         'hero'  => ['child-family-session.webp', 'Child and parent talking with a provider at a small table', 'aspect-[3/2]'],
 
         'meta_title' => 'Child & Teen Behavioral Disorders in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'Evaluation and treatment for behavioral disorders in children and teens in Mesa, AZ, including ODD, ADHD, anxiety and depression. Care led by a former special education teacher.',
+        'meta_desc'  => 'Evaluation and treatment for behavioral disorders in children and teens in Mesa, AZ, including ODD and ADHD. Care led by a former special education teacher.',
         'h1'         => 'When behavior becomes a bigger concern.',
         'lede'       => 'Arguing, fighting, lying and constant meltdowns are exhausting for the whole family. The earlier we understand what\'s behind them, the better the outcome.',
         'cta'        => 'Request an Evaluation',
@@ -151,7 +151,7 @@ $conditions = [
         'alt'   => 'Woman sitting quietly on the edge of her bed by a window',
 
         'meta_title' => 'Bipolar Disorder Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'Diagnosis and treatment for bipolar I, bipolar II and cyclothymia in Mesa, AZ and by telehealth in Arizona and Washington. Personalized plans and ongoing medication management.',
+        'meta_desc'  => 'Diagnosis and treatment for bipolar I, bipolar II and cyclothymia in Mesa, AZ and by telehealth in Arizona and Washington. Ongoing medication management.',
         'h1'         => 'Steadier ground for big highs and lows.',
         'lede'       => 'Bipolar disorder can involve episodes of depression, mania, or hypomania that affect mood, energy, and daily functioning. With an accurate diagnosis and personalized treatment plan, many people can achieve greater mood stability.',
         'cta'        => 'Request an Appointment',
@@ -405,7 +405,7 @@ $conditions = [
         'hero'  => ['young-adult-session.webp', 'Young man talking with a provider', 'aspect-video'],
 
         'meta_title' => 'Schizophrenia Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'Personalized psychiatric care for schizophrenia in Mesa, AZ and by telehealth in Arizona and Washington. Early treatment, medication management and support for families.',
+        'meta_desc'  => 'Psychiatric care for schizophrenia in Mesa, AZ and by telehealth in Arizona and Washington. Early treatment, medication management and support for families.',
         'h1'         => 'Regain control. Rebuild your life.',
         'lede'       => 'Schizophrenia affects how a person thinks, feels and behaves. With early treatment and the right support, many people manage their symptoms and work toward their goals.',
         'cta'        => 'Request an Appointment',
@@ -467,7 +467,7 @@ $conditions = [
         'hero'  => ['one-on-one-consult.webp', 'Two women in a one-on-one conversation by a bright window', 'aspect-[3/2]'],
 
         'meta_title' => 'Substance Use Disorder Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'Alcohol and opioid detox planning and medication-assisted treatment (MAT) in Mesa, AZ, including Suboxone and naltrexone, plus care for underlying mental health conditions.',
+        'meta_desc'  => 'Alcohol and opioid detox planning and medication-assisted treatment in Mesa, AZ, including Suboxone and naltrexone, plus related mental health care.',
         'h1'         => 'A safer path to sobriety.',
         'lede'       => 'We help you plan a safe detox, support staying sober with medication-assisted treatment, and treat the mental health needs that can sit underneath substance use.',
         'cta'        => 'Request an Evaluation',

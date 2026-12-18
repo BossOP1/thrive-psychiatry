@@ -57,7 +57,7 @@ $nav_tms = $services[0];
                             <span class="relative w-fit rounded-full bg-sun-300 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-grape-900"><?= e($nav_tms['tag']) ?></span>
                             <span class="relative mt-3 font-display text-xl font-semibold"><?= e($nav_tms['title']) ?></span>
                             <span class="relative mt-1 text-sm text-grape-100"><?= e($nav_tms['short']) ?></span>
-                            <img src="assets/img/exomind-patient.webp" alt="" class="relative mt-4 h-28 w-full rounded-xl bg-white object-cover object-[70%_center]">
+                            <img src="assets/img/exomind-patient.webp" alt="Patient relaxing during an ExoMind treatment" class="relative mt-4 h-28 w-full rounded-xl bg-white object-cover object-[70%_center]">
                             <span class="relative mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-sun-300">Explore TMS <?= icon('arrow', 'h-4 w-4 transition group-hover/tms:translate-x-1') ?></span>
                         </a>
                         <div class="col-span-3 grid gap-1">

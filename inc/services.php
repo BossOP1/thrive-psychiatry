@@ -113,7 +113,7 @@ $services = [
         'hero'  => ['adhd-family-consult.webp', 'Provider talking with a boy and his grandfather', 'aspect-video'],
 
         'meta_title' => 'ADHD Testing & Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'In-person ADHD evaluations for children, teens and adults in Mesa, AZ, including TOVA computerized testing, followed by a treatment plan built around school, work and family.',
+        'meta_desc'  => 'In-person ADHD evaluations for children, teens and adults in Mesa, AZ, including TOVA computerized testing, then a treatment plan built around your life.',
         'h1'         => 'ADHD testing and treatment for the whole family.',
         'lede'       => 'Thorough, in-person evaluations for kids, teens and adults, followed by a plan that fits your school, work and home life. Not just a prescription.',
         'cta'        => 'Request an ADHD Evaluation',
@@ -193,7 +193,7 @@ $services = [
         'hero'  => ['medication-consult.webp', 'Provider discussing medication with a patient', 'aspect-video'],
 
         'meta_title' => 'Psychiatric Medication Management in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'Psychiatric medication management for children, teens and adults in Mesa, AZ and Vancouver, WA. Careful prescribing, 30-minute follow-ups, telehealth visits and texting between appointments.',
+        'meta_desc'  => 'Psychiatric medication management for children, teens and adults in Mesa, AZ and Vancouver, WA. Careful prescribing, telehealth visits and texting.',
         'h1'         => 'Personalized medication management for your mental health.',
         'lede'       => 'Thoughtful prescribing, personalized treatment plans, and ongoing support. We work with you to monitor your progress, address concerns, and make adjustments as needed.',
         'cta'        => 'Request an Appointment',
@@ -320,7 +320,7 @@ $services = [
         'hero'  => ['supportive-conversation.webp', 'Woman in a supportive conversation on a sofa', 'aspect-[3/2]'],
 
         'meta_title' => 'Depression, Anxiety & Bipolar Treatment in Mesa, AZ | Thrive Psychiatry & Wellness',
-        'meta_desc'  => 'Psychiatric care for depression, anxiety, bipolar disorder and other mood disorders for children, teens and adults in Mesa, AZ and Vancouver, WA. Telehealth available.',
+        'meta_desc'  => 'Psychiatric care for depression, anxiety, bipolar and other mood disorders for children, teens and adults in Mesa, AZ and Vancouver, WA. Telehealth available.',
         'h1'         => 'Feel more like yourself again.',
         'lede'       => 'Care for depression, anxiety, bipolar disorder and other mood disorders, for children, teens and adults. Centered on getting you back to the life you want.',
         'cta'        => 'Request an Appointment',

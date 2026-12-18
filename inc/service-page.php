@@ -76,7 +76,7 @@ require __DIR__ . '/page-header.php';
             </div>
             <div class="relative">
                 <div class="absolute -right-3 -top-3 h-full w-full rounded-[2rem] bg-sunrise-500 sm:-right-4 sm:-top-4"></div>
-                <?php [$hero_img, $hero_alt, $hero_cls] = $s['hero'] ?? [$s['image'], $s['alt'] ?? '', 'aspect-[4/3] ' . $s['pos']]; ?>
+                <?php [$hero_img, $hero_alt, $hero_cls] = $s['hero'] ?? [$s['image'], $s['alt'] ?? $s['title'], 'aspect-[4/3] ' . $s['pos']]; ?>
                 <img src="assets/img/<?= e($hero_img) ?>" alt="<?= e($hero_alt) ?>" class="relative w-full rounded-[2rem] bg-white object-cover <?= $hero_cls ?> shadow-lift">
                 <?php if ($is_tms): ?>
                     <div class="absolute -bottom-6 -left-2 w-2/5 overflow-hidden rounded-2xl border-4 border-grape-900 shadow-lift sm:-left-6">

@@ -12,7 +12,7 @@ require __DIR__ . '/inc/conditions.php';
 
 $page_slug = 'faq';
 $page_title = 'FAQ | Thrive Psychiatry & Wellness in Mesa, AZ & Vancouver, WA';
-$page_description = 'Answers to common questions about Thrive Psychiatry & Wellness: insurance, telehealth, first visits, ExoMind TMS, ADHD testing, medication management and the conditions we treat.';
+$page_description = 'Answers to common questions about Thrive Psychiatry & Wellness: insurance, telehealth, first visits, ExoMind TMS, ADHD testing and medication management.';
 
 // Groups: [id, label, icon, link|null, [[q, a], ...]]
 $groups = [['general', 'General questions', 'message', null, array_map(fn ($f) => [$f['q'], $f['a']], $faqs)]];
