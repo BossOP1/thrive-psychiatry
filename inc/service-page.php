@@ -144,7 +144,7 @@ require __DIR__ . '/page-header.php';
                                     <div class="rounded-2xl bg-white/10 p-6 ring-1 ring-white/15">
                                         <span class="font-display text-3xl font-semibold text-sun-300"><?= sprintf('%02d', $n + 1) ?></span>
                                         <h3 class="mt-3 text-lg font-bold"><?= e($title) ?></h3>
-                                        <p class="mt-1 text-grape-100"><?= e($copy) ?></p>
+                                        <p class="mt-1 text-grape-100"><?= phone_links(e($copy)) ?></p>
                                     </div>
                                 <?php endforeach; ?>
                             </div>
@@ -168,7 +168,7 @@ require __DIR__ . '/page-header.php';
                                             <?php foreach ($cards as [$ic, $title, $copy]): ?>
                                                 <li class="flex gap-4">
                                                     <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sunrise-100 text-sunrise-600"><?= icon($ic ?: 'check', 'h-5 w-5') ?></span>
-                                                    <span><span class="block font-bold text-grape-900"><?= e($title) ?></span><span class="mt-0.5 block text-ink/65"><?= e($copy) ?></span></span>
+                                                    <span><span class="block font-bold text-grape-900"><?= e($title) ?></span><span class="mt-0.5 block text-ink/65"><?= phone_links(e($copy)) ?></span></span>
                                                 </li>
                                             <?php endforeach; ?>
                                         </ul>
@@ -199,7 +199,7 @@ require __DIR__ . '/page-header.php';
                                     <div class="group grid gap-1 border-b border-grape-100 py-6 sm:grid-cols-[4rem_16rem_1fr] sm:items-baseline sm:gap-6">
                                         <span class="font-display text-2xl font-semibold text-sunrise-500"><?= sprintf('%02d', $n + 1) ?></span>
                                         <dt class="font-display text-2xl font-semibold text-grape-900 transition-colors group-hover:text-sunrise-600"><?= e($title) ?></dt>
-                                        <dd class="text-lg text-ink/65"><?= e($copy) ?></dd>
+                                        <dd class="text-lg text-ink/65"><?= phone_links(e($copy)) ?></dd>
                                     </div>
                                 <?php endforeach; ?>
                             </dl>
@@ -208,7 +208,7 @@ require __DIR__ . '/page-header.php';
                                 <?php foreach ($cards as [$ic, $title, $copy]): ?>
                                     <li class="flex gap-3">
                                         <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sunrise-500 text-white"><?= icon('check', 'h-4 w-4') ?></span>
-                                        <span><span class="block font-bold text-grape-900"><?= e($title) ?></span><span class="mt-0.5 block text-sm text-ink/60"><?= e($copy) ?></span></span>
+                                        <span><span class="block font-bold text-grape-900"><?= e($title) ?></span><span class="mt-0.5 block text-sm text-ink/60"><?= phone_links(e($copy)) ?></span></span>
                                     </li>
                                 <?php endforeach; ?>
                             </ul>
@@ -222,7 +222,7 @@ require __DIR__ . '/page-header.php';
                                             <span class="block h-1.5 w-10 rounded-full bg-sunrise-400"></span>
                                         <?php endif; ?>
                                         <h3 class="mt-5 font-display text-xl font-semibold text-grape-900"><?= e($title) ?></h3>
-                                        <p class="mt-2 text-ink/65"><?= e($copy) ?></p>
+                                        <p class="mt-2 text-ink/65"><?= phone_links(e($copy)) ?></p>
                                     </div>
                                 <?php endforeach; ?>
                             </div>
@@ -243,7 +243,7 @@ require __DIR__ . '/page-header.php';
                     <li class="relative rounded-[2rem] bg-cream p-7">
                         <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sunrise-500 font-display text-xl font-semibold text-white"><?= $i + 1 ?></span>
                         <h3 class="mt-5 font-display text-2xl font-semibold text-grape-900"><?= e($title) ?></h3>
-                        <p class="mt-2 text-ink/70"><?= e($copy) ?></p>
+                        <p class="mt-2 text-ink/70"><?= phone_links(e($copy)) ?></p>
                     </li>
                 <?php endforeach; ?>
             </ol>
@@ -287,7 +287,7 @@ require __DIR__ . '/page-header.php';
                             <?= e($q) ?>
                             <span class="faq-icon flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-grape-600 transition-transform"><?= icon('plus', 'h-5 w-5') ?></span>
                         </summary>
-                        <p class="mt-4 text-lg leading-relaxed text-ink/75"><?= e($a) ?></p>
+                        <p class="mt-4 text-lg leading-relaxed text-ink/75"><?= phone_links(e($a)) ?></p>
                     </details>
                 <?php endforeach; ?>
             </div>

@@ -138,7 +138,7 @@ require __DIR__ . '/page-header.php';
         <section class="<?= empty($page['cards']) ? 'py-14 lg:py-20' : 'pb-14 lg:pb-20' ?>">
             <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12">
                 <article class="rounded-[2rem] bg-white p-7 shadow-soft ring-1 ring-grape-100 sm:p-12 lg:col-span-8 <?= $prose ?>">
-                    <?= $page['body'] ?>
+                    <?= phone_links($page['body']) ?>
                 </article>
 
                 <aside class="lg:col-span-4">
@@ -198,7 +198,7 @@ require __DIR__ . '/page-header.php';
                                 <?= e($q) ?>
                                 <span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sunrise-100 text-sunrise-600 transition-transform"><?= icon('plus', 'h-5 w-5') ?></span>
                             </summary>
-                            <p class="px-6 pb-6 text-ink/75 [&_a]:font-bold [&_a]:text-grape-700 [&_a]:underline"><?= $a ?></p>
+                            <p class="px-6 pb-6 text-ink/75 [&_a]:font-bold [&_a]:text-grape-700 [&_a]:underline"><?= phone_links($a) ?></p>
                         </details>
                     <?php endforeach; ?>
                 </div>
@@ -232,7 +232,7 @@ require __DIR__ . '/page-header.php';
         <div class="mx-auto flex max-w-7xl flex-col gap-8 px-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between">
             <div>
                 <p class="font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">Ready to start <span class="text-sun-300">thriving?</span></p>
-                <p class="mt-4 max-w-xl text-lg text-white/75">In person at our Mesa office, or by telehealth anywhere in Arizona and Washington. Call or text <?= e($practice['phone']) ?>, or send a quick form and we'll reach out.</p>
+                <p class="mt-4 max-w-xl text-lg text-white/75">In person at our Mesa office, or by telehealth anywhere in Arizona and Washington. Call or text <?= phone_links(e($practice['phone'])) ?>, or send a quick form and we'll reach out.</p>
             </div>
             <div class="flex shrink-0 flex-col gap-3 sm:flex-row">
                 <a href="tel:<?= $practice['phone_raw'] ?>" class="<?= $btn_primary ?>"><?= icon('phone', 'h-5 w-5') ?> Call <?= e($practice['phone']) ?></a>

@@ -81,3 +81,20 @@ function practice_schema(array $p): array
     ];
 }
 }
+
+if (!function_exists('phone_links')) {
+// Makes every plain-text practice phone number in $html a tap-to-call link. Text already inside a link,
+// and tag attributes, are left alone, so it is safe on escaped text and on whole HTML blocks.
+function phone_links(string $html): string
+{
+    $p = $GLOBALS['practice'];
+    $num = e($p['phone']);
+    return preg_replace_callback(
+        '~<a\b.*?</a>|<[^>]*>|' . preg_quote($num, '~') . '~is',
+        fn ($m) => $m[0] === $num
+            ? '<a href="tel:' . $p['phone_raw'] . '" class="whitespace-nowrap font-bold underline decoration-sunrise-400 decoration-2 underline-offset-2">' . $num . '</a>'
+            : $m[0],
+        $html
+    );
+}
+}

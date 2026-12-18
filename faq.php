@@ -99,7 +99,7 @@ require __DIR__ . '/inc/page-header.php';
                                         <?= e($q) ?>
                                         <span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sunrise-100 text-sunrise-600 transition-transform"><?= icon('plus', 'h-5 w-5') ?></span>
                                     </summary>
-                                    <p class="px-6 pb-6 text-ink/75"><?= e($a) ?></p>
+                                    <p class="px-6 pb-6 text-ink/75"><?= phone_links(e($a)) ?></p>
                                 </details>
                             <?php endforeach; ?>
                         </div>
