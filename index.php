@@ -531,5 +531,6 @@ require __DIR__ . '/inc/head.php';
 })();
 </script>
 <?php require __DIR__ . '/inc/cookie-consent.php'; ?>
+<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrrf0022ojgqav6xt99u" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>
 </html>
