@@ -69,6 +69,9 @@ require __DIR__ . '/page-header.php';
                 <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                     <a href="<?= e($book) ?>" class="inline-flex items-center justify-center gap-2 rounded-full bg-sunrise-500 whitespace-nowrap px-7 py-4 text-base font-bold text-white shadow-lift transition hover:-translate-y-0.5 hover:bg-sunrise-600"><?= e($s['cta']) ?> <?= icon('arrow', 'h-5 w-5') ?></a>
                     <a href="sms:<?= $practice['phone_raw'] ?>" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-white/40 whitespace-nowrap px-7 py-4 text-base font-bold transition hover:border-white hover:bg-white hover:text-grape-900"><?= icon('message', 'h-5 w-5') ?> <span data-desktop="<?= e($practice['phone']) ?>">Text us</span></a>
+                    <?php if (in_array($s['url'], ['transcranial-magnetic-stimulation', 'anxiety-and-depression'], true)): ?>
+                        <a href="/tms-quiz" class="inline-flex items-center justify-center gap-2 rounded-full bg-white whitespace-nowrap px-7 py-4 text-base font-bold text-grape-800 transition hover:-translate-y-0.5 hover:bg-sun-200"><?= icon('clipboard', 'h-5 w-5') ?> Take the TMS quiz</a>
+                    <?php endif; ?>
                 </div>
             </div>
             <div class="relative">

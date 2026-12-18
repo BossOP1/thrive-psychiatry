@@ -11,6 +11,7 @@ $page = [
     'eyebrow'     => 'Depression and medication',
     'intro'       => 'Feeling better can take time, and sometimes the first medication isn\'t the right one. Here is how to tell, and what to do about it.',
     'about'       => ['@type' => 'MedicalCondition', 'name' => 'Major depressive disorder', 'alternateName' => 'Depression'],
+    'quiz'        => true,
     'related'     => ['medication-management', 'anxiety-and-depression', 'transcranial-magnetic-stimulation', 'psychiatric-evaluations'],
     'faqs'        => [
         ['How long does an antidepressant take to work?', 'It varies. Many people need several weeks to notice a change, and some need a dose adjustment along the way. Your prescriber can tell you what to expect from your specific medication.'],

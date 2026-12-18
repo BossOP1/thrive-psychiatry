@@ -9,7 +9,7 @@
  *  - Stock photos (assets/img/stock-*.webp) are placeholders. Replace with real Thrive
  *    photography from Jennifer's shared Drive (office, Weston, team, ExoMind room).
  *  - Reviews are real Google reviews (see $reviews). Only add verbatim quotes.
- *  - Contact form posts to Formester (see FORM_ENDPOINT). The TMS quiz posts nowhere yet.
+ *  - Contact form posts to Formester (see FORM_ENDPOINT). The TMS quiz lives at /tms-quiz (tms-quiz.php).
  */
 
 require __DIR__ . '/inc/site.php';
@@ -188,9 +188,9 @@ require __DIR__ . '/inc/head.php';
                         <?php endforeach; ?>
                     </ul>
                     <div class="mt-10 flex flex-col gap-3 sm:flex-row">
-                        <button type="button" data-open-quiz class="inline-flex items-center justify-center gap-2 rounded-full bg-sunrise-500 px-8 py-4 text-lg font-bold text-white shadow-lift transition hover:-translate-y-0.5 hover:bg-sunrise-600">
+                        <a href="/tms-quiz" class="inline-flex items-center justify-center gap-2 rounded-full bg-sunrise-500 px-8 py-4 text-lg font-bold text-white shadow-lift transition hover:-translate-y-0.5 hover:bg-sunrise-600">
                             Take the TMS Quiz
-                        </button>
+                        </a>
                         <a href="#get-started" data-service="TMS with ExoMind" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-white/40 px-8 py-4 text-lg font-bold transition hover:border-white hover:bg-white hover:text-grape-900">
                             Book a Free TMS Consultation
                         </a>
@@ -205,22 +205,6 @@ require __DIR__ . '/inc/head.php';
                         <img src="assets/img/exomind-applicator.webp" alt="Close-up of the ExoMind applicator" class="w-full object-cover">
                     </div>
                 </div>
-            </div>
-
-            <!-- TMS Quiz -->
-            <div id="tms-quiz" class="mt-24 hidden scroll-mt-28 rounded-[2rem] bg-white p-6 text-ink shadow-lift sm:p-10" aria-live="polite">
-                <div class="flex items-center justify-between gap-4">
-                    <div>
-                        <p class="font-bold uppercase tracking-widest text-sunrise-600">TMS Quiz</p>
-                        <h3 class="mt-1 font-display text-2xl font-semibold text-grape-900 sm:text-3xl">Could ExoMind be right for you?</h3>
-                    </div>
-                    <p class="shrink-0 text-sm font-medium text-ink/60"><span data-quiz-step>1</span> / <span data-quiz-total>5</span></p>
-                </div>
-                <div class="mt-5 h-2 rounded-full bg-grape-50"><div data-quiz-progress class="h-2 w-[20%] rounded-full bg-sunrise-500 transition-all duration-500"></div></div>
-
-                <div data-quiz-body class="mt-8"></div>
-
-                <p class="mt-8 text-xs text-ink/50">This quiz is for information only and isn't a diagnosis. If you're in crisis, call or text 988.</p>
             </div>
         </div>
     </section>
@@ -476,58 +460,6 @@ require __DIR__ . '/inc/head.php';
         ev.preventDefault();
         window.location.href = '/thank-you';
     });
-
-    // TMS Quiz
-    const questions = [
-        'Have you been diagnosed with depression, or do you think you may be depressed?',
-        'Have you tried at least one antidepressant medication?',
-        'Are you still struggling with symptoms, or have side effects been hard to live with?',
-        'Is depression getting in the way of work, family, friends or the things you enjoy?',
-        'Would you be interested in a non-invasive, medication-free option?',
-    ];
-    const quiz = document.getElementById('tms-quiz');
-    const body = quiz.querySelector('[data-quiz-body]');
-    const stepEl = quiz.querySelector('[data-quiz-step]');
-    const progress = quiz.querySelector('[data-quiz-progress]');
-    quiz.querySelector('[data-quiz-total]').textContent = questions.length;
-    let step = 0, yes = 0;
-
-    const choiceBtn = (label, val) =>
-        `<button type="button" data-answer="${val}" class="rounded-full px-8 py-3.5 text-lg font-bold ring-2 transition ${val ? 'bg-grape-600 text-white ring-grape-600 hover:bg-grape-700' : 'text-grape-700 ring-grape-200 hover:ring-grape-500'}">${label}</button>`;
-
-    const render = () => {
-        progress.style.width = `${((step + 1) / questions.length) * 100}%`;
-        if (step < questions.length) {
-            stepEl.textContent = step + 1;
-            body.innerHTML = `<p class="font-display text-xl font-semibold text-grape-900 sm:text-2xl">${questions[step]}</p>
-                <div class="mt-6 flex flex-wrap gap-3">${choiceBtn('Yes', 1)}${choiceBtn('No', 0)}</div>`;
-            return;
-        }
-        const good = yes >= 3;
-        body.innerHTML = `<div class="rounded-2xl ${good ? 'bg-sun-200/60' : 'bg-grape-50'} p-6 sm:p-8">
-                <p class="font-display text-2xl font-semibold text-grape-900">${good ? 'You may be a great candidate for ExoMind TMS.' : 'Let’s talk about your options.'}</p>
-                <p class="mt-3 text-ink/75">${good
-                    ? 'Based on your answers, TMS could be worth exploring. Book a free, no-pressure consultation and we’ll walk you through it.'
-                    : 'TMS may or may not be the right fit, but we offer many ways forward. Reach out and we’ll help you find the right next step.'}</p>
-                <div class="mt-6 flex flex-wrap gap-3">
-                    <a href="#get-started" data-service="TMS with ExoMind" class="rounded-full bg-sunrise-500 px-7 py-3.5 font-bold text-white hover:bg-sunrise-600">${good ? 'Book my free consultation' : 'Get started'}</a>
-                    <button type="button" data-restart class="rounded-full px-7 py-3.5 font-bold text-grape-700 ring-2 ring-grape-200 hover:ring-grape-500">Retake quiz</button>
-                </div>
-            </div>`;
-        body.querySelector('[data-service]').addEventListener('click', () => fService.value = 'TMS with ExoMind');
-    };
-
-    body.addEventListener('click', (ev) => {
-        const ans = ev.target.closest('[data-answer]');
-        if (ans) { yes += Number(ans.dataset.answer); step++; render(); }
-        if (ev.target.closest('[data-restart]')) { step = 0; yes = 0; render(); }
-    });
-
-    document.querySelectorAll('[data-open-quiz]').forEach(b => b.addEventListener('click', () => {
-        quiz.classList.remove('hidden');
-        step = 0; yes = 0; render();
-        quiz.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }));
 })();
 </script>
 <?php require __DIR__ . '/inc/cookie-consent.php'; ?>

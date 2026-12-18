@@ -7,7 +7,7 @@
  *   type ('condition' | 'therapy' | 'service' | 'location' | 'article' | 'page'),
  *   image [file, alt, width, height] (optional), review (key of $reviews, optional),
  *   cards (group name from $site_pages to list as a hub, optional), extra (HTML after the FAQ, optional),
- *   date ('Y-m-d', articles only).
+ *   date ('Y-m-d', articles only), quiz (true: show the TMS quiz card in the sidebar, optional).
  */
 
 $info = page_info($page['slug']);
@@ -143,6 +143,14 @@ require __DIR__ . '/page-header.php';
 
                 <aside class="lg:col-span-4">
                     <div class="space-y-5 lg:sticky lg:top-28">
+                        <?php if (!empty($page['quiz'])): ?>
+                            <a href="/tms-quiz" class="group block rounded-[2rem] bg-sun-200 p-7 text-grape-900 ring-1 ring-sun-300 transition hover:-translate-y-0.5 hover:shadow-soft">
+                                <span class="inline-flex rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-wider text-sunrise-600">2-minute quiz</span>
+                                <span class="mt-3 block font-display text-2xl font-semibold leading-tight">Could ExoMind TMS be right for you?</span>
+                                <span class="mt-2 block text-ink/70">Answer 9 quick questions and we'll follow up about a free TMS consultation.</span>
+                                <span class="mt-5 inline-flex items-center gap-2 rounded-full bg-grape-700 px-6 py-3 font-bold text-white transition group-hover:bg-grape-900">Take the TMS quiz <?= icon('arrow', 'h-4 w-4 transition group-hover:translate-x-1') ?></span>
+                            </a>
+                        <?php endif; ?>
                         <div class="rounded-[2rem] bg-grape-700 p-7 text-white">
                             <p class="font-display text-2xl font-semibold">Talk to our team</p>
                             <p class="mt-2 text-grape-100">Questions, insurance checks or scheduling. Call or text, or send a quick form.</p>

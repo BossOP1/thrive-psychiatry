@@ -11,6 +11,7 @@ $page = [
     'eyebrow'     => 'TMS and insurance',
     'intro'       => 'Often, yes, but it depends on your plan. Here is how TMS coverage and prior authorization usually work, and how we help you find out.',
     'about'       => ['@type' => 'MedicalTherapy', 'name' => 'Transcranial magnetic stimulation', 'alternateName' => 'TMS'],
+    'quiz'        => true,
     'related'     => ['transcranial-magnetic-stimulation', 'faq', 'what-is-tms-therapy-like', 'anxiety-and-depression', 'psychiatric-evaluations'],
     'faqs'        => [
         ['Does insurance cover TMS?', 'Many plans cover TMS for depression when certain criteria are met, but coverage varies by insurer and by plan. We can\'t tell you in advance what yours will do, so we check your benefits for you.'],

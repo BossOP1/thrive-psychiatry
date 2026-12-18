@@ -12,6 +12,7 @@ $page = [
     'intro'       => 'If you\'re thinking about TMS, you probably want to know what you\'re walking into. Here is what a session is like, from the chair\'s point of view.',
     'about'       => ['@type' => 'MedicalTherapy', 'name' => 'Transcranial magnetic stimulation', 'alternateName' => 'TMS'],
     'image'       => ['exomind-applicator.webp', 'The ExoMind TMS applicator used for treatment at Thrive Psychiatry & Wellness in Mesa, AZ', 1600, 844],
+    'quiz'        => true,
     'related'     => ['transcranial-magnetic-stimulation', 'does-insurance-cover-tms', 'anxiety-and-depression', 'signs-your-antidepressant-is-not-working', 'medication-management'],
     'faqs'        => [
         ['Is a TMS session painful?', 'Most people describe tapping or clicking on the scalp rather than pain. Some feel discomfort at the treatment site or a headache, usually mild. Tell us if it bothers you, because small adjustments can help.'],
