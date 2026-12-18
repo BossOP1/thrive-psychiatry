@@ -3,8 +3,12 @@
  * Shared practice details for every page.
  */
 
+defined('SITE_URL') || define('SITE_URL', 'https://www.wethrivepsychiatry.com');
+
 $practice = [
     'name'       => 'Thrive Psychiatry & Wellness',
+    'url'        => 'https://www.wethrivepsychiatry.com',
+    'legal_name' => 'Thrive Psychiatry & Wellness LLC',
     'phone'      => '(480) 849-9201',
     'phone_raw'  => '4808499201',
     'portal'     => 'https://portal.kareo.com/',
@@ -23,4 +27,7 @@ $practice = [
     ],
 ];
 
+$insurers = ['Aetna', 'Blue Cross Blue Shield', 'Carelon', 'Cigna', 'Curative', 'Humana', 'Medicare', 'Moda', 'Oscar', 'Oxford', 'Providence', 'TRICARE', 'UnitedHealthcare'];
+
 require_once __DIR__ . '/helpers.php';
+require __DIR__ . '/pages.php'; // not _once: build.php renders every page in one process, each in its own scope

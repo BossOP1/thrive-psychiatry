@@ -3,6 +3,7 @@
 
 Options -MultiViews -Indexes
 DirectoryIndex index.php index.html
+ErrorDocument 404 /404.php
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
@@ -26,8 +27,8 @@ DirectoryIndex index.php index.html
     RewriteRule ^insurance-and-payment-options/?$ /? [R=301,L,NC]
     # FAQs
     RewriteRule ^faq-s/?$ /faq? [R=301,L,NC]
-    # Blog Toolkit
-    RewriteRule ^blog(/.*)?$ /? [R=301,L,NC]
+    # Old WordPress blog posts (the new /blog page is kept)
+    RewriteRule ^blog/.+$ /blog? [R=301,L,NC]
     # Therapy Recommendations
     RewriteRule ^therapy-recommendations/?$ /? [R=301,L,NC]
     # Services
