@@ -88,15 +88,15 @@ $services = [
         'steps_title' => 'Your ExoMind journey',
         'steps' => [
             ['Free consultation', 'We review your symptoms, past treatments, health history and goals, and answer your questions.'],
-            ['Six treatment sessions', 'Each session is delivered in our Mesa office while you stay awake and comfortable.'],
-            ['Progress review', 'After your sixth session we review how you\'re doing and plan the right next steps together.'],
+            ['A full course of 36 sessions', 'Sessions are scheduled over several weeks in our Mesa office, and you stay awake and comfortable throughout each one.'],
+            ['Progress reviews', 'We check in on how you\'re doing as treatment goes on, and plan the right next steps together when your course is complete.'],
         ],
 
         'faqs' => [
             ['Does ExoMind hurt?', 'ExoMind is non-invasive and most people describe it as comfortable. Your provider checks in with you throughout each session.'],
             ['Is it safe?', 'TMS doesn\'t involve surgery, anesthesia or sedation. Before starting, your provider reviews your medical history to make sure ExoMind is appropriate for you.'],
-            ['How many sessions will I need?', 'The ExoMind journey typically consists of six sessions, followed by a progress review. Your provider will walk you through the recommended schedule.'],
-            ['How much does it cost?', 'We\'ll go over current pricing and any financing options during your free consultation, so you know the full cost before you decide.'],
+            ['How many sessions will I need?', 'A full course of ExoMind treatment is 36 sessions, scheduled over several weeks. Your provider will walk you through the recommended schedule at your free consultation.'],
+            ['How much does it cost?', 'Your cost depends on whether you qualify for insurance coverage and on your plan\'s copays. If you\'re paying privately, financing options are available. We\'ll go over all of this at your free consultation, so you know the full cost before you decide.'],
             ['What if it doesn\'t work for me?', 'People respond differently. We track your progress throughout and, if you don\'t see the improvement you hoped for, we\'ll talk through other options.'],
         ],
     ],
@@ -161,14 +161,14 @@ $services = [
                 'panel' => true,
                 'p' => [
                     'Medication can be an important part of ADHD treatment for many individuals. Depending on individual needs, treatment may also include behavioral strategies, structured routines, and practical tools to support daily functioning at school, work, and home. Parents and partners may also benefit from guidance on how to provide support.',
-                    'Jennifer spent 22 years as a special and general education teacher, and Weston specializes in ADHD for all ages. Together, they bring a practical understanding of how ADHD shows up at school, at work, and at home.',
+                    'Jennifer spent 22 years as a special and general education teacher, so she brings a practical understanding of how ADHD shows up at school, at work, and at home.',
                 ],
             ],
         ],
 
         'steps_title' => 'How it works',
         'steps' => [
-            ['Intake forms', 'Once you\'re booked, you\'ll complete forms in the patient portal. For kids, we may ask for input from teachers too.'],
+            ['Intake forms', 'You\'ll complete forms in the patient portal before we schedule your evaluation. For kids, we may ask for input from teachers too.'],
             ['In-person evaluation', 'A thorough visit in our Mesa office, including TOVA testing.'],
             ['Your plan', 'We build a plan together: medication if it\'s right for you, plus strategies for school, work and home.'],
             ['Follow-up', 'Follow-ups can usually be done by telehealth, with re-testing to fine-tune treatment.'],
@@ -451,8 +451,8 @@ $services = [
 
         'steps_title' => 'What to expect',
         'steps' => [
-            ['Book', 'Request an appointment online, call or text our office. We\'ll be in touch to confirm your appointment.'],
-            ['Complete intake forms', 'You\'ll get a link to set up your patient portal. Completing forms ahead of time lets us review your information before we meet.'],
+            ['Complete intake forms', 'Reach out online, by phone or by text, and we\'ll send a link to set up your patient portal. Your intake forms need to be completed before we can schedule your visit.'],
+            ['Schedule your visit', 'Once your forms are in, we\'ll review your information and be in touch to book your appointment.'],
             ['Your 90-minute visit', 'In-person in Mesa or by secure telehealth. For telehealth, log in to the portal a few minutes early.'],
             ['Your plan', 'We finish by building a plan together and scheduling follow-up.'],
         ],

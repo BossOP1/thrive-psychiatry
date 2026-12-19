@@ -26,6 +26,8 @@ $practice = [
         'Sun' => 'Closed',
     ],
 ];
+// build.php renders pages inside a function, so publish this globally for helpers such as phone_links().
+$GLOBALS['practice'] = $practice;
 
 $insurers = ['Aetna', 'Blue Cross Blue Shield', 'Carelon', 'Cigna', 'Curative', 'Humana', 'Medicare', 'Moda', 'Oscar', 'Oxford', 'Providence', 'TRICARE', 'UnitedHealthcare'];
 

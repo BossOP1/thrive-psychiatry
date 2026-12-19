@@ -260,14 +260,13 @@ require __DIR__ . '/page-header.php';
                 <div class="flex items-center gap-5">
                     <div class="flex -space-x-4">
                         <img src="assets/img/jennifer.webp" alt="Jennifer Anderson" loading="lazy" class="h-20 w-20 rounded-full object-cover object-top ring-4 ring-grape-50">
-                        <img src="assets/img/weston.webp" alt="Weston Hilland" loading="lazy" class="h-20 w-20 rounded-full object-cover ring-4 ring-grape-50">
                         <?php if ($is_tms): ?>
                             <img src="assets/img/kacie.webp" alt="Kacie Neilson" loading="lazy" class="h-20 w-20 rounded-full object-cover object-top ring-4 ring-grape-50">
                         <?php endif; ?>
                     </div>
                     <div>
                         <p class="font-display text-2xl font-semibold text-grape-900">Care from people who listen.</p>
-                        <p class="mt-1 text-ink/70">Jennifer Anderson, PMHNP-BC &amp; Weston Hilland, PMHNP-BC<?= $is_tms ? ', with Kacie Neilson, NCMA' : '' ?></p>
+                        <p class="mt-1 text-ink/70">Jennifer Anderson, PMHNP-BC<?= $is_tms ? ', with Kacie Neilson, NCMA' : '' ?></p>
                     </div>
                 </div>
                 <a href="/about#team" class="inline-flex shrink-0 items-center gap-2 font-bold text-grape-700 hover:text-grape-900">Meet the Team <?= icon('arrow', 'h-5 w-5') ?></a>

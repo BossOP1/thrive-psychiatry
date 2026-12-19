@@ -51,16 +51,16 @@ $conditions = [
                     [null, 'Find the cause', 'A thorough evaluation of what\'s driving the anger, including any underlying conditions.'],
                     [null, 'Know your triggers', 'Learn to recognize the people, places, and situations that trigger anger and develop healthier ways to respond.'],
                     [null, 'Coping strategies', 'Breathing exercises and other techniques to help manage anger before it escalates.'],
-                    [null, 'Therapy', 'Cognitive behavioral therapy (CBT) can help identify and change thought patterns that contribute to anger.'],
+                    [null, 'Therapy referrals', 'We don\'t provide therapy ourselves, but we can refer you to therapists we work with, such as those offering cognitive behavioral therapy (CBT).'],
                     [null, 'Medication', 'When appropriate, medication management may help address underlying conditions that contribute to difficulties managing anger.'],
                 ],
             ],
             [
-                'h' => 'Private, one-on-one care',
+                'h' => 'Medication management for anger',
                 'panel' => true,
                 'image' => ['telehealth-online.webp', 'Provider meeting with a patient by video call', 'object-right'],
                 'p' => [
-                    'While group classes may benefit some individuals, others prefer personalized, one-on-one care. Anger management appointments are also available through secure telehealth, allowing you to receive care from the privacy of your home anywhere in Arizona or Washington.',
+                    'Our focus is psychiatric evaluation and medication management. When anger is tied to an underlying condition such as ADHD, depression, anxiety or bipolar disorder, treating that condition can make anger easier to manage. Follow-up visits are also available through secure telehealth, so you can be seen from the privacy of your home anywhere in Arizona or Washington.',
                 ],
             ],
         ],
@@ -69,7 +69,7 @@ $conditions = [
 
         'faqs' => [
             ['Is anger management available through telehealth?', 'Yes. Visits can be done by secure video anywhere in Arizona or Washington.'],
-            ['Is medication part of anger management?', 'Sometimes. Many people do well with therapy and strategies alone. If an underlying condition is involved, medication may help, and we\'ll decide together.'],
+            ['Is medication part of anger management?', 'Our care for anger is medication management. If an underlying condition is involved, medication may help, and we\'ll decide together. If therapy would help too, we can refer you to therapists we work with.'],
             ['Do you provide anger management care for teens?', 'Yes. We see children, teens and adults. For kids, see our page on behavioral disorders too.'],
         ],
     ],
